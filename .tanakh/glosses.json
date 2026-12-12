@@ -3,14 +3,17720 @@
 "language": "bar",
 "source": {
 "repo": "larsgson/make-tanakh-work",
-"commit": "d4a28df0",
+"commit": "ca4f364b",
 "editions": [
 "de-at-wien_BSB"
 ],
-"chapters": 135
+"chapters": 163
 },
-"licence": "CC0-1.0 (counts from our drafts); lexemes: MACULA Hebrew (WLC) via lexeme-spine-macula, CC BY 4.0",
+"licence": "CC0-1.0 (counts from our drafts); lexemes: MACULA Hebrew (WLC) and MACULA Greek via lexeme-spine-macula, CC BY 4.0",
 "lexemes": {
+"grc:10": [
+[
+"abihud abihud",
+1
+]
+],
+"grc:1003": [
+[
+"boas",
+2
+]
+],
+"grc:1006": [
+[
+"hod gfressn",
+1
+],
+[
+"sauhoeda",
+1
+]
+],
+"grc:101": [
+[
+"wiad unmeglich sei",
+1
+]
+],
+"grc:1014": [
+[
+"hod si fuagnuman",
+1
+],
+[
+"wü",
+1
+]
+],
+"grc:102": [
+[
+"unmeglich",
+1
+]
+],
+"grc:1026": [
+[
+"lossd reengan",
+1
+]
+],
+"grc:1028": [
+[
+"reng",
+2
+]
+],
+"grc:1030": [
+[
+"gniaschd",
+6
+]
+],
+"grc:1033": [
+[
+"wos essn",
+1
+]
+],
+"grc:1035": [
+[
+"rosd",
+2
+]
+],
+"grc:1046": [
+[
+"gadarena",
+1
+]
+],
+"grc:105": [
+[
+"geia",
+1
+]
+],
+"grc:1055": [
+[
+"mäuschdad",
+1
+]
+],
+"grc:1056": [
+[
+"galiläa",
+16
+]
+],
+"grc:1057": [
+[
+"galiläa",
+1
+]
+],
+"grc:106": [
+[
+"brod one germ",
+1
+]
+],
+"grc:1060": [
+[
+"heirat",
+4
+],
+[
+"hod gheirat",
+1
+],
+[
+"haum gheirat",
+1
+]
+],
+"grc:1061": [
+[
+"wiad faheirad",
+1
+],
+[
+"faheirad",
+1
+]
+],
+"grc:1062": [
+[
+"hochzeid",
+6
+],
+[
+"hochzeidsgwaund",
+2
+]
+],
+"grc:1063": [
+[
+"wäu",
+81
+],
+[
+"jo",
+7
+],
+[
+"n",
+2
+],
+[
+"nemlich",
+1
+],
+[
+"owa",
+1
+],
+[
+"do",
+1
+]
+],
+"grc:1064": [
+[
+"kindl",
+2
+]
+],
+"grc:1067": [
+[
+"höö",
+6
+],
+[
+"in d höö",
+1
+]
+],
+"grc:1068": [
+[
+"getsemani",
+1
+]
+],
+"grc:107": [
+[
+"azor",
+2
+]
+],
+"grc:1073": [
+[
+"san foe",
+2
+]
+],
+"grc:1074": [
+[
+"leid",
+5
+],
+[
+"gschlechda",
+4
+],
+[
+"leid fo heit",
+2
+],
+[
+"leid fo",
+2
+]
+],
+"grc:1077": [
+[
+"gebuadsdog",
+1
+]
+],
+"grc:1078": [
+[
+"fo fuafoan",
+1
+],
+[
+"gebuad",
+1
+]
+],
+"grc:1080": [
+[
+"hod griagd",
+16
+],
+[
+"is auf d wöd kuma",
+1
+],
+[
+"woxd",
+1
+],
+[
+"wia auf d wöd kuma is",
+1
+],
+[
+"auf d wöd kuma soe",
+1
+],
+[
+"kuma san",
+1
+],
+[
+"auf d wöd kuma waa",
+1
+]
+],
+"grc:1081": [
+[
+"schlaungabruad",
+3
+],
+[
+"woxd",
+1
+]
+],
+"grc:1082": [
+[
+"gennesaret",
+1
+]
+],
+"grc:1084": [
+[
+"auf d wöd brochd hod",
+1
+]
+],
+"grc:1085": [
+[
+"oat",
+1
+]
+],
+"grc:1089": [
+[
+"wean schdeam",
+1
+],
+[
+"kosd ghobd hod",
+1
+]
+],
+"grc:1092": [
+[
+"weibauan",
+6
+]
+],
+"grc:1093": [
+[
+"ead",
+29
+],
+[
+"laund",
+8
+],
+[
+"geengd",
+2
+],
+[
+"fia laund",
+1
+],
+[
+"fia s laund",
+1
+],
+[
+"wöd",
+1
+],
+[
+"loch ead",
+1
+]
+],
+"grc:1096": [
+[
+"zuagaungan is",
+4
+],
+[
+"is gschäng",
+3
+],
+[
+"soe gschäng",
+3
+],
+[
+"wiad",
+3
+],
+[
+"bassiad san",
+3
+],
+[
+"wuan is",
+3
+],
+[
+"wean",
+3
+],
+[
+"gschäng is",
+2
+]
+],
+"grc:1097": [
+[
+"haum gmeakd",
+2
+],
+[
+"hod gmeakd",
+2
+],
+[
+"wissz",
+2
+],
+[
+"hod gschlofm",
+1
+],
+[
+"soe wissn",
+1
+],
+[
+"i hob kend",
+1
+],
+[
+"z wissn griagd",
+1
+],
+[
+"dafoan wiad",
+1
+]
+],
+"grc:11": [
+[
+"abraham",
+7
+]
+],
+"grc:1111": [
+[
+"haum graunzd",
+1
+]
+],
+"grc:1115": [
+[
+"golgota",
+1
+]
+],
+"grc:1116": [
+[
+"gomorra",
+1
+]
+],
+"grc:1118": [
+[
+"foda muada",
+1
+]
+],
+"grc:1120": [
+[
+"is knia gaungan",
+1
+],
+[
+"san in d knia gaungan",
+1
+]
+],
+"grc:1122": [
+[
+"biwegneissa",
+22
+]
+],
+"grc:1124": [
+[
+"biwe",
+3
+],
+[
+"gschriem",
+1
+]
+],
+"grc:1125": [
+[
+"schdäd",
+5
+],
+[
+"biwe schdäd",
+3
+],
+[
+"in da biwe schdäd",
+1
+],
+[
+"aufgschriem",
+1
+]
+],
+"grc:1127": [
+[
+"bleibz munta",
+4
+],
+[
+"munta bliim",
+1
+],
+[
+"munta bleim",
+1
+]
+],
+"grc:1131": [
+[
+"nokad",
+4
+]
+],
+"grc:1135": [
+[
+"oedn",
+9
+],
+[
+"oede",
+6
+],
+[
+"weibsbüd",
+6
+],
+[
+"weiwa",
+4
+],
+[
+"frau",
+2
+],
+[
+"muada",
+1
+],
+[
+"a weibsbüd",
+1
+]
+],
+"grc:1137": [
+[
+"egn",
+1
+],
+[
+"ekschdaa",
+1
+]
+],
+"grc:1138": [
+[
+"david",
+11
+],
+[
+"fon david",
+6
+]
+],
+"grc:1139": [
+[
+"deife ghobd haum",
+1
+],
+[
+"leid de wos an deife in si ghobd haum",
+1
+],
+[
+"de wos deifän in si ghobd haum",
+1
+],
+[
+"zwa deifän ghobd haum",
+1
+],
+[
+"deife ghobd hod",
+1
+],
+[
+"an deife ghobd hod",
+1
+],
+[
+"hod an deife",
+1
+]
+],
+"grc:1140": [
+[
+"deifän",
+6
+],
+[
+"deife",
+2
+],
+[
+"owadeife",
+2
+],
+[
+"dea",
+1
+]
+],
+"grc:1142": [
+[
+"deifän",
+1
+]
+],
+"grc:1147": [
+[
+"finga",
+1
+]
+],
+"grc:1155": [
+[
+"ausleichn",
+1
+]
+],
+"grc:1156": [
+[
+"schuedn",
+1
+]
+],
+"grc:1158": [
+[
+"daniel",
+1
+]
+],
+"grc:1161": [
+[
+"owa",
+193
+],
+[
+"und",
+41
+],
+[
+"wia",
+12
+],
+[
+"drauf",
+11
+],
+[
+"jezd",
+5
+],
+[
+"daun",
+2
+],
+[
+"aa",
+1
+],
+[
+"liawa",
+1
+]
+],
+"grc:1163": [
+[
+"muas",
+4
+],
+[
+"hedsd miassn",
+2
+],
+[
+"hedz miassn",
+1
+],
+[
+"miassad",
+1
+]
+],
+"grc:1165": [
+[
+"blamian",
+1
+]
+],
+"grc:1166": [
+[
+"hod zaagd",
+1
+],
+[
+"zaag",
+1
+],
+[
+"zaagn",
+1
+]
+],
+"grc:1169": [
+[
+"fedan",
+1
+]
+],
+"grc:1170": [
+[
+"gwissn mau",
+1
+]
+],
+"grc:1171": [
+[
+"schiache",
+1
+]
+],
+"grc:1173": [
+[
+"essn",
+1
+]
+],
+"grc:1176": [
+[
+"zea",
+2
+],
+[
+"zeen",
+1
+]
+],
+"grc:1179": [
+[
+"dekapolis",
+1
+]
+],
+"grc:1180": [
+[
+"fiazea",
+3
+]
+],
+"grc:1186": [
+[
+"baam",
+12
+]
+],
+"grc:1188": [
+[
+"rechz",
+8
+],
+[
+"rechde",
+2
+],
+[
+"rechde haund",
+2
+]
+],
+"grc:1189": [
+[
+"bitz",
+1
+]
+],
+"grc:1193": [
+[
+"leda",
+1
+]
+],
+"grc:1194": [
+[
+"haum ghaud",
+1
+]
+],
+"grc:1195": [
+[
+"bindn zaum",
+1
+]
+],
+"grc:1197": [
+[
+"bischln",
+1
+]
+],
+"grc:1198": [
+[
+"gfaungan",
+2
+]
+],
+"grc:1201": [
+[
+"heefm",
+1
+]
+],
+"grc:1204": [
+[
+"kum",
+1
+]
+],
+"grc:1205": [
+[
+"kumz",
+5
+],
+[
+"kumz hea",
+1
+]
+],
+"grc:1208": [
+[
+"zweitn",
+2
+],
+[
+"zweite",
+1
+],
+[
+"zweite moe",
+1
+]
+],
+"grc:1209": [
+[
+"aufnimd",
+5
+],
+[
+"nimd auf",
+2
+],
+[
+"aufnimd nimd auf",
+1
+],
+[
+"aunema",
+1
+]
+],
+"grc:121": [
+[
+"unschuedichs",
+1
+],
+[
+"unschuedich",
+1
+]
+],
+"grc:1210": [
+[
+"bindz zaum",
+2
+],
+[
+"bundn",
+2
+],
+[
+"zaumbindd",
+1
+],
+[
+"hod eigschberd",
+1
+],
+[
+"du bindsd",
+1
+],
+[
+"bindz",
+1
+],
+[
+"aunbundn is",
+1
+],
+[
+"haum zaumbundn",
+1
+]
+],
+"grc:1212": [
+[
+"fadrod",
+1
+]
+],
+"grc:1220": [
+[
+"an denar",
+3
+],
+[
+"denare",
+1
+],
+[
+"denar",
+1
+],
+[
+"auf an denar",
+1
+]
+],
+"grc:1223": [
+[
+"duach",
+13
+],
+[
+"weng",
+11
+],
+[
+"drum",
+10
+],
+[
+"wiaso",
+7
+],
+[
+"wäu",
+4
+],
+[
+"aus",
+2
+],
+[
+"bein",
+1
+],
+[
+"auf",
+1
+]
+],
+"grc:1227": [
+[
+"siagsd so vü",
+1
+]
+],
+"grc:1228": [
+[
+"deife",
+6
+]
+],
+"grc:123": [
+[
+"ufa",
+2
+]
+],
+"grc:1242": [
+[
+"bund",
+1
+]
+],
+"grc:1245": [
+[
+"wiad sauwa ausraama",
+1
+]
+],
+"grc:1247": [
+[
+"haum gholfm",
+2
+],
+[
+"haum aufgwoat",
+1
+],
+[
+"hod aufgwoat",
+1
+],
+[
+"eam aufwoat",
+1
+],
+[
+"aufwoat",
+1
+]
+],
+"grc:1249": [
+[
+"aufwoatn",
+2
+],
+[
+"aufwoata",
+1
+]
+],
+"grc:125": [
+[
+"ägyptn",
+4
+]
+],
+"grc:1252": [
+[
+"deidn",
+1
+],
+[
+"zweifüz",
+1
+]
+],
+"grc:1254": [
+[
+"hod ned lossn woen",
+1
+]
+],
+"grc:1259": [
+[
+"moch fridn",
+1
+]
+],
+"grc:1260": [
+[
+"haum hii und hea gredt",
+2
+],
+[
+"redz hii und hea",
+1
+]
+],
+"grc:1261": [
+[
+"gedaunkn",
+1
+]
+],
+"grc:1266": [
+[
+"haum aufdäud",
+1
+]
+],
+"grc:1271": [
+[
+"hian",
+1
+]
+],
+"grc:1276": [
+[
+"is umegfoan",
+1
+],
+[
+"umegfoan san",
+1
+]
+],
+"grc:1283": [
+[
+"ausraama",
+1
+]
+],
+"grc:1284": [
+[
+"hod zrissn",
+1
+]
+],
+"grc:1285": [
+[
+"eakläa",
+1
+],
+[
+"haum dazööd",
+1
+]
+],
+"grc:1287": [
+[
+"ausgschdraad hosd",
+1
+],
+[
+"ausgschdraad hob",
+1
+],
+[
+"wean ausanaundrenna",
+1
+]
+],
+"grc:129": [
+[
+"bluad",
+9
+],
+[
+"bluadgöd",
+1
+],
+[
+"bluadokka",
+1
+]
+],
+"grc:1294": [
+[
+"fadrad",
+1
+]
+],
+"grc:1295": [
+[
+"san xund wuan",
+1
+]
+],
+"grc:1299": [
+[
+"augschoffm",
+1
+]
+],
+"grc:1308": [
+[
+"mea weat",
+1
+],
+[
+"saz mea weat",
+1
+],
+[
+"mea weat is",
+1
+]
+],
+"grc:131": [
+[
+"bliad hod",
+1
+]
+],
+"grc:1310": [
+[
+"haum umadumdazööd",
+1
+],
+[
+"wiad dazööd",
+1
+]
+],
+"grc:1319": [
+[
+"leanan",
+1
+]
+],
+"grc:1320": [
+[
+"maasda",
+12
+]
+],
+"grc:1321": [
+[
+"hod beibrochd",
+4
+],
+[
+"beibringd",
+3
+],
+[
+"beibrochd",
+1
+],
+[
+"oes beibringan",
+1
+],
+[
+"beibrochd hod",
+1
+],
+[
+"beibringsd",
+1
+],
+[
+"hob beibrochd",
+1
+],
+[
+"eana augschoffm hod",
+1
+]
+],
+"grc:1322": [
+[
+"beibrochd",
+1
+],
+[
+"beibringan",
+1
+],
+[
+"beibringd",
+1
+]
+],
+"grc:1323": [
+[
+"zwa drachman",
+2
+]
+],
+"grc:1325": [
+[
+"gib",
+7
+],
+[
+"hod geem",
+7
+],
+[
+"wiad geem",
+6
+],
+[
+"gebz",
+4
+],
+[
+"geem",
+4
+],
+[
+"gibd",
+3
+],
+[
+"soe geem",
+2
+],
+[
+"griang",
+2
+]
+],
+"grc:1327": [
+[
+"wo zaumkuman",
+1
+]
+],
+"grc:1330": [
+[
+"ziagd",
+1
+]
+],
+"grc:1332": [
+[
+"zwa joa oed",
+1
+]
+],
+"grc:1342": [
+[
+"aaschdendichn",
+10
+],
+[
+"aaschdendicha",
+2
+],
+[
+"aaschdendiche",
+2
+],
+[
+"rechd leem",
+1
+],
+[
+"rechd",
+1
+],
+[
+"aaschdendich",
+1
+]
+],
+"grc:1343": [
+[
+"rechd",
+4
+],
+[
+"rechte",
+1
+],
+[
+"rechd duan",
+1
+],
+[
+"rechdn",
+1
+]
+],
+"grc:1344": [
+[
+"griagd rechd",
+1
+],
+[
+"wiasd freigschbrochn",
+1
+]
+],
+"grc:1350": [
+[
+"nezz",
+2
+]
+],
+"grc:1352": [
+[
+"drum",
+1
+]
+],
+"grc:1358": [
+[
+"eibrechn",
+2
+],
+[
+"eibrichd",
+1
+]
+],
+"grc:136": [
+[
+"lob",
+1
+]
+],
+"grc:1362": [
+[
+"doppet so",
+1
+]
+],
+"grc:1365": [
+[
+"hosd zweifüd",
+1
+],
+[
+"haum zweifüd",
+1
+]
+],
+"grc:1368": [
+[
+"fischz ausse",
+1
+]
+],
+"grc:1369": [
+[
+"damid ausanaundbring",
+1
+]
+],
+"grc:1371": [
+[
+"wiad schdikln haun",
+1
+]
+],
+"grc:1372": [
+[
+"hob duaschd ghobd",
+2
+],
+[
+"duaschdich",
+2
+],
+[
+"duaschd",
+1
+]
+],
+"grc:1375": [
+[
+"fafoegung",
+1
+]
+],
+"grc:1377": [
+[
+"fafoegn",
+4
+],
+[
+"fafoegd wean",
+1
+],
+[
+"haum fafoegd",
+1
+]
+],
+"grc:1380": [
+[
+"maanz",
+4
+],
+[
+"maansd",
+3
+],
+[
+"büdz eich ei",
+1
+],
+[
+"glaum",
+1
+],
+[
+"rechnz",
+1
+]
+],
+"grc:1385": [
+[
+"bodzn",
+3
+]
+],
+"grc:1388": [
+[
+"mid ana lisd",
+1
+]
+],
+"grc:1391": [
+[
+"bracht",
+5
+],
+[
+"fo bracht",
+1
+],
+[
+"brächdichn",
+1
+]
+],
+"grc:1392": [
+[
+"haum preisd",
+2
+],
+[
+"preisn",
+1
+],
+[
+"preisd wean",
+1
+]
+],
+"grc:1398": [
+[
+"diena",
+2
+]
+],
+"grc:140": [
+[
+"ausgsuachd hob",
+1
+]
+],
+"grc:1401": [
+[
+"diena",
+30
+]
+],
+"grc:1410": [
+[
+"kau",
+12
+],
+[
+"kenz",
+4
+],
+[
+"kausd",
+2
+],
+[
+"kenan",
+2
+],
+[
+"i kau",
+2
+],
+[
+"haum kenan",
+2
+],
+[
+"ken ma",
+1
+],
+[
+"hod kena",
+1
+]
+],
+"grc:1411": [
+[
+"wunda",
+7
+],
+[
+"mochd",
+3
+],
+[
+"kräfde",
+1
+],
+[
+"kenan",
+1
+]
+],
+"grc:1415": [
+[
+"meglich",
+3
+]
+],
+"grc:1417": [
+[
+"zwa",
+38
+],
+[
+"dea zwa",
+1
+],
+[
+"zwa schdik",
+1
+]
+],
+"grc:142": [
+[
+"nim",
+3
+],
+[
+"haum aufghobn",
+2
+],
+[
+"wean droong",
+1
+],
+[
+"reissd los",
+1
+],
+[
+"nemz",
+1
+],
+[
+"wiad weggnuman",
+1
+],
+[
+"haum gnuman",
+1
+],
+[
+"auf si nema",
+1
+]
+],
+"grc:1423": [
+[
+"schwea",
+1
+]
+],
+"grc:1424": [
+[
+"duat wo s untagäd",
+1
+],
+[
+"untagäd",
+1
+]
+],
+"grc:1427": [
+[
+"zwöf",
+13
+]
+],
+"grc:1430": [
+[
+"dächa",
+1
+],
+[
+"doch",
+1
+]
+],
+"grc:1432": [
+[
+"umasunzd",
+2
+]
+],
+"grc:1435": [
+[
+"opfa",
+8
+],
+[
+"gschenka",
+1
+]
+],
+"grc:1437": [
+[
+"waun",
+39
+],
+[
+"wea",
+2
+],
+[
+"aa",
+1
+],
+[
+"nua",
+1
+],
+[
+"one",
+1
+]
+],
+"grc:1438": [
+[
+"si söwa",
+9
+],
+[
+"midanaunda",
+5
+],
+[
+"eanare",
+4
+],
+[
+"si",
+3
+],
+[
+"eich",
+2
+],
+[
+"eich söwa",
+1
+],
+[
+"eanare söwa",
+1
+],
+[
+"ia söwa",
+1
+]
+],
+"grc:1439": [
+[
+"zuaglossn",
+1
+]
+],
+"grc:1441": [
+[
+"simasiebzk moe",
+1
+]
+],
+"grc:1448": [
+[
+"is scho fua da diar",
+4
+],
+[
+"knapp woan",
+1
+],
+[
+"kuma is",
+1
+],
+[
+"is scho do",
+1
+]
+],
+"grc:1451": [
+[
+"nimma weid",
+2
+],
+[
+"scho",
+1
+]
+],
+"grc:1453": [
+[
+"is aufgschdauntn",
+8
+],
+[
+"schdee auf",
+3
+],
+[
+"is aufgwekd wuan",
+3
+],
+[
+"wiad aufschdee",
+2
+],
+[
+"schdäz auf",
+2
+],
+[
+"wiad aufgwekd",
+2
+],
+[
+"wean aufschdee",
+2
+],
+[
+"wia aufgwochd is",
+1
+]
+],
+"grc:1454": [
+[
+"aufgwekd wuan woa",
+1
+]
+],
+"grc:1459": [
+[
+"hosd falossn",
+1
+]
+],
+"grc:1470": [
+[
+"gmischd hod",
+1
+]
+],
+"grc:1473": [
+[
+"mei",
+39
+],
+[
+"mi",
+38
+],
+[
+"ma",
+36
+],
+[
+"i",
+33
+],
+[
+"mia",
+30
+],
+[
+"uns",
+28
+],
+[
+"mein",
+20
+],
+[
+"meine",
+9
+]
+],
+"grc:1478": [
+[
+"hiskija",
+2
+]
+],
+"grc:1482": [
+[
+"unsrign",
+1
+],
+[
+"de wos ned zu d unsrign ghean",
+1
+],
+[
+"ned zu d unsrign ghead",
+1
+]
+],
+"grc:1484": [
+[
+"de wos ned zu d unsrign ghean",
+6
+],
+[
+"foeka",
+3
+],
+[
+"foek",
+2
+],
+[
+"ned zu d unsrign ghean",
+1
+],
+[
+"wos ned zu d unsrign ghean",
+1
+],
+[
+"aundare",
+1
+],
+[
+"föka",
+1
+]
+],
+"grc:1486": [
+[
+"hod oewäu",
+1
+]
+],
+"grc:1487": [
+[
+"waun",
+34
+],
+[
+"nua",
+11
+],
+[
+"ob",
+2
+],
+[
+"sunzd",
+1
+],
+[
+"deaf",
+1
+],
+[
+"oes",
+1
+],
+[
+"wos",
+1
+],
+[
+"sunsd",
+1
+]
+],
+"grc:1492": [
+[
+"wissz",
+5
+],
+[
+"waas",
+4
+],
+[
+"kenz",
+3
+],
+[
+"hod gwussd",
+3
+],
+[
+"ken",
+3
+],
+[
+"s wissz",
+1
+],
+[
+"waasd",
+1
+],
+[
+"wiss",
+1
+]
+],
+"grc:1504": [
+[
+"büd",
+1
+]
+],
+"grc:1510": [
+[
+"is",
+104
+],
+[
+"san",
+18
+],
+[
+"woa",
+12
+],
+[
+"woan",
+11
+],
+[
+"bisd",
+10
+],
+[
+"wiad sei",
+10
+],
+[
+"saz",
+9
+],
+[
+"ghead",
+8
+]
+],
+"grc:1515": [
+[
+"fridn",
+4
+]
+],
+"grc:1518": [
+[
+"fridn schdiftn",
+1
+]
+],
+"grc:1519": [
+[
+"in",
+84
+],
+[
+"ins",
+32
+],
+[
+"noch",
+17
+],
+[
+"auf",
+16
+],
+[
+"zu",
+8
+],
+[
+"damid",
+7
+],
+[
+"fia",
+7
+],
+[
+"zan",
+7
+]
+],
+"grc:1520": [
+[
+"ana",
+18
+],
+[
+"an",
+11
+],
+[
+"ane",
+7
+],
+[
+"anzichs",
+6
+],
+[
+"a",
+5
+],
+[
+"a anzichs",
+4
+],
+[
+"ans",
+4
+],
+[
+"aundare",
+2
+]
+],
+"grc:1522": [
+[
+"ghead wean",
+1
+]
+],
+"grc:1525": [
+[
+"gäz eine",
+3
+],
+[
+"is eine",
+2
+],
+[
+"einegee",
+2
+],
+[
+"kumz",
+2
+],
+[
+"einegäsd",
+2
+],
+[
+"eine is",
+2
+],
+[
+"san eine",
+2
+],
+[
+"kum eine",
+2
+]
+],
+"grc:1531": [
+[
+"einegäd",
+1
+]
+],
+"grc:1533": [
+[
+"bring",
+1
+]
+],
+"grc:1537": [
+[
+"aus",
+22
+],
+[
+"fo",
+21
+],
+[
+"fon",
+7
+],
+[
+"rechz",
+7
+],
+[
+"mid",
+6
+],
+[
+"linx",
+5
+],
+[
+"noch",
+2
+],
+[
+"auf",
+2
+]
+],
+"grc:1538": [
+[
+"an jedn",
+1
+],
+[
+"jeda",
+1
+],
+[
+"jedn",
+1
+],
+[
+"noch n aundan",
+1
+]
+],
+"grc:154": [
+[
+"bitz",
+4
+],
+[
+"frogd",
+3
+],
+[
+"bitn",
+2
+],
+[
+"waun frogd",
+1
+],
+[
+"wü",
+1
+],
+[
+"hod bitn",
+1
+],
+[
+"um bitn",
+1
+],
+[
+"hod um gfrogd",
+1
+]
+],
+"grc:1540": [
+[
+"hundadfoch",
+2
+],
+[
+"hundad",
+2
+]
+],
+"grc:1543": [
+[
+"soedodnkapo",
+3
+],
+[
+"a soedodnkapo",
+1
+]
+],
+"grc:1544": [
+[
+"hod ausgjaukd",
+2
+],
+[
+"jaukd aus",
+2
+],
+[
+"ausjaukn",
+2
+],
+[
+"ausjauk",
+2
+],
+[
+"hoed ausse",
+2
+],
+[
+"i nim ausse",
+1
+],
+[
+"nim ausse",
+1
+],
+[
+"aussenema kausd",
+1
+]
+],
+"grc:1554": [
+[
+"hod in bochd geem",
+1
+],
+[
+"wiad in bochd geem",
+1
+]
+],
+"grc:156": [
+[
+"grund",
+1
+],
+[
+"weng wos fadaumd hod",
+1
+]
+],
+"grc:1562": [
+[
+"haum auszoong",
+2
+]
+],
+"grc:1563": [
+[
+"duat",
+26
+],
+[
+"duathii",
+1
+],
+[
+"noch duat",
+1
+]
+],
+"grc:1564": [
+[
+"fo duat",
+11
+],
+[
+"do",
+1
+]
+],
+"grc:1565": [
+[
+"dera",
+13
+],
+[
+"de",
+11
+],
+[
+"den",
+10
+],
+[
+"dea",
+5
+],
+[
+"des",
+3
+],
+[
+"sööm",
+2
+],
+[
+"duat",
+2
+],
+[
+"zeid",
+1
+]
+],
+"grc:1577": [
+[
+"gmaa",
+3
+]
+],
+"grc:1581": [
+[
+"wiad umghaud",
+2
+],
+[
+"hok oo",
+2
+]
+],
+"grc:1584": [
+[
+"wean leichdn",
+1
+]
+],
+"grc:1588": [
+[
+"ausgsuachdn",
+3
+],
+[
+"ausgsuachd",
+1
+]
+],
+"grc:1590": [
+[
+"kipn um",
+1
+]
+],
+"grc:1598": [
+[
+"du soesd auf d prob schdön",
+1
+]
+],
+"grc:1605": [
+[
+"san baff gwesn",
+3
+],
+[
+"san gaunz baff gwesn",
+1
+]
+],
+"grc:1607": [
+[
+"aussekumd",
+2
+],
+[
+"san ausse",
+1
+],
+[
+"kumd",
+1
+],
+[
+"weg san",
+1
+]
+],
+"grc:1610": [
+[
+"reissz aus",
+1
+],
+[
+"wiad ausgrissn",
+1
+]
+],
+"grc:1614": [
+[
+"hod ausgschdrekd",
+5
+],
+[
+"schdrek aus",
+1
+]
+],
+"grc:1621": [
+[
+"beidlz oo",
+1
+]
+],
+"grc:1622": [
+[
+"aussn",
+1
+]
+],
+"grc:1623": [
+[
+"sexde",
+1
+],
+[
+"sexdn",
+1
+]
+],
+"grc:1631": [
+[
+"aussedreim",
+1
+]
+],
+"grc:1632": [
+[
+"rinnd aus",
+1
+],
+[
+"fagossn wuan is",
+1
+],
+[
+"fagossn wiad",
+1
+]
+],
+"grc:1636": [
+[
+"ööbeag",
+3
+]
+],
+"grc:1637": [
+[
+"öö",
+3
+]
+],
+"grc:1645": [
+[
+"leichd",
+1
+]
+],
+"grc:1646": [
+[
+"glanste",
+2
+],
+[
+"glansdn",
+2
+],
+[
+"glanstn",
+1
+]
+],
+"grc:1648": [
+[
+"eleasar eleasar",
+1
+]
+],
+"grc:165": [
+[
+"wöd",
+6
+],
+[
+"zeid",
+1
+],
+[
+"nia",
+1
+]
+],
+"grc:1651": [
+[
+"hoed fua",
+1
+]
+],
+"grc:1653": [
+[
+"daboam",
+3
+],
+[
+"daboam di",
+2
+],
+[
+"wiad si daboaman",
+1
+],
+[
+"daboama",
+1
+],
+[
+"daboamd hob",
+1
+]
+],
+"grc:1654": [
+[
+"fia d oaman",
+2
+],
+[
+"gschenk fia d oaman",
+1
+]
+],
+"grc:1655": [
+[
+"si daboaman",
+1
+]
+],
+"grc:1656": [
+[
+"daboaman",
+3
+]
+],
+"grc:1658": [
+[
+"frei",
+1
+]
+],
+"grc:166": [
+[
+"äwiche",
+6
+]
+],
+"grc:1662": [
+[
+"eljakim eljakim",
+1
+]
+],
+"grc:1664": [
+[
+"eliud",
+2
+]
+],
+"grc:167": [
+[
+"unsauwas",
+1
+]
+],
+"grc:1679": [
+[
+"wean hoffm",
+1
+]
+],
+"grc:1683": [
+[
+"mia",
+1
+]
+],
+"grc:1684": [
+[
+"is eigschdiing",
+3
+],
+[
+"eigschdiing is",
+1
+],
+[
+"eischdeing",
+1
+]
+],
+"grc:1686": [
+[
+"eidunkd hod",
+1
+]
+],
+"grc:1689": [
+[
+"schauz au",
+1
+],
+[
+"hod augschaud",
+1
+]
+],
+"grc:169": [
+[
+"unsauwan",
+1
+],
+[
+"unsauwa",
+1
+]
+],
+"grc:1690": [
+[
+"hod uandlich augschoffm",
+1
+]
+],
+"grc:1694": [
+[
+"immanuel",
+1
+]
+],
+"grc:1699": [
+[
+"mein",
+1
+],
+[
+"meine sochn",
+1
+],
+[
+"i",
+1
+],
+[
+"meinige",
+1
+]
+],
+"grc:1702": [
+[
+"haum pflanzd",
+2
+],
+[
+"eam augschmiad haum",
+1
+],
+[
+"pflanzn",
+1
+],
+[
+"pflanzd ghobd haum",
+1
+]
+],
+"grc:1706": [
+[
+"eifoed",
+1
+]
+],
+"grc:1711": [
+[
+"gschäfd",
+1
+]
+],
+"grc:1713": [
+[
+"händla",
+1
+]
+],
+"grc:1714": [
+[
+"fabrena lossn",
+1
+]
+],
+"grc:1715": [
+[
+"fua",
+14
+],
+[
+"fua hea",
+1
+],
+[
+"fua aug",
+1
+]
+],
+"grc:1716": [
+[
+"haum gschbuckd",
+1
+],
+[
+"haum augschbuckd",
+1
+]
+],
+"grc:1718": [
+[
+"san easchinan",
+1
+]
+],
+"grc:1722": [
+[
+"in",
+116
+],
+[
+"im",
+30
+],
+[
+"bei",
+29
+],
+[
+"mid",
+19
+],
+[
+"aum",
+17
+],
+[
+"auf",
+10
+],
+[
+"zu",
+8
+],
+[
+"waun",
+5
+]
+],
+"grc:1727": [
+[
+"geengwind",
+1
+]
+],
+"grc:173": [
+[
+"doanschdaun",
+5
+]
+],
+"grc:1733": [
+[
+"öf",
+1
+]
+],
+"grc:1734": [
+[
+"öfde",
+2
+]
+],
+"grc:1742": [
+[
+"gwaund",
+5
+],
+[
+"hochzeidsgwaund",
+2
+]
+],
+"grc:1746": [
+[
+"aunziang",
+1
+],
+[
+"hod aughobd",
+1
+],
+[
+"haum auzoong",
+1
+]
+],
+"grc:175": [
+[
+"ka frichd",
+1
+]
+],
+"grc:1752": [
+[
+"weng",
+6
+],
+[
+"drum",
+1
+]
+],
+"grc:1754": [
+[
+"kau duan",
+1
+]
+],
+"grc:1760": [
+[
+"si iwalegd hod",
+1
+],
+[
+"denkz",
+1
+]
+],
+"grc:1761": [
+[
+"wos si denkn",
+1
+],
+[
+"si denkn",
+1
+]
+],
+"grc:1766": [
+[
+"neinde",
+2
+],
+[
+"neindn",
+1
+]
+],
+"grc:1767": [
+[
+"neinaneinzk",
+2
+]
+],
+"grc:1768": [
+[
+"neinaneinzk",
+2
+]
+],
+"grc:1777": [
+[
+"ghead",
+4
+],
+[
+"fadiand",
+1
+]
+],
+"grc:1778": [
+[
+"gebood",
+1
+]
+],
+"grc:1779": [
+[
+"leich",
+1
+]
+],
+"grc:1781": [
+[
+"hod augschoffm",
+2
+],
+[
+"wiad augschoffm",
+1
+],
+[
+"i augschoffm hob",
+1
+]
+],
+"grc:1782": [
+[
+"fo do",
+1
+]
+],
+"grc:1785": [
+[
+"gebood",
+4
+],
+[
+"gebode",
+2
+]
+],
+"grc:1787": [
+[
+"inwendich",
+1
+]
+],
+"grc:1788": [
+[
+"wean in ean hoedn",
+1
+]
+],
+"grc:1794": [
+[
+"hod eigwikld",
+1
+]
+],
+"grc:18": [
+[
+"guads",
+5
+],
+[
+"guada",
+4
+],
+[
+"guad",
+3
+],
+[
+"guadn",
+2
+],
+[
+"guade",
+2
+]
+],
+"grc:1803": [
+[
+"sex",
+1
+]
+],
+"grc:1807": [
+[
+"reis aus",
+2
+]
+],
+"grc:1816": [
+[
+"san aufgaungan",
+1
+]
+],
+"grc:1831": [
+[
+"is ausse",
+7
+],
+[
+"ausse is",
+5
+],
+[
+"san ausse",
+4
+],
+[
+"gäz ausse",
+3
+],
+[
+"kumd",
+2
+],
+[
+"hobz",
+2
+],
+[
+"kumsd aussa",
+1
+],
+[
+"san aussakuman",
+1
+]
+],
+"grc:1832": [
+[
+"deaf",
+7
+],
+[
+"deafm",
+1
+],
+[
+"deafsd",
+1
+]
+],
+"grc:1833": [
+[
+"schauz",
+1
+],
+[
+"frogz noch",
+1
+]
+],
+"grc:1835": [
+[
+"sechzkfoch",
+2
+]
+],
+"grc:1839": [
+[
+"san baff gwesn",
+1
+]
+],
+"grc:1843": [
+[
+"haum zuagem",
+1
+],
+[
+"i preis",
+1
+]
+],
+"grc:1844": [
+[
+"beschwea",
+1
+]
+],
+"grc:1849": [
+[
+"rechd",
+6
+],
+[
+"mochd",
+2
+],
+[
+"sogn",
+1
+],
+[
+"befee",
+1
+]
+],
+"grc:185": [
+[
+"unschuedich",
+1
+]
+],
+"grc:1854": [
+[
+"aus",
+3
+],
+[
+"draussd",
+3
+],
+[
+"aussehaun",
+1
+],
+[
+"weg",
+1
+],
+[
+"ausse",
+1
+]
+],
+"grc:1855": [
+[
+"aussn",
+3
+]
+],
+"grc:1857": [
+[
+"gaunz draussd",
+3
+]
+],
+"grc:1859": [
+[
+"feiadäg",
+2
+]
+],
+"grc:1869": [
+[
+"wia aufgschaud haum",
+1
+]
+],
+"grc:1875": [
+[
+"waun",
+1
+]
+],
+"grc:188": [
+[
+"nu imma",
+1
+]
+],
+"grc:1881": [
+[
+"wean aufschdee",
+1
+]
+],
+"grc:1883": [
+[
+"drauf",
+5
+],
+[
+"iwa",
+2
+],
+[
+"oom auf",
+1
+]
+],
+"grc:1887": [
+[
+"nexdn dog",
+1
+]
+],
+"grc:189": [
+[
+"dazööd",
+2
+],
+[
+"ghead",
+1
+]
+],
+"grc:1893": [
+[
+"wäu",
+3
+]
+],
+"grc:190": [
+[
+"san nochgaungan",
+11
+],
+[
+"san noch",
+2
+],
+[
+"kum mid",
+2
+],
+[
+"is nochgaungan",
+2
+],
+[
+"noch san",
+1
+],
+[
+"i gä noch",
+1
+],
+[
+"is mid gaungan",
+1
+],
+[
+"nochgäd",
+1
+]
+],
+"grc:1905": [
+[
+"haum gfrogd",
+3
+],
+[
+"hod gfrogd",
+2
+],
+[
+"haum bitn",
+1
+],
+[
+"gfrogd",
+1
+],
+[
+"frong",
+1
+]
+],
+"grc:1909": [
+[
+"auf",
+54
+],
+[
+"iwa",
+22
+],
+[
+"geng",
+5
+],
+[
+"zu",
+3
+],
+[
+"an",
+3
+],
+[
+"aum",
+3
+],
+[
+"in",
+3
+],
+[
+"fo",
+2
+]
+],
+"grc:191": [
+[
+"hobz ghead",
+6
+],
+[
+"hean",
+6
+],
+[
+"heat",
+6
+],
+[
+"ghead haum",
+6
+],
+[
+"wia ghead hod",
+4
+],
+[
+"ghead hod",
+4
+],
+[
+"wia ghead haum",
+4
+],
+[
+"soe huachn",
+3
+]
+],
+"grc:1910": [
+[
+"griddn",
+1
+]
+],
+"grc:1911": [
+[
+"flikd",
+1
+],
+[
+"haum glegd",
+1
+]
+],
+"grc:1915": [
+[
+"flekal",
+1
+]
+],
+"grc:1918": [
+[
+"soe heiratn",
+1
+]
+],
+"grc:192": [
+[
+"fressarei",
+1
+]
+],
+"grc:1921": [
+[
+"kenz",
+2
+],
+[
+"kend",
+2
+],
+[
+"dakend haum",
+1
+],
+[
+"haum dakend",
+1
+]
+],
+"grc:1923": [
+[
+"aufschrifd",
+1
+]
+],
+"grc:1925": [
+[
+"zaagd",
+1
+],
+[
+"zaagz",
+1
+],
+[
+"haum zaagd",
+1
+]
+],
+"grc:1929": [
+[
+"gibd",
+2
+]
+],
+"grc:1934": [
+[
+"wuin",
+2
+],
+[
+"hinta san hea",
+1
+]
+],
+"grc:1937": [
+[
+"glusd",
+1
+],
+[
+"hedn gean",
+1
+]
+],
+"grc:1940": [
+[
+"hod si xezzd",
+1
+]
+],
+"grc:1941": [
+[
+"ghaassn haum",
+1
+]
+],
+"grc:1949": [
+[
+"hod packd",
+1
+]
+],
+"grc:1950": [
+[
+"haum fagessn",
+1
+]
+],
+"grc:1964": [
+[
+"soesd foesch schwean",
+1
+]
+],
+"grc:1967": [
+[
+"jedn dog brauchn",
+1
+]
+],
+"grc:1978": [
+[
+"bekaundn",
+1
+]
+],
+"grc:198": [
+[
+"hod genau ausgfrogd",
+1
+],
+[
+"ausgfrogd hod",
+1
+]
+],
+"grc:1980": [
+[
+"hobz kimmad",
+2
+]
+],
+"grc:1982": [
+[
+"hod eighüd",
+1
+]
+],
+"grc:199": [
+[
+"genau",
+1
+]
+],
+"grc:1994": [
+[
+"soe zrukkuman",
+1
+],
+[
+"gee zruk",
+1
+],
+[
+"umdraan",
+1
+],
+[
+"zrukgee",
+1
+]
+],
+"grc:1996": [
+[
+"zaumhoen",
+1
+],
+[
+"zaumhoed",
+1
+],
+[
+"wean zaumhoen",
+1
+]
+],
+"grc:200": [
+[
+"heischreckn",
+1
+]
+],
+"grc:2007": [
+[
+"leeg",
+1
+],
+[
+"aufleegd",
+1
+],
+[
+"hod aufglegd",
+1
+],
+[
+"haum glegd",
+1
+],
+[
+"lodn",
+1
+],
+[
+"haum gsezzd",
+1
+],
+[
+"haum aufgschriem",
+1
+]
+],
+"grc:2008": [
+[
+"hod ausgschimpfd",
+2
+],
+[
+"haum ausgschimpfd",
+2
+],
+[
+"hod uandlich augschoffm",
+1
+],
+[
+"auszschimpfm",
+1
+]
+],
+"grc:2010": [
+[
+"los",
+1
+],
+[
+"hod dalaubd",
+1
+]
+],
+"grc:2012": [
+[
+"fawoeda",
+1
+]
+],
+"grc:2020": [
+[
+"frua liachd",
+1
+]
+],
+"grc:2033": [
+[
+"sim",
+7
+],
+[
+"simasiebzk",
+1
+],
+[
+"simtn",
+1
+]
+],
+"grc:2034": [
+[
+"sim moe",
+2
+]
+],
+"grc:2038": [
+[
+"duan",
+1
+],
+[
+"oawan",
+1
+],
+[
+"hod goawad",
+1
+],
+[
+"si hod dau",
+1
+]
+],
+"grc:2040": [
+[
+"oawada",
+6
+]
+],
+"grc:2041": [
+[
+"duan",
+2
+],
+[
+"duaz",
+1
+],
+[
+"duad",
+1
+],
+[
+"des duad",
+1
+],
+[
+"schens",
+1
+]
+],
+"grc:2044": [
+[
+"wia dazöön",
+1
+]
+],
+"grc:2046": [
+[
+"xogd wuan is",
+10
+],
+[
+"xogd hod",
+6
+],
+[
+"gredt hod",
+2
+],
+[
+"sog",
+2
+],
+[
+"wiad song",
+2
+],
+[
+"is xogd wuan",
+1
+],
+[
+"kausd song",
+1
+],
+[
+"wean song",
+1
+]
+],
+"grc:2047": [
+[
+"aaschichd",
+1
+]
+],
+"grc:2048": [
+[
+"aaschichd",
+7
+]
+],
+"grc:2049": [
+[
+"gäd zgrund",
+1
+]
+],
+"grc:2050": [
+[
+"aaschichd mochd",
+1
+]
+],
+"grc:2051": [
+[
+"wiad schdreidn",
+1
+]
+],
+"grc:2055": [
+[
+"gaas",
+1
+]
+],
+"grc:2056": [
+[
+"gaas",
+1
+]
+],
+"grc:206": [
+[
+"end",
+1
+],
+[
+"aundan",
+1
+]
+],
+"grc:2064": [
+[
+"kumd",
+18
+],
+[
+"is kuma",
+14
+],
+[
+"kuma",
+12
+],
+[
+"san kuma",
+8
+],
+[
+"kum",
+6
+],
+[
+"kuman",
+4
+],
+[
+"kuma is",
+4
+],
+[
+"is",
+3
+]
+],
+"grc:2065": [
+[
+"haum bitn",
+1
+],
+[
+"hod gfrogd",
+1
+],
+[
+"frogsd",
+1
+],
+[
+"frog",
+1
+]
+],
+"grc:2068": [
+[
+"isd",
+3
+],
+[
+"gessn haum",
+3
+],
+[
+"hod gessn",
+1
+],
+[
+"z essn",
+1
+],
+[
+"essn",
+1
+],
+[
+"fressn",
+1
+],
+[
+"wia gessn haum",
+1
+]
+],
+"grc:2074": [
+[
+"hezron hezron",
+1
+]
+],
+"grc:2078": [
+[
+"lezdn",
+8
+],
+[
+"end",
+1
+],
+[
+"lezde",
+1
+]
+],
+"grc:208": [
+[
+"hobz aufghobn",
+1
+]
+],
+"grc:2080": [
+[
+"eine",
+1
+]
+],
+"grc:2081": [
+[
+"drin",
+3
+],
+[
+"inwendich",
+1
+]
+],
+"grc:2083": [
+[
+"freind",
+2
+],
+[
+"mei freind",
+1
+]
+],
+"grc:2087": [
+[
+"aundan",
+4
+],
+[
+"aundare",
+3
+],
+[
+"nu ana",
+1
+],
+[
+"nexde",
+1
+]
+],
+"grc:2089": [
+[
+"wia nu",
+3
+],
+[
+"nu",
+3
+],
+[
+"mea",
+1
+],
+[
+"hob nu",
+1
+]
+],
+"grc:2090": [
+[
+"heagrichd is",
+2
+],
+[
+"richdz hea",
+1
+],
+[
+"heagrichd hod",
+1
+],
+[
+"is heagrichd",
+1
+],
+[
+"ma heagrichdn",
+1
+],
+[
+"haum heagrichd",
+1
+]
+],
+"grc:2092": [
+[
+"featich",
+2
+],
+[
+"beraad",
+2
+]
+],
+"grc:2094": [
+[
+"joa",
+1
+]
+],
+"grc:2095": [
+[
+"guad gmochd",
+2
+]
+],
+"grc:2097": [
+[
+"griang guade bosd",
+1
+]
+],
+"grc:2098": [
+[
+"guade bosd",
+4
+]
+],
+"grc:21": [
+[
+"juchazz",
+1
+]
+],
+"grc:2105": [
+[
+"schens wedda",
+1
+]
+],
+"grc:2106": [
+[
+"hob i freid",
+1
+],
+[
+"freid hob",
+1
+],
+[
+"hob mei freid",
+1
+]
+],
+"grc:2107": [
+[
+"woen",
+1
+]
+],
+"grc:211": [
+[
+"an fläschal aus alabasta",
+1
+]
+],
+"grc:2112": [
+[
+"glei",
+11
+]
+],
+"grc:2117": [
+[
+"glei",
+5
+],
+[
+"grod",
+1
+]
+],
+"grc:2120": [
+[
+"a guade glegnheid",
+1
+]
+],
+"grc:2123": [
+[
+"leichda",
+2
+]
+],
+"grc:2127": [
+[
+"gsengd",
+2
+],
+[
+"sengn gschbrochn",
+1
+],
+[
+"gsengd hod",
+1
+],
+[
+"hod an sengn gschbrochn",
+1
+]
+],
+"grc:2132": [
+[
+"einich wiasd",
+1
+]
+],
+"grc:2134": [
+[
+"dazua gmochd",
+1
+],
+[
+"dazua gmochd haum",
+1
+]
+],
+"grc:2135": [
+[
+"eunuchn",
+3
+]
+],
+"grc:2147": [
+[
+"findd",
+6
+],
+[
+"hod gfundn",
+5
+],
+[
+"findz",
+3
+],
+[
+"wiad findn",
+2
+],
+[
+"hod si aussagschdöd",
+1
+],
+[
+"gfundn hobz",
+1
+],
+[
+"findn",
+1
+],
+[
+"hob gfundn",
+1
+]
+],
+"grc:2149": [
+[
+"bequem",
+1
+]
+],
+"grc:2168": [
+[
+"hod dankd",
+2
+]
+],
+"grc:217": [
+[
+"soez",
+2
+]
+],
+"grc:2176": [
+[
+"linx",
+5
+]
+],
+"grc:218": [
+[
+"schmia öö",
+1
+]
+],
+"grc:2190": [
+[
+"feind",
+7
+]
+],
+"grc:2191": [
+[
+"schlaungabruad",
+3
+]
+],
+"grc:2192": [
+[
+"hod",
+20
+],
+[
+"hobz",
+7
+],
+[
+"haum",
+4
+],
+[
+"hosd",
+4
+],
+[
+"marodn",
+3
+],
+[
+"hod ghobd",
+3
+],
+[
+"ghobd haum",
+3
+],
+[
+"ghobd hod",
+3
+]
+],
+"grc:2193": [
+[
+"bis",
+40
+],
+[
+"bis zu",
+3
+],
+[
+"wia laung",
+2
+],
+[
+"solaung",
+1
+],
+[
+"bis duat",
+1
+],
+[
+"dawäu",
+1
+],
+[
+"das",
+1
+]
+],
+"grc:2194": [
+[
+"sebulon",
+1
+],
+[
+"fo sebulon",
+1
+]
+],
+"grc:2196": [
+[
+"serach",
+1
+]
+],
+"grc:2197": [
+[
+"zacharias",
+1
+]
+],
+"grc:2198": [
+[
+"lewentichn",
+3
+],
+[
+"lebd",
+1
+],
+[
+"wiad s leem",
+1
+],
+[
+"glebd hod",
+1
+]
+],
+"grc:2199": [
+[
+"zebedäus",
+5
+],
+[
+"fon zebedäus",
+1
+]
+],
+"grc:220": [
+[
+"hau",
+3
+]
+],
+"grc:2210": [
+[
+"faliad",
+1
+]
+],
+"grc:2212": [
+[
+"suachz",
+3
+],
+[
+"suachd",
+3
+],
+[
+"suachn",
+2
+],
+[
+"woen haum",
+1
+],
+[
+"haum woen",
+1
+],
+[
+"wuin",
+1
+],
+[
+"hedn gean",
+1
+],
+[
+"hod xuachd",
+1
+]
+],
+"grc:2215": [
+[
+"unkraud",
+8
+]
+],
+"grc:2216": [
+[
+"serubbabel",
+2
+]
+],
+"grc:2218": [
+[
+"joch",
+2
+]
+],
+"grc:2219": [
+[
+"germ",
+4
+]
+],
+"grc:2220": [
+[
+"aufgaungan is",
+1
+]
+],
+"grc:2222": [
+[
+"leem",
+7
+]
+],
+"grc:2223": [
+[
+"giatl",
+2
+]
+],
+"grc:2228": [
+[
+"oda",
+57
+],
+[
+"oes wia",
+4
+],
+[
+"oes",
+3
+],
+[
+"und",
+1
+],
+[
+"entweda",
+1
+],
+[
+"endweda",
+1
+]
+],
+"grc:2232": [
+[
+"schdodhoeda",
+8
+],
+[
+"fiaschdn",
+2
+]
+],
+"grc:2233": [
+[
+"ana füad",
+1
+]
+],
+"grc:2235": [
+[
+"scho",
+7
+]
+],
+"grc:2238": [
+[
+"minzn",
+1
+]
+],
+"grc:224": [
+[
+"mö",
+1
+]
+],
+"grc:2240": [
+[
+"kumd",
+3
+],
+[
+"wean kuman",
+1
+]
+],
+"grc:2241": [
+[
+"eli eli",
+1
+]
+],
+"grc:2243": [
+[
+"elias",
+9
+]
+],
+"grc:2244": [
+[
+"leem",
+1
+]
+],
+"grc:2246": [
+[
+"sun",
+5
+]
+],
+"grc:225": [
+[
+"a wiaklich is",
+1
+]
+],
+"grc:2250": [
+[
+"dog",
+39
+],
+[
+"zeid",
+4
+],
+[
+"de dog",
+1
+],
+[
+"heit",
+1
+]
+],
+"grc:2264": [
+[
+"herodes",
+13
+]
+],
+"grc:2265": [
+[
+"herodiana",
+1
+]
+],
+"grc:2266": [
+[
+"herodias",
+2
+]
+],
+"grc:2268": [
+[
+"jesaias",
+6
+]
+],
+"grc:227": [
+[
+"grodaus",
+1
+]
+],
+"grc:2280": [
+[
+"thaddäus",
+1
+]
+],
+"grc:2281": [
+[
+"sää",
+15
+],
+[
+"zan sää",
+1
+]
+],
+"grc:2283": [
+[
+"tamar",
+1
+]
+],
+"grc:2288": [
+[
+"schdeam",
+3
+],
+[
+"dod",
+2
+],
+[
+"fon dod",
+1
+]
+],
+"grc:2289": [
+[
+"umbringa lossn",
+2
+],
+[
+"wean umbringa lossn",
+1
+]
+],
+"grc:229": [
+[
+"wean moen",
+1
+]
+],
+"grc:2290": [
+[
+"begrom",
+3
+]
+],
+"grc:2293": [
+[
+"kobf hoch",
+3
+]
+],
+"grc:2296": [
+[
+"haum gschdaund",
+3
+],
+[
+"hod si gwundad",
+1
+],
+[
+"san baff gwesn",
+1
+],
+[
+"haum si gwundad",
+1
+],
+[
+"baff woa",
+1
+]
+],
+"grc:2297": [
+[
+"wunda",
+1
+]
+],
+"grc:2298": [
+[
+"wunda",
+1
+]
+],
+"grc:23": [
+[
+"haum si gifd",
+3
+]
+],
+"grc:230": [
+[
+"wiaklich",
+2
+],
+[
+"gaunz sicha",
+1
+]
+],
+"grc:2300": [
+[
+"säng",
+3
+],
+[
+"auschaud",
+1
+]
+],
+"grc:2307": [
+[
+"wos wü",
+2
+],
+[
+"wos wüsd",
+1
+],
+[
+"wü",
+1
+],
+[
+"wos woen hod",
+1
+],
+[
+"wüsd",
+1
+]
+],
+"grc:2309": [
+[
+"wü",
+12
+],
+[
+"wüsd",
+7
+],
+[
+"woez",
+4
+],
+[
+"hod woen",
+3
+],
+[
+"wuitz",
+2
+],
+[
+"wuin",
+2
+],
+[
+"woen haum",
+2
+],
+[
+"woen hod",
+1
+]
+],
+"grc:2311": [
+[
+"woa baud",
+1
+]
+],
+"grc:2316": [
+[
+"heagod",
+47
+],
+[
+"fon heagod",
+3
+]
+],
+"grc:2322": [
+[
+"leid haus",
+1
+]
+],
+"grc:2323": [
+[
+"hod xund gmochd",
+9
+],
+[
+"xund mochn",
+3
+],
+[
+"moch xund",
+1
+],
+[
+"xund gmochd",
+1
+],
+[
+"mochz xund",
+1
+],
+[
+"is xund gwesn",
+1
+]
+],
+"grc:2325": [
+[
+"eantn",
+1
+],
+[
+"eantsd",
+1
+],
+[
+"eant",
+1
+]
+],
+"grc:2326": [
+[
+"eantn",
+6
+]
+],
+"grc:2327": [
+[
+"schnitta",
+2
+]
+],
+"grc:233": [
+[
+"soe soezn",
+1
+]
+],
+"grc:2330": [
+[
+"summa",
+1
+]
+],
+"grc:2334": [
+[
+"zuagschaud haum",
+1
+],
+[
+"noch schaun",
+1
+]
+],
+"grc:2337": [
+[
+"bobbaln",
+1
+],
+[
+"schdüün",
+1
+]
+],
+"grc:2338": [
+[
+"frau",
+1
+]
+],
+"grc:2343": [
+[
+"sammlz",
+2
+]
+],
+"grc:2344": [
+[
+"schoz",
+3
+],
+[
+"schozkistl",
+3
+],
+[
+"schäzz",
+2
+],
+[
+"schozkistln",
+1
+]
+],
+"grc:2346": [
+[
+"schmoe",
+1
+]
+],
+"grc:2347": [
+[
+"nod",
+3
+],
+[
+"schlechd gäd",
+1
+]
+],
+"grc:2348": [
+[
+"san dood",
+1
+]
+],
+"grc:235": [
+[
+"sondan",
+22
+],
+[
+"owa",
+4
+],
+[
+"naa",
+2
+],
+[
+"nua",
+2
+],
+[
+"oda",
+2
+],
+[
+"und",
+1
+]
+],
+"grc:2350": [
+[
+"bahöö gmochd haum",
+1
+]
+],
+"grc:2351": [
+[
+"aufruar",
+2
+]
+],
+"grc:2354": [
+[
+"haum klogliada gsunga",
+1
+]
+],
+"grc:2359": [
+[
+"hoa",
+2
+],
+[
+"kamööhoa",
+1
+]
+],
+"grc:2360": [
+[
+"daschrekd",
+1
+]
+],
+"grc:2362": [
+[
+"dron",
+3
+],
+[
+"droon",
+1
+],
+[
+"drone",
+1
+]
+],
+"grc:2364": [
+[
+"dochda",
+8
+]
+],
+"grc:2373": [
+[
+"is fuchdig wuan",
+1
+]
+],
+"grc:2374": [
+[
+"diar",
+4
+]
+],
+"grc:2378": [
+[
+"opfa",
+2
+]
+],
+"grc:2379": [
+[
+"opfadisch",
+6
+]
+],
+"grc:2380": [
+[
+"san gschlochd",
+1
+]
+],
+"grc:2381": [
+[
+"thomas",
+1
+]
+],
+"grc:2384": [
+[
+"jakob",
+4
+],
+[
+"jakob jakob",
+1
+]
+],
+"grc:2385": [
+[
+"jakobus",
+6
+]
+],
+"grc:2390": [
+[
+"wiad xund",
+1
+],
+[
+"is xund wuan",
+1
+],
+[
+"xund moch",
+1
+],
+[
+"is xund gwesn",
+1
+]
+],
+"grc:2395": [
+[
+"dokta",
+1
+]
+],
+"grc:2397": [
+[
+"ausgschaud",
+1
+]
+],
+"grc:2398": [
+[
+"si",
+3
+],
+[
+"alaa",
+2
+],
+[
+"sei eigane",
+1
+],
+[
+"si alaa",
+1
+],
+[
+"sein",
+1
+],
+[
+"seine",
+1
+],
+[
+"hod",
+1
+]
+],
+"grc:240": [
+[
+"anaunda",
+2
+],
+[
+"fonanaunda",
+1
+]
+],
+"grc:2408": [
+[
+"jeremias",
+3
+]
+],
+"grc:2409": [
+[
+"pfoffm",
+2
+],
+[
+"pfoff",
+1
+]
+],
+"grc:2410": [
+[
+"jericho",
+1
+]
+],
+"grc:2411": [
+[
+"dempe",
+11
+]
+],
+"grc:2414": [
+[
+"jerusalem",
+11
+]
+],
+"grc:2419": [
+[
+"jerusalem jerusalem",
+1
+]
+],
+"grc:2421": [
+[
+"isai",
+2
+]
+],
+"grc:2423": [
+[
+"jechonja",
+2
+]
+],
+"grc:2424": [
+[
+"jesus",
+147
+],
+[
+"fon jesus",
+3
+]
+],
+"grc:2425": [
+[
+"weat",
+2
+],
+[
+"haufm",
+1
+]
+],
+"grc:243": [
+[
+"aundare",
+18
+],
+[
+"a aundas",
+3
+],
+[
+"dazua",
+2
+],
+[
+"aundan",
+1
+],
+[
+"zu an aundan",
+1
+],
+[
+"aundas",
+1
+]
+],
+"grc:2436": [
+[
+"bewoa",
+1
+]
+],
+"grc:2440": [
+[
+"mauntl",
+5
+],
+[
+"gwanda",
+4
+],
+[
+"gwaund",
+2
+],
+[
+"mauntln",
+2
+]
+],
+"grc:2443": [
+[
+"das",
+19
+],
+[
+"damid",
+18
+],
+[
+"wiaso",
+1
+],
+[
+"wia",
+1
+]
+],
+"grc:2446": [
+[
+"jordan",
+6
+]
+],
+"grc:2449": [
+[
+"judäa",
+8
+]
+],
+"grc:245": [
+[
+"fremdn",
+2
+]
+],
+"grc:2453": [
+[
+"judn",
+5
+]
+],
+"grc:2455": [
+[
+"judas",
+6
+],
+[
+"juda",
+2
+],
+[
+"fo juda",
+2
+]
+],
+"grc:2464": [
+[
+"isaak",
+2
+],
+[
+"isaak isaak",
+1
+]
+],
+"grc:2469": [
+[
+"iskariot",
+2
+]
+],
+"grc:2470": [
+[
+"gleich",
+1
+]
+],
+"grc:2474": [
+[
+"israel",
+12
+]
+],
+"grc:2476": [
+[
+"san gschdauntn",
+2
+],
+[
+"schdengan",
+2
+],
+[
+"umadumgschdaundn san",
+2
+],
+[
+"gschdaundn san",
+2
+],
+[
+"schdee bliim",
+1
+],
+[
+"hod aufegschdöd",
+1
+],
+[
+"schdön hii",
+1
+],
+[
+"kau si hoedn",
+1
+]
+],
+"grc:2478": [
+[
+"schdoakn",
+2
+],
+[
+"schdärka",
+1
+]
+],
+"grc:2480": [
+[
+"is guad",
+1
+],
+[
+"hod kenan",
+1
+],
+[
+"xundn",
+1
+],
+[
+"hobz kenan",
+1
+]
+],
+"grc:2485": [
+[
+"glane fiischaln",
+1
+]
+],
+"grc:2486": [
+[
+"fiisch",
+5
+]
+],
+"grc:2488": [
+[
+"jotam jotam",
+1
+]
+],
+"grc:2491": [
+[
+"johannes",
+22
+],
+[
+"wia johannes",
+1
+],
+[
+"fon johannes",
+1
+]
+],
+"grc:2495": [
+[
+"jonas",
+3
+],
+[
+"oes jonas",
+1
+],
+[
+"fon jonas",
+1
+]
+],
+"grc:2496": [
+[
+"joram joram",
+1
+]
+],
+"grc:2498": [
+[
+"joschafat joschafat",
+1
+]
+],
+"grc:25": [
+[
+"soesd auf schdee",
+3
+],
+[
+"schdäz",
+2
+],
+[
+"soesd schdee",
+1
+],
+[
+"meeng",
+1
+],
+[
+"schdäd auf",
+1
+]
+],
+"grc:2501": [
+[
+"joseph",
+11
+]
+],
+"grc:2502": [
+[
+"joschija",
+2
+]
+],
+"grc:2503": [
+[
+"dupfa",
+1
+]
+],
+"grc:2504": [
+[
+"aa i",
+3
+],
+[
+"i",
+3
+],
+[
+"i aa",
+2
+],
+[
+"waun i",
+1
+]
+],
+"grc:2505": [
+[
+"so wia",
+1
+]
+],
+"grc:2511": [
+[
+"mochz sauwa",
+2
+],
+[
+"sauwa mochn",
+1
+],
+[
+"sei sauwa",
+1
+],
+[
+"wean sauwa",
+1
+],
+[
+"moch sauwa",
+1
+]
+],
+"grc:2513": [
+[
+"sauwas",
+2
+],
+[
+"sauwa",
+1
+]
+],
+"grc:2515": [
+[
+"sessln",
+1
+],
+[
+"sessl",
+1
+]
+],
+"grc:2516": [
+[
+"bin xessn",
+1
+]
+],
+"grc:2518": [
+[
+"bei n schlofn",
+2
+],
+[
+"hod büsld",
+1
+],
+[
+"schlofd",
+1
+],
+[
+"gschlofm haum",
+1
+],
+[
+"eigschlofn",
+1
+],
+[
+"schlofz",
+1
+]
+],
+"grc:2519": [
+[
+"leara",
+2
+]
+],
+"grc:2521": [
+[
+"sizzn",
+5
+],
+[
+"is xessn",
+5
+],
+[
+"san xessn",
+3
+],
+[
+"si hiigsezzd hod",
+1
+],
+[
+"weaz sizzn",
+1
+],
+[
+"sez",
+1
+],
+[
+"sizzd",
+1
+],
+[
+"wia xessn is",
+1
+]
+],
+"grc:2523": [
+[
+"wia si hiigsezzd hod",
+1
+],
+[
+"sezzn hii",
+1
+],
+[
+"sizzd",
+1
+],
+[
+"sizzn deafm",
+1
+],
+[
+"sizzn",
+1
+],
+[
+"haum si hiigsezzd",
+1
+],
+[
+"wiad hiisezzn",
+1
+],
+[
+"bleibz sizzn",
+1
+]
+],
+"grc:2525": [
+[
+"wia sezzn",
+2
+],
+[
+"gsezzd hod",
+1
+],
+[
+"wiad sezzn",
+1
+]
+],
+"grc:2531": [
+[
+"so wia",
+3
+]
+],
+"grc:2532": [
+[
+"und",
+1003
+],
+[
+"aa",
+41
+],
+[
+"owa",
+15
+],
+[
+"daun",
+13
+],
+[
+"nocha",
+6
+],
+[
+"do",
+5
+],
+[
+"wia",
+4
+],
+[
+"jezd",
+3
+]
+],
+"grc:2533": [
+[
+"kajaphas",
+2
+]
+],
+"grc:2537": [
+[
+"neichs",
+2
+],
+[
+"neiche",
+1
+],
+[
+"nei",
+1
+]
+],
+"grc:2540": [
+[
+"zeid",
+8
+],
+[
+"zeitn",
+1
+],
+[
+"rechdn zeid",
+1
+]
+],
+"grc:2541": [
+[
+"keisa",
+1
+],
+[
+"in keisa seins",
+1
+],
+[
+"in keisa keisa",
+1
+]
+],
+"grc:2542": [
+[
+"cäsarea",
+1
+]
+],
+"grc:2545": [
+[
+"zindt au",
+1
+]
+],
+"grc:2546": [
+[
+"und duat",
+2
+],
+[
+"und",
+1
+]
+],
+"grc:2548": [
+[
+"und des",
+1
+],
+[
+"des aundare",
+1
+]
+],
+"grc:2549": [
+[
+"blog",
+1
+]
+],
+"grc:2551": [
+[
+"fafluachd",
+1
+]
+],
+"grc:2556": [
+[
+"lumpn",
+1
+],
+[
+"schlechda",
+1
+],
+[
+"schlechds",
+1
+]
+],
+"grc:256": [
+[
+"alphäus",
+1
+]
+],
+"grc:2560": [
+[
+"marodn",
+3
+],
+[
+"schiach",
+2
+],
+[
+"marod",
+1
+],
+[
+"schiach beinaund",
+1
+]
+],
+"grc:2563": [
+[
+"schüüf",
+5
+]
+],
+"grc:2564": [
+[
+"wiad ghaassn",
+2
+],
+[
+"gesd",
+2
+],
+[
+"zu song",
+2
+],
+[
+"lossz song",
+2
+],
+[
+"du soesd geem",
+1
+],
+[
+"ma wiad geem",
+1
+],
+[
+"hod geem",
+1
+],
+[
+"zu si kuma lossn",
+1
+]
+],
+"grc:257": [
+[
+"dreschbodn",
+1
+]
+],
+"grc:2570": [
+[
+"guadn",
+6
+],
+[
+"guade",
+5
+],
+[
+"guad",
+3
+],
+[
+"bessa",
+3
+],
+[
+"guads",
+1
+],
+[
+"schene",
+1
+],
+[
+"rechd",
+1
+],
+[
+"schens",
+1
+]
+],
+"grc:2572": [
+[
+"zuadekd haum",
+1
+],
+[
+"zuadekd",
+1
+]
+],
+"grc:2573": [
+[
+"guads",
+1
+],
+[
+"guad",
+1
+]
+],
+"grc:2574": [
+[
+"kamöö",
+2
+],
+[
+"kamööhoa",
+1
+]
+],
+"grc:2575": [
+[
+"feiaofm",
+2
+]
+],
+"grc:2576": [
+[
+"haum zuagmochd",
+1
+]
+],
+"grc:2579": [
+[
+"aa waun",
+1
+],
+[
+"und waun",
+1
+]
+],
+"grc:258": [
+[
+"fiks",
+1
+]
+],
+"grc:2581": [
+[
+"kananäa",
+1
+]
+],
+"grc:2584": [
+[
+"kapharnaum",
+4
+]
+],
+"grc:2588": [
+[
+"heaz",
+12
+],
+[
+"heazn",
+3
+],
+[
+"s heaz",
+1
+]
+],
+"grc:2590": [
+[
+"frichd",
+18
+],
+[
+"lesn",
+1
+]
+],
+"grc:2592": [
+[
+"bringd frichd",
+1
+]
+],
+"grc:2595": [
+[
+"schdaubal",
+3
+]
+],
+"grc:2596": [
+[
+"geng",
+11
+],
+[
+"in",
+6
+],
+[
+"fia",
+4
+],
+[
+"iwa",
+3
+],
+[
+"noch",
+2
+],
+[
+"genau noch",
+1
+],
+[
+"wia",
+1
+],
+[
+"midanaunda",
+1
+]
+],
+"grc:2597": [
+[
+"is owakuma",
+3
+],
+[
+"owakumd",
+1
+],
+[
+"wia owakuman is",
+1
+],
+[
+"muasd owe",
+1
+],
+[
+"is owegschdiing",
+1
+],
+[
+"owe san",
+1
+],
+[
+"owesdeing",
+1
+],
+[
+"kum owa",
+1
+]
+],
+"grc:26": [
+[
+"liab",
+1
+]
+],
+"grc:260": [
+[
+"mid",
+1
+],
+[
+"glei in",
+1
+]
+],
+"grc:2602": [
+[
+"aufaung",
+2
+]
+],
+"grc:2606": [
+[
+"haum s ausglochd",
+1
+]
+],
+"grc:2608": [
+[
+"wiad oobrechn",
+1
+]
+],
+"grc:2613": [
+[
+"hedz es fadaumd",
+1
+],
+[
+"wiasd fadaumd",
+1
+]
+],
+"grc:2618": [
+[
+"wiad fabrena",
+1
+],
+[
+"fabrena",
+1
+],
+[
+"fabrend",
+1
+]
+],
+"grc:2627": [
+[
+"sindfluad",
+2
+]
+],
+"grc:2632": [
+[
+"wean fadaumma",
+2
+],
+[
+"wiad fadaumma",
+1
+],
+[
+"fadaumd wuan is",
+1
+]
+],
+"grc:2634": [
+[
+"s sogn haum",
+1
+]
+],
+"grc:264": [
+[
+"audud",
+2
+],
+[
+"i hob mi fasindichd",
+1
+]
+],
+"grc:2641": [
+[
+"hod schdee lossn",
+2
+],
+[
+"hod falossn",
+1
+],
+[
+"wiad falossn",
+1
+]
+],
+"grc:2647": [
+[
+"ooschoff",
+1
+],
+[
+"ooschoffm",
+1
+],
+[
+"wiad zaumghaud",
+1
+],
+[
+"ooreissn",
+1
+],
+[
+"ooreissd",
+1
+]
+],
+"grc:2648": [
+[
+"schauz au",
+1
+]
+],
+"grc:2649": [
+[
+"song geng",
+1
+],
+[
+"geng aussogn",
+1
+]
+],
+"grc:2653": [
+[
+"z fluachn",
+1
+]
+],
+"grc:2657": [
+[
+"merksd",
+1
+]
+],
+"grc:266": [
+[
+"linkn",
+7
+]
+],
+"grc:2662": [
+[
+"umadumdredn",
+1
+],
+[
+"dredn zaum",
+1
+]
+],
+"grc:2665": [
+[
+"fuahaung",
+1
+]
+],
+"grc:2666": [
+[
+"schlukz owe",
+1
+]
+],
+"grc:2670": [
+[
+"zan untagee",
+1
+],
+[
+"dasoffm wuatad",
+1
+]
+],
+"grc:2672": [
+[
+"fafluachdn",
+1
+]
+],
+"grc:2675": [
+[
+"haum gflikd",
+1
+],
+[
+"hosd da zaumgrichd",
+1
+]
+],
+"grc:268": [
+[
+"büücha",
+5
+]
+],
+"grc:2680": [
+[
+"hearichd",
+1
+]
+],
+"grc:2682": [
+[
+"nesda",
+1
+]
+],
+"grc:2690": [
+[
+"hod umgschmissn",
+1
+]
+],
+"grc:27": [
+[
+"so gean hob",
+3
+]
+],
+"grc:2705": [
+[
+"hod abusld",
+1
+]
+],
+"grc:2706": [
+[
+"schaud ned au",
+1
+],
+[
+"owaschauz",
+1
+]
+],
+"grc:2708": [
+[
+"hod gossn",
+1
+]
+],
+"grc:2713": [
+[
+"do fua",
+1
+]
+],
+"grc:2715": [
+[
+"mochd schbian lossn",
+1
+]
+],
+"grc:2719": [
+[
+"haum aufgfressn",
+1
+]
+],
+"grc:272": [
+[
+"haum si nix draus gmochd",
+1
+]
+],
+"grc:2723": [
+[
+"wos aunhänga kenan",
+1
+],
+[
+"aunghängd haum",
+1
+]
+],
+"grc:2729": [
+[
+"wean mochn kenan",
+1
+]
+],
+"grc:2730": [
+[
+"zogn",
+1
+],
+[
+"zogn hod gwohnd",
+1
+],
+[
+"wohnan",
+1
+],
+[
+"wohnd",
+1
+]
+],
+"grc:2736": [
+[
+"jinga",
+1
+],
+[
+"owe",
+1
+],
+[
+"unt",
+1
+]
+],
+"grc:2739": [
+[
+"san fabrend wuan",
+1
+]
+],
+"grc:2742": [
+[
+"hizz",
+1
+]
+],
+"grc:2749": [
+[
+"is augsezzd",
+1
+],
+[
+"schdäd",
+1
+],
+[
+"glegn is",
+1
+]
+],
+"grc:275": [
+[
+"nix bassiad",
+1
+]
+],
+"grc:2753": [
+[
+"hod augschoffm",
+4
+],
+[
+"hod augschoffd",
+1
+],
+[
+"schof au",
+1
+],
+[
+"gib befee",
+1
+]
+],
+"grc:2762": [
+[
+"schdrichal",
+1
+]
+],
+"grc:2763": [
+[
+"hofna",
+2
+]
+],
+"grc:2770": [
+[
+"hob fadiand",
+2
+],
+[
+"griagd",
+1
+],
+[
+"hosd gwunna",
+1
+],
+[
+"hod fadiand",
+1
+],
+[
+"fadiand",
+1
+]
+],
+"grc:2776": [
+[
+"kobf",
+11
+],
+[
+"ekschdaa",
+1
+]
+],
+"grc:2778": [
+[
+"schdeia",
+3
+]
+],
+"grc:2782": [
+[
+"brediad hod",
+1
+]
+],
+"grc:2784": [
+[
+"hod brediad",
+3
+],
+[
+"brediaz",
+2
+],
+[
+"brediagn",
+1
+],
+[
+"brediad",
+1
+],
+[
+"wiad brediad wean",
+1
+],
+[
+"brediad wiad",
+1
+]
+],
+"grc:2785": [
+[
+"grossn fiisch",
+1
+]
+],
+"grc:2787": [
+[
+"arche",
+1
+]
+],
+"grc:2795": [
+[
+"aunriarn",
+1
+],
+[
+"haum gschüdld",
+1
+]
+],
+"grc:2798": [
+[
+"zweigln",
+2
+],
+[
+"äsd",
+1
+]
+],
+"grc:2799": [
+[
+"is rean um",
+1
+],
+[
+"hod gread",
+1
+]
+],
+"grc:2801": [
+[
+"brokn",
+2
+]
+],
+"grc:2805": [
+[
+"gread",
+6
+],
+[
+"rean",
+1
+]
+],
+"grc:2806": [
+[
+"hod brochn",
+3
+]
+],
+"grc:2807": [
+[
+"schlissl",
+1
+]
+],
+"grc:2808": [
+[
+"moch zua",
+1
+],
+[
+"schberz zua",
+1
+],
+[
+"is zuagmochd wuan",
+1
+]
+],
+"grc:281": [
+[
+"fraunk",
+31
+]
+],
+"grc:2812": [
+[
+"diab",
+3
+]
+],
+"grc:2813": [
+[
+"schdön",
+3
+],
+[
+"soesd schdön",
+1
+],
+[
+"haum gschdoen",
+1
+]
+],
+"grc:2816": [
+[
+"wean griang",
+1
+],
+[
+"wiad eabn",
+1
+],
+[
+"eabz",
+1
+]
+],
+"grc:2817": [
+[
+"eabschofd",
+1
+]
+],
+"grc:2818": [
+[
+"eab",
+1
+]
+],
+"grc:2819": [
+[
+"los",
+1
+]
+],
+"grc:2822": [
+[
+"eiglond",
+1
+]
+],
+"grc:2823": [
+[
+"ofm",
+1
+]
+],
+"grc:2825": [
+[
+"hapfm",
+2
+]
+],
+"grc:2827": [
+[
+"hiileeng kau",
+1
+]
+],
+"grc:2829": [
+[
+"schdön",
+1
+]
+],
+"grc:2835": [
+[
+"groschn",
+1
+]
+],
+"grc:2836": [
+[
+"bauch",
+2
+]
+],
+"grc:2837": [
+[
+"gschdoam woan",
+1
+],
+[
+"gschlofm haum",
+1
+]
+],
+"grc:284": [
+[
+"amminadab amminadab",
+1
+]
+],
+"grc:2840": [
+[
+"mochd unsauwa",
+4
+],
+[
+"unsauwa mochd",
+1
+]
+],
+"grc:2844": [
+[
+"midgmochd",
+1
+]
+],
+"grc:2847": [
+[
+"feiarodn",
+1
+]
+],
+"grc:2848": [
+[
+"semfdkeandl",
+2
+]
+],
+"grc:285": [
+[
+"saund",
+1
+]
+],
+"grc:2851": [
+[
+"schdrof",
+1
+]
+],
+"grc:2852": [
+[
+"haum gschlong",
+1
+]
+],
+"grc:2853": [
+[
+"wiad hoedn",
+1
+]
+],
+"grc:2855": [
+[
+"gödwexla",
+1
+]
+],
+"grc:2856": [
+[
+"kiazda gmochd wuan waan",
+1
+],
+[
+"wean kiazda gmochd",
+1
+]
+],
+"grc:2865": [
+[
+"zrukgriagd",
+1
+]
+],
+"grc:2867": [
+[
+"weis augschdrichn san",
+1
+]
+],
+"grc:2868": [
+[
+"schdaub",
+1
+]
+],
+"grc:2869": [
+[
+"hod aufghead",
+1
+]
+],
+"grc:2872": [
+[
+"hakkln",
+2
+]
+],
+"grc:2873": [
+[
+"sekiaz",
+1
+]
+],
+"grc:2875": [
+[
+"hobz gread",
+1
+],
+[
+"haum oogschnitn",
+1
+],
+[
+"wean jaumman",
+1
+]
+],
+"grc:2877": [
+[
+"ma l",
+3
+]
+],
+"grc:2878": [
+[
+"dempekassa",
+1
+]
+],
+"grc:288": [
+[
+"weinschdok",
+1
+]
+],
+"grc:2885": [
+[
+"aufgraamd",
+1
+],
+[
+"richdz schee hea",
+1
+],
+[
+"haum heagrichd",
+1
+]
+],
+"grc:2889": [
+[
+"wöd",
+8
+]
+],
+"grc:2892": [
+[
+"wochn",
+3
+]
+],
+"grc:2894": [
+[
+"kearb",
+2
+]
+],
+"grc:2896": [
+[
+"haum gschrian",
+7
+],
+[
+"hod gschrian",
+3
+],
+[
+"schreid",
+1
+],
+[
+"gschrian haum",
+1
+]
+],
+"grc:2898": [
+[
+"schädlbladz",
+1
+]
+],
+"grc:2899": [
+[
+"zipfe",
+2
+],
+[
+"in zipfe",
+1
+]
+],
+"grc:29": [
+[
+"zwingd gäsd",
+1
+],
+[
+"haum zwunga",
+1
+]
+],
+"grc:290": [
+[
+"weigoatn",
+10
+]
+],
+"grc:2902": [
+[
+"haum bokd",
+3
+],
+[
+"hod gnuman",
+1
+],
+[
+"packd",
+1
+],
+[
+"hod packd",
+1
+],
+[
+"hod bokd",
+1
+],
+[
+"bokd",
+1
+],
+[
+"bokn",
+1
+],
+[
+"bokz",
+1
+]
+],
+"grc:2905": [
+[
+"schrein",
+1
+]
+],
+"grc:2906": [
+[
+"gschrei",
+1
+]
+],
+"grc:2910": [
+[
+"hängad",
+1
+],
+[
+"hengd",
+1
+]
+],
+"grc:2911": [
+[
+"haung",
+1
+]
+],
+"grc:2918": [
+[
+"lilien",
+1
+]
+],
+"grc:2919": [
+[
+"gricht bringan",
+1
+],
+[
+"richdz",
+1
+],
+[
+"richd",
+1
+],
+[
+"richdz wiad grichd",
+1
+],
+[
+"richdn",
+1
+]
+],
+"grc:2920": [
+[
+"gricht",
+8
+],
+[
+"rechd",
+2
+],
+[
+"wos rechd is",
+1
+],
+[
+"fon gricht",
+1
+]
+],
+"grc:2923": [
+[
+"richta",
+3
+]
+],
+"grc:2925": [
+[
+"kloobfz au",
+1
+],
+[
+"aukloobfd",
+1
+]
+],
+"grc:2927": [
+[
+"haamlich",
+4
+],
+[
+"haamlichn",
+2
+],
+[
+"haamlichs",
+1
+]
+],
+"grc:2928": [
+[
+"faschdekn",
+1
+],
+[
+"du faschdekd hosd",
+1
+],
+[
+"faschdekd woa",
+1
+],
+[
+"fagrom is",
+1
+],
+[
+"fagrobd",
+1
+],
+[
+"hod fagrom",
+1
+],
+[
+"hob fagrom",
+1
+]
+],
+"grc:293": [
+[
+"nezz",
+1
+]
+],
+"grc:2932": [
+[
+"schdekz eich",
+1
+]
+],
+"grc:2933": [
+[
+"sochn",
+1
+]
+],
+"grc:2936": [
+[
+"gschoffm hod",
+1
+]
+],
+"grc:294": [
+[
+"aunziagd aunziang",
+1
+],
+[
+"aunzogn hod",
+1
+]
+],
+"grc:2948": [
+[
+"grippln",
+2
+],
+[
+"grippl",
+1
+]
+],
+"grc:2949": [
+[
+"wöön",
+2
+]
+],
+"grc:2951": [
+[
+"kümme",
+1
+]
+],
+"grc:2952": [
+[
+"hundaln",
+2
+]
+],
+"grc:2956": [
+[
+"aus cyrene",
+1
+]
+],
+"grc:2962": [
+[
+"hea",
+29
+],
+[
+"hea scheef",
+19
+],
+[
+"heagod",
+12
+],
+[
+"hean",
+7
+],
+[
+"fon heagod",
+5
+],
+[
+"hea scheef hea scheef",
+2
+],
+[
+"heasd scheef",
+1
+],
+[
+"hea hea",
+1
+]
+],
+"grc:2965": [
+[
+"hund",
+1
+]
+],
+"grc:2967": [
+[
+"hoedz auf",
+1
+]
+],
+"grc:2968": [
+[
+"doaf",
+3
+],
+[
+"doafa",
+1
+]
+],
+"grc:297": [
+[
+"ole zwa",
+3
+]
+],
+"grc:2971": [
+[
+"gösn",
+1
+]
+],
+"grc:2974": [
+[
+"dea ned redn hod kenan",
+1
+],
+[
+"mau",
+1
+],
+[
+"dearische",
+1
+],
+[
+"ned redn kenan",
+1
+],
+[
+"dea",
+1
+],
+[
+"de ned redn kenan",
+1
+],
+[
+"de ned redn hom kenan",
+1
+]
+],
+"grc:2977": [
+[
+"haamlich",
+2
+]
+],
+"grc:2980": [
+[
+"hod gredt",
+7
+],
+[
+"redn",
+6
+],
+[
+"gredt hod",
+3
+],
+[
+"redn soez",
+2
+],
+[
+"redt",
+2
+],
+[
+"dazööd hod",
+1
+],
+[
+"redsd",
+1
+],
+[
+"red",
+1
+]
+],
+"grc:2981": [
+[
+"redn",
+1
+]
+],
+"grc:2982": [
+[
+"lema",
+1
+]
+],
+"grc:2983": [
+[
+"hod gnuman",
+8
+],
+[
+"haum gnuman",
+6
+],
+[
+"haum zaumgredt",
+4
+],
+[
+"wiad griang",
+3
+],
+[
+"gnuman",
+3
+],
+[
+"griagd hod",
+3
+],
+[
+"aufghobn hobz",
+2
+],
+[
+"haum griagd",
+2
+]
+],
+"grc:2985": [
+[
+"lampn",
+5
+]
+],
+"grc:2989": [
+[
+"leichd",
+1
+],
+[
+"soe leichdn",
+1
+],
+[
+"hod gleichd",
+1
+]
+],
+"grc:2992": [
+[
+"leid",
+14
+]
+],
+"grc:2998": [
+[
+"ausseghaud ghobd hod",
+1
+]
+],
+"grc:30": [
+[
+"kistln",
+1
+],
+[
+"kriagln",
+1
+]
+],
+"grc:3000": [
+[
+"soesd diena",
+1
+]
+],
+"grc:3001": [
+[
+"gmias",
+1
+]
+],
+"grc:3003": [
+[
+"legionen",
+1
+]
+],
+"grc:3004": [
+[
+"hod xogd",
+147
+],
+[
+"sog",
+56
+],
+[
+"haum xogd",
+34
+],
+[
+"song",
+13
+],
+[
+"sogz",
+12
+],
+[
+"haum gmaand",
+12
+],
+[
+"haum gfrogd",
+11
+],
+[
+"sogd",
+10
+]
+],
+"grc:301": [
+[
+"amos amos",
+1
+]
+],
+"grc:3014": [
+[
+"grezzn",
+1
+]
+],
+"grc:3015": [
+[
+"de mid da grezzn",
+2
+],
+[
+"ana mid da grezzn",
+1
+],
+[
+"grezzn",
+1
+]
+],
+"grc:302": [
+[
+"wea",
+5
+],
+[
+"häd",
+2
+],
+[
+"aa",
+1
+],
+[
+"hedn",
+1
+],
+[
+"däd",
+1
+],
+[
+"waa",
+1
+]
+],
+"grc:3022": [
+[
+"weis",
+3
+]
+],
+"grc:3025": [
+[
+"bress",
+1
+]
+],
+"grc:3027": [
+[
+"reiwa",
+2
+],
+[
+"reiwahöön",
+1
+],
+[
+"an reiwa",
+1
+]
+],
+"grc:3029": [
+[
+"gaunz",
+2
+],
+[
+"fuachdboa",
+1
+],
+[
+"so",
+1
+]
+],
+"grc:303": [
+[
+"midn",
+1
+],
+[
+"a jeda",
+1
+],
+[
+"jeda",
+1
+]
+],
+"grc:3030": [
+[
+"weirauch",
+1
+]
+],
+"grc:3036": [
+[
+"haum schdaana gschmissn",
+1
+],
+[
+"schmeissd schdaana",
+1
+]
+],
+"grc:3037": [
+[
+"schdaa",
+8
+],
+[
+"schdaana",
+2
+],
+[
+"aundan",
+1
+]
+],
+"grc:3039": [
+[
+"zareibd zu schdaub",
+1
+]
+],
+"grc:3042": [
+[
+"hungasnod",
+1
+]
+],
+"grc:3043": [
+[
+"dochd",
+1
+]
+],
+"grc:305": [
+[
+"is aufe",
+3
+],
+[
+"is aussa",
+1
+],
+[
+"san aufgwoxn",
+1
+],
+[
+"eigschdiing san",
+1
+],
+[
+"aufekumd",
+1
+],
+[
+"gengan aufe",
+1
+]
+],
+"grc:3056": [
+[
+"woat",
+18
+],
+[
+"red",
+2
+],
+[
+"xogd hosd",
+2
+],
+[
+"grod",
+1
+],
+[
+"haassn",
+1
+],
+[
+"mid an woat",
+1
+],
+[
+"wos",
+1
+],
+[
+"grodschdee",
+1
+]
+],
+"grc:3062": [
+[
+"aundan",
+3
+]
+],
+"grc:3063": [
+[
+"nu imma",
+1
+]
+],
+"grc:307": [
+[
+"ziang",
+1
+]
+],
+"grc:3074": [
+[
+"wöf",
+2
+]
+],
+"grc:3076": [
+[
+"san draurich wuan",
+3
+],
+[
+"is draurich wuan",
+2
+],
+[
+"draurich",
+1
+]
+],
+"grc:308": [
+[
+"säng wida",
+1
+],
+[
+"hod aufegschaud",
+1
+],
+[
+"haum wida xäng",
+1
+]
+],
+"grc:3083": [
+[
+"lösegöd",
+1
+]
+],
+"grc:3087": [
+[
+"leichta",
+1
+]
+],
+"grc:3088": [
+[
+"lampn",
+2
+]
+],
+"grc:3089": [
+[
+"aufbundn",
+2
+],
+[
+"brichd",
+1
+],
+[
+"du aufbindsd",
+1
+],
+[
+"aufbindz",
+1
+],
+[
+"bindz auf",
+1
+]
+],
+"grc:3093": [
+[
+"magadan",
+1
+]
+],
+"grc:3094": [
+[
+"magdala",
+3
+]
+],
+"grc:3097": [
+[
+"schdeandeida",
+4
+]
+],
+"grc:310": [
+[
+"hod gschrian",
+1
+]
+],
+"grc:3100": [
+[
+"schüla wuan is",
+1
+],
+[
+"woa ana hawara",
+1
+],
+[
+"mochz hawara",
+1
+]
+],
+"grc:3101": [
+[
+"hawara",
+70
+],
+[
+"schüla",
+2
+]
+],
+"grc:3107": [
+[
+"leiwaund",
+13
+]
+],
+"grc:3112": [
+[
+"schdikl weida",
+1
+]
+],
+"grc:3113": [
+[
+"weid weg",
+2
+]
+],
+"grc:3114": [
+[
+"los zeid",
+2
+]
+],
+"grc:3119": [
+[
+"leidn",
+3
+]
+],
+"grc:3120": [
+[
+"feine gwanda",
+2
+]
+],
+"grc:3123": [
+[
+"mea",
+3
+],
+[
+"liawa",
+3
+],
+[
+"fü",
+1
+],
+[
+"fü mea",
+1
+],
+[
+"nua nu mea",
+1
+]
+],
+"grc:3126": [
+[
+"göd",
+1
+]
+],
+"grc:3128": [
+[
+"manasse manasse",
+1
+]
+],
+"grc:3129": [
+[
+"leanz",
+3
+]
+],
+"grc:3135": [
+[
+"pealn",
+2
+],
+[
+"peal",
+1
+]
+],
+"grc:3137": [
+[
+"maria",
+11
+]
+],
+"grc:314": [
+[
+"hobz glesn",
+4
+],
+[
+"hobz es glesn",
+2
+],
+[
+"lesd",
+1
+]
+],
+"grc:3140": [
+[
+"gebz zua",
+1
+]
+],
+"grc:3142": [
+[
+"wos in da haund haum",
+1
+],
+[
+"zeign",
+1
+],
+[
+"zeignis",
+1
+]
+],
+"grc:3144": [
+[
+"zeign",
+2
+]
+],
+"grc:3146": [
+[
+"wean ausbeidschn",
+1
+],
+[
+"ausbeidschn",
+1
+],
+[
+"weaz ausbeidschn",
+1
+]
+],
+"grc:315": [
+[
+"hod dazua brochd",
+1
+]
+],
+"grc:3155": [
+[
+"umasunzd",
+1
+]
+],
+"grc:3156": [
+[
+"matthäus",
+2
+]
+],
+"grc:3162": [
+[
+"schweat",
+5
+],
+[
+"schweata",
+2
+]
+],
+"grc:3170": [
+[
+"laung",
+1
+]
+],
+"grc:3173": [
+[
+"grässde",
+5
+],
+[
+"gros",
+4
+],
+[
+"grossn",
+4
+],
+[
+"grosse",
+3
+],
+[
+"grässa",
+3
+],
+[
+"mea weat",
+2
+],
+[
+"lautn",
+2
+],
+[
+"groses",
+1
+]
+],
+"grc:318": [
+[
+"miassn",
+1
+]
+],
+"grc:3184": [
+[
+"saufa",
+1
+]
+],
+"grc:3189": [
+[
+"schwoaz",
+1
+]
+],
+"grc:3192": [
+[
+"hönich",
+1
+]
+],
+"grc:3195": [
+[
+"wiad",
+3
+],
+[
+"kumd",
+2
+],
+[
+"soe",
+1
+],
+[
+"wiad miassn",
+1
+],
+[
+"wea",
+1
+],
+[
+"weaz",
+1
+]
+],
+"grc:3196": [
+[
+"schdikl",
+2
+]
+],
+"grc:3199": [
+[
+"richdsd",
+1
+]
+],
+"grc:32": [
+[
+"engl",
+16
+],
+[
+"a engl",
+3
+],
+[
+"bod",
+1
+]
+],
+"grc:321": [
+[
+"is gfüad wuan",
+1
+]
+],
+"grc:3303": [
+[
+"scho",
+2
+],
+[
+"zwoa",
+2
+],
+[
+"jo",
+1
+]
+],
+"grc:3306": [
+[
+"bleibz",
+2
+],
+[
+"waa do",
+1
+]
+],
+"grc:3307": [
+[
+"schdreid",
+3
+]
+],
+"grc:3308": [
+[
+"sorgn",
+1
+]
+],
+"grc:3309": [
+[
+"mochz sorgn",
+5
+],
+[
+"sorgn mochd",
+1
+],
+[
+"wiad sorgn mochn",
+1
+]
+],
+"grc:3313": [
+[
+"gegnd",
+2
+],
+[
+"geengd",
+1
+],
+[
+"bladz",
+1
+]
+],
+"grc:3319": [
+[
+"midn unta",
+2
+],
+[
+"mitn",
+1
+],
+[
+"midn",
+1
+],
+[
+"fo",
+1
+],
+[
+"ole",
+1
+],
+[
+"midanochd",
+1
+]
+],
+"grc:3324": [
+[
+"foe",
+1
+]
+],
+"grc:3326": [
+[
+"mid",
+46
+],
+[
+"bei",
+9
+],
+[
+"noch",
+5
+],
+[
+"wia",
+2
+],
+[
+"mi",
+1
+],
+[
+"si",
+1
+],
+[
+"gschwoan",
+1
+],
+[
+"zu",
+1
+]
+],
+"grc:3327": [
+[
+"is weida",
+2
+],
+[
+"weggee",
+1
+],
+[
+"is weidazogn",
+1
+],
+[
+"gä ume",
+1
+],
+[
+"wiad ume gee",
+1
+]
+],
+"grc:3332": [
+[
+"is weidazogn",
+1
+],
+[
+"is weg",
+1
+]
+],
+"grc:3338": [
+[
+"hobz eich aundas iwalegd",
+1
+],
+[
+"hod laad dau",
+1
+]
+],
+"grc:3339": [
+[
+"is fawaundld wuan",
+1
+]
+],
+"grc:3340": [
+[
+"keaz um",
+2
+],
+[
+"umkead haum",
+1
+],
+[
+"umkead",
+1
+],
+[
+"haum umkead",
+1
+]
+],
+"grc:3341": [
+[
+"umkean",
+1
+],
+[
+"umkeaz",
+1
+]
+],
+"grc:3342": [
+[
+"zwischn",
+2
+]
+],
+"grc:3350": [
+[
+"wegbrochd wuan san",
+1
+],
+[
+"wegbrochd woan",
+1
+],
+[
+"zeid wegbrochd wuan san",
+1
+],
+[
+"zeid",
+1
+]
+],
+"grc:3354": [
+[
+"ausmessz wiad zuagmessn",
+1
+]
+],
+"grc:3358": [
+[
+"mos",
+1
+],
+[
+"mas",
+1
+]
+],
+"grc:3360": [
+[
+"bis",
+2
+]
+],
+"grc:3361": [
+[
+"ned",
+63
+],
+[
+"kane",
+15
+],
+[
+"nua",
+11
+],
+[
+"gaunz sicha ned",
+7
+],
+[
+"ka",
+4
+],
+[
+"kan",
+3
+],
+[
+"nix",
+3
+],
+[
+"sunsd",
+3
+]
+],
+"grc:3366": [
+[
+"und",
+3
+],
+[
+"und ned",
+2
+],
+[
+"und aa ned",
+1
+],
+[
+"aa ned",
+1
+],
+[
+"oda",
+1
+]
+],
+"grc:3367": [
+[
+"kan mentschn",
+3
+],
+[
+"kana",
+1
+],
+[
+"hob nix",
+1
+]
+],
+"grc:337": [
+[
+"hod umbringa lossn",
+1
+]
+],
+"grc:3371": [
+[
+"mea",
+1
+]
+],
+"grc:338": [
+[
+"nix aungschdöd",
+1
+],
+[
+"nix aungschdöd haum",
+1
+]
+],
+"grc:3383": [
+[
+"ned",
+4
+],
+[
+"aa ned",
+1
+],
+[
+"und ned",
+1
+]
+],
+"grc:3384": [
+[
+"muada",
+26
+]
+],
+"grc:3385": [
+[
+"do ned",
+2
+],
+[
+"ebba",
+1
+]
+],
+"grc:3396": [
+[
+"gmischd woa",
+1
+]
+],
+"grc:3398": [
+[
+"glanan",
+4
+],
+[
+"glanste",
+2
+],
+[
+"a bisl",
+1
+],
+[
+"laung",
+1
+]
+],
+"grc:34": [
+[
+"haufm",
+2
+],
+[
+"a haufm",
+1
+]
+],
+"grc:3400": [
+[
+"a schdrekn",
+1
+]
+],
+"grc:3403": [
+[
+"da eifööd",
+1
+],
+[
+"is eigfoen",
+1
+],
+[
+"uns is eigfoen",
+1
+]
+],
+"grc:3404": [
+[
+"ned ausschdee",
+4
+],
+[
+"ausschdee",
+1
+]
+],
+"grc:3408": [
+[
+"lohn",
+8
+],
+[
+"dafia griagz",
+1
+],
+[
+"dafia",
+1
+]
+],
+"grc:3409": [
+[
+"damid aufnimd",
+1
+],
+[
+"aufgnuman hod",
+1
+]
+],
+"grc:3419": [
+[
+"greba",
+3
+],
+[
+"grob",
+3
+],
+[
+"gruam",
+1
+]
+],
+"grc:3421": [
+[
+"wissz",
+1
+]
+],
+"grc:3422": [
+[
+"denkd",
+1
+]
+],
+"grc:3423": [
+[
+"woa braud",
+1
+]
+],
+"grc:3426": [
+[
+"kiwe",
+1
+]
+],
+"grc:3428": [
+[
+"gengan fremd",
+2
+]
+],
+"grc:3429": [
+[
+"haud owe",
+2
+]
+],
+"grc:3430": [
+[
+"owehaun",
+1
+]
+],
+"grc:3431": [
+[
+"soesd owehaun",
+2
+],
+[
+"hod oweghaud",
+1
+],
+[
+"owehaud",
+1
+]
+],
+"grc:344": [
+[
+"zruk soen",
+1
+]
+],
+"grc:3440": [
+[
+"nua",
+7
+],
+[
+"alaa",
+1
+]
+],
+"grc:3441": [
+[
+"nua",
+4
+],
+[
+"fia si",
+1
+],
+[
+"alaa",
+1
+]
+],
+"grc:3442": [
+[
+"mid an aug",
+1
+]
+],
+"grc:345": [
+[
+"gesd",
+2
+],
+[
+"bei n essn xessn",
+1
+],
+[
+"a bei n essn xessn is",
+1
+],
+[
+"is bei n essn xessn",
+1
+]
+],
+"grc:3458": [
+[
+"müüschdaa",
+1
+],
+[
+"müü",
+1
+]
+],
+"grc:3463": [
+[
+"zeandausnd",
+1
+]
+],
+"grc:3464": [
+[
+"öö",
+2
+]
+],
+"grc:3466": [
+[
+"ghaamnisse",
+1
+]
+],
+"grc:347": [
+[
+"wean zan disch sizzn",
+1
+],
+[
+"si hiisezzn",
+1
+]
+],
+"grc:3471": [
+[
+"fad wiad",
+1
+]
+],
+"grc:3474": [
+[
+"deppn",
+4
+],
+[
+"depp",
+1
+],
+[
+"bleeda",
+1
+]
+],
+"grc:3475": [
+[
+"moses",
+7
+]
+],
+"grc:3476": [
+[
+"nachschon nachschon",
+1
+]
+],
+"grc:3478": [
+[
+"nazaret",
+3
+]
+],
+"grc:3480": [
+[
+"nazarena",
+1
+],
+[
+"nazaret",
+1
+]
+],
+"grc:3483": [
+[
+"jo",
+7
+],
+[
+"jo jo",
+1
+]
+],
+"grc:3485": [
+[
+"dempe",
+9
+]
+],
+"grc:3495": [
+[
+"junge mau",
+2
+]
+],
+"grc:3498": [
+[
+"dodn",
+10
+],
+[
+"dodnbaana",
+1
+],
+[
+"dod",
+1
+]
+],
+"grc:3501": [
+[
+"neichn",
+2
+]
+],
+"grc:3507": [
+[
+"woekn",
+4
+]
+],
+"grc:3508": [
+[
+"naftali",
+1
+],
+[
+"fo naftali",
+1
+]
+],
+"grc:3514": [
+[
+"schbinan",
+1
+]
+],
+"grc:3516": [
+[
+"glanan",
+2
+]
+],
+"grc:3522": [
+[
+"fosdn",
+3
+],
+[
+"fosdsd",
+2
+],
+[
+"hod gfosdt",
+1
+],
+[
+"fosdz",
+1
+],
+[
+"wean s fosdn",
+1
+]
+],
+"grc:3523": [
+[
+"one wos z essn",
+1
+]
+],
+"grc:3534": [
+[
+"siag",
+1
+]
+],
+"grc:3536": [
+[
+"ninive",
+1
+]
+],
+"grc:3538": [
+[
+"wosch",
+1
+],
+[
+"woschn",
+1
+]
+],
+"grc:3539": [
+[
+"fasdez",
+3
+],
+[
+"soe fasdee",
+1
+]
+],
+"grc:3543": [
+[
+"glaubz",
+2
+],
+[
+"haum gmaand",
+1
+]
+],
+"grc:3544": [
+[
+"dea wos si im gsezz auskend hod",
+1
+]
+],
+"grc:3546": [
+[
+"münzn",
+1
+]
+],
+"grc:3551": [
+[
+"gsezz",
+8
+]
+],
+"grc:3554": [
+[
+"graunkheid",
+3
+],
+[
+"graunkheidn",
+1
+],
+[
+"wos graunk mochd",
+1
+]
+],
+"grc:3556": [
+[
+"bibaln",
+1
+]
+],
+"grc:3558": [
+[
+"fon siidn",
+1
+]
+],
+"grc:3565": [
+[
+"schwigadochda",
+1
+]
+],
+"grc:3566": [
+[
+"breitegam",
+6
+]
+],
+"grc:3567": [
+[
+"hochzeidsgesd",
+1
+]
+],
+"grc:3568": [
+[
+"jezd",
+3
+],
+[
+"heit",
+1
+]
+],
+"grc:3571": [
+[
+"nächd",
+3
+],
+[
+"nochd",
+3
+],
+[
+"in nochd",
+1
+],
+[
+"nochdwoch",
+1
+],
+[
+"midanochd",
+1
+]
+],
+"grc:3573": [
+[
+"san schläfrich wuan",
+1
+]
+],
+"grc:3575": [
+[
+"noach",
+2
+]
+],
+"grc:3581": [
+[
+"fremd",
+4
+],
+[
+"fremdn",
+1
+]
+],
+"grc:3583": [
+[
+"is fadoad",
+2
+],
+[
+"san fadoad",
+1
+]
+],
+"grc:3584": [
+[
+"fadoade",
+1
+],
+[
+"laund",
+1
+]
+],
+"grc:3586": [
+[
+"brigln",
+2
+]
+],
+"grc:3588": [
+[
+"da",
+257
+],
+[
+"d",
+251
+],
+[
+"in",
+127
+],
+[
+"de",
+102
+],
+[
+"fon",
+90
+],
+[
+"n",
+54
+],
+[
+"s",
+53
+],
+[
+"fo",
+51
+]
+],
+"grc:3594": [
+[
+"fiad",
+1
+]
+],
+"grc:3595": [
+[
+"fiara",
+2
+],
+[
+"fian",
+1
+]
+],
+"grc:3598": [
+[
+"weg",
+16
+],
+[
+"schdroß",
+2
+],
+[
+"schdrossn",
+2
+],
+[
+"untawegs",
+1
+]
+],
+"grc:3599": [
+[
+"zend",
+6
+],
+[
+"zaund",
+2
+]
+],
+"grc:3602": [
+[
+"jaumman",
+1
+]
+],
+"grc:3604": [
+[
+"usija",
+2
+]
+],
+"grc:3606": [
+[
+"wo",
+2
+],
+[
+"fo wo",
+1
+],
+[
+"drauf",
+1
+]
+],
+"grc:3614": [
+[
+"haus",
+23
+],
+[
+"dahaam",
+1
+],
+[
+"heisa",
+1
+]
+],
+"grc:3615": [
+[
+"haus ghean",
+1
+],
+[
+"haus",
+1
+]
+],
+"grc:3617": [
+[
+"hea fon haus",
+7
+]
+],
+"grc:3618": [
+[
+"baud hod",
+2
+],
+[
+"aufbaud",
+2
+],
+[
+"wia baun",
+1
+],
+[
+"maura",
+1
+],
+[
+"bauz",
+1
+],
+[
+"aufbaun",
+1
+]
+],
+"grc:3619": [
+[
+"bautn",
+1
+]
+],
+"grc:3624": [
+[
+"haus",
+6
+],
+[
+"haam",
+2
+],
+[
+"schlessa",
+1
+],
+[
+"fon haus",
+1
+]
+],
+"grc:3625": [
+[
+"wöd",
+1
+]
+],
+"grc:3630": [
+[
+"saufa",
+1
+]
+],
+"grc:3631": [
+[
+"wei",
+4
+]
+],
+"grc:3634": [
+[
+"wia",
+1
+]
+],
+"grc:3636": [
+[
+"faula",
+1
+]
+],
+"grc:3640": [
+[
+"ia mid eichan bisl zuadraun",
+2
+],
+[
+"mid eichan bisl zuadraun",
+1
+],
+[
+"mid dein bisl zuadraun",
+1
+],
+[
+"bisl zuadraun",
+1
+]
+],
+"grc:3641": [
+[
+"wenig",
+5
+],
+[
+"a boa",
+1
+]
+],
+"grc:3650": [
+[
+"gaunzn",
+8
+],
+[
+"gaunze",
+5
+],
+[
+"gaunza",
+4
+],
+[
+"oes",
+2
+],
+[
+"gaunz",
+2
+],
+[
+"iwaroe",
+1
+]
+],
+"grc:3654": [
+[
+"iwahaupd",
+1
+]
+],
+"grc:3659": [
+[
+"aung",
+1
+]
+],
+"grc:3660": [
+[
+"schweat",
+10
+],
+[
+"schweaz",
+1
+],
+[
+"schwea",
+1
+],
+[
+"z schwean",
+1
+]
+],
+"grc:3664": [
+[
+"wia",
+8
+],
+[
+"grod a so",
+1
+]
+],
+"grc:3666": [
+[
+"is wia",
+5
+],
+[
+"mochz noch",
+1
+],
+[
+"soe i fagleichn",
+1
+],
+[
+"wiad sei wia",
+1
+]
+],
+"grc:3668": [
+[
+"grod a so",
+2
+],
+[
+"genau des gleiche",
+1
+]
+],
+"grc:3670": [
+[
+"wia grod song",
+1
+],
+[
+"schdäd",
+1
+],
+[
+"schdee",
+1
+],
+[
+"hod gschwoan",
+1
+]
+],
+"grc:3677": [
+[
+"draam",
+6
+]
+],
+"grc:3679": [
+[
+"beschimpfm",
+1
+],
+[
+"z beschimpfm",
+1
+],
+[
+"haum beschimpfd",
+1
+]
+],
+"grc:3684": [
+[
+"schwean",
+1
+]
+],
+"grc:3686": [
+[
+"naum",
+18
+],
+[
+"wäu",
+3
+],
+[
+"ghaassn hod",
+1
+]
+],
+"grc:3688": [
+[
+"eslin",
+2
+],
+[
+"esl",
+1
+]
+],
+"grc:3690": [
+[
+"essich",
+1
+]
+],
+"grc:3693": [
+[
+"hint",
+1
+],
+[
+"noch",
+1
+]
+],
+"grc:3694": [
+[
+"noch",
+1
+],
+[
+"mid",
+1
+],
+[
+"nochgäd",
+1
+],
+[
+"hinta",
+1
+],
+[
+"nochkuma",
+1
+],
+[
+"zrukgee",
+1
+]
+],
+"grc:3699": [
+[
+"wo",
+12
+],
+[
+"iwaroe",
+1
+]
+],
+"grc:37": [
+[
+"häulich mochd",
+2
+],
+[
+"soe häulich ghoedn wean",
+1
+]
+],
+"grc:3704": [
+[
+"damid",
+13
+],
+[
+"wia",
+2
+],
+[
+"soe",
+1
+],
+[
+"das",
+1
+]
+],
+"grc:3705": [
+[
+"xäng hobz",
+1
+]
+],
+"grc:3708": [
+[
+"schau",
+36
+],
+[
+"schauz",
+21
+],
+[
+"hod xäng",
+10
+],
+[
+"xäng haum",
+9
+],
+[
+"säng",
+6
+],
+[
+"auf amoe",
+5
+],
+[
+"xäng hod",
+5
+],
+[
+"wia xäng hod",
+4
+]
+],
+"grc:3709": [
+[
+"wuad",
+1
+]
+],
+"grc:3710": [
+[
+"hod si gifd",
+2
+],
+[
+"si giftd",
+1
+]
+],
+"grc:372": [
+[
+"rua",
+2
+]
+],
+"grc:3725": [
+[
+"geengd",
+3
+],
+[
+"gegnd",
+3
+]
+],
+"grc:3727": [
+[
+"gschwoan",
+4
+]
+],
+"grc:3729": [
+[
+"is owegrend",
+1
+]
+],
+"grc:373": [
+[
+"los ausrasdn",
+1
+],
+[
+"rasdz eich aus",
+1
+]
+],
+"grc:3733": [
+[
+"henn",
+1
+]
+],
+"grc:3735": [
+[
+"beag",
+13
+],
+[
+"ööbeag",
+3
+]
+],
+"grc:3736": [
+[
+"hod eigrom",
+1
+],
+[
+"hod grom",
+1
+]
+],
+"grc:3738": [
+[
+"hobz danzd",
+1
+],
+[
+"hod danzd",
+1
+]
+],
+"grc:3739": [
+[
+"wea",
+23
+],
+[
+"den",
+16
+],
+[
+"wos",
+16
+],
+[
+"des",
+10
+],
+[
+"dea",
+7
+],
+[
+"de",
+6
+],
+[
+"an",
+4
+],
+[
+"a boa",
+3
+]
+],
+"grc:3745": [
+[
+"wos",
+11
+],
+[
+"des",
+1
+],
+[
+"solaung",
+1
+],
+[
+"ole",
+1
+],
+[
+"wem",
+1
+]
+],
+"grc:3747": [
+[
+"dodnbaana",
+1
+]
+],
+"grc:3748": [
+[
+"wea",
+8
+],
+[
+"de",
+5
+],
+[
+"dea",
+4
+],
+[
+"waun ana",
+2
+],
+[
+"dea wos",
+2
+],
+[
+"de wos",
+1
+],
+[
+"des",
+1
+]
+],
+"grc:3751": [
+[
+"hüfdn",
+1
+]
+],
+"grc:3752": [
+[
+"waun",
+16
+],
+[
+"wo",
+2
+],
+[
+"und",
+1
+]
+],
+"grc:3753": [
+[
+"wia",
+11
+],
+[
+"waun",
+1
+]
+],
+"grc:3754": [
+[
+"das",
+46
+],
+[
+"wäu",
+40
+],
+[
+"owa",
+1
+],
+[
+"eich",
+1
+],
+[
+"des",
+1
+]
+],
+"grc:3755": [
+[
+"solaung",
+1
+]
+],
+"grc:3756": [
+[
+"ned",
+146
+],
+[
+"nix",
+13
+],
+[
+"ka",
+10
+],
+[
+"gaunz sicha ned",
+7
+],
+[
+"kan",
+5
+],
+[
+"nia",
+4
+],
+[
+"nimma",
+3
+],
+[
+"kane",
+2
+]
+],
+"grc:3757": [
+[
+"wo",
+2
+],
+[
+"bloz wo",
+1
+]
+],
+"grc:3759": [
+[
+"wee",
+13
+]
+],
+"grc:3760": [
+[
+"gaunz sicha ned",
+1
+]
+],
+"grc:3761": [
+[
+"aa ned",
+5
+],
+[
+"ned",
+4
+],
+[
+"und ned",
+3
+],
+[
+"ned amoe",
+3
+],
+[
+"und",
+3
+],
+[
+"aa ka",
+1
+],
+[
+"und nix",
+1
+],
+[
+"kane",
+1
+]
+],
+"grc:3762": [
+[
+"nix",
+10
+],
+[
+"kana",
+6
+],
+[
+"kan",
+2
+],
+[
+"kan mentschn",
+1
+]
+],
+"grc:3763": [
+[
+"nia",
+4
+],
+[
+"nu nia",
+1
+]
+],
+"grc:3765": [
+[
+"nimma",
+1
+],
+[
+"mea nu",
+1
+]
+],
+"grc:3767": [
+[
+"oesdan",
+18
+],
+[
+"oeso",
+18
+],
+[
+"daun",
+9
+],
+[
+"und",
+1
+],
+[
+"n daun",
+1
+],
+[
+"jezd",
+1
+],
+[
+"do",
+1
+],
+[
+"owa",
+1
+]
+],
+"grc:3768": [
+[
+"nu imma ned",
+1
+],
+[
+"nu ned",
+1
+]
+],
+"grc:377": [
+[
+"si hiisezzn",
+1
+]
+],
+"grc:3770": [
+[
+"himefoda",
+6
+],
+[
+"hime",
+1
+]
+],
+"grc:3772": [
+[
+"hime",
+79
+],
+[
+"himefodan",
+3
+]
+],
+"grc:3774": [
+[
+"urija",
+1
+]
+],
+"grc:3775": [
+[
+"uawaschln",
+6
+],
+[
+"uawaschl",
+1
+]
+],
+"grc:3777": [
+[
+"ned",
+2
+],
+[
+"ka",
+1
+],
+[
+"und ka",
+1
+],
+[
+"kana",
+1
+]
+],
+"grc:3778": [
+[
+"des",
+61
+],
+[
+"de",
+16
+],
+[
+"dea",
+11
+],
+[
+"drum",
+11
+],
+[
+"de do",
+9
+],
+[
+"den",
+6
+],
+[
+"do",
+5
+],
+[
+"dera",
+3
+]
+],
+"grc:3779": [
+[
+"a so",
+10
+],
+[
+"grod a so",
+10
+],
+[
+"so",
+7
+],
+[
+"a so so",
+1
+],
+[
+"so wos",
+1
+],
+[
+"dabei grod a so",
+1
+],
+[
+"oeso",
+1
+]
+],
+"grc:378": [
+[
+"drifft ei",
+1
+]
+],
+"grc:3780": [
+[
+"ned",
+9
+]
+],
+"grc:3781": [
+[
+"in da kreidn schdeen",
+1
+],
+[
+"schuedich",
+1
+]
+],
+"grc:3782": [
+[
+"schuedn",
+1
+]
+],
+"grc:3783": [
+[
+"schuedn",
+1
+]
+],
+"grc:3784": [
+[
+"schuedich woa",
+2
+],
+[
+"muas hoedn",
+2
+],
+[
+"schuedich bisd",
+1
+],
+[
+"schuedich is",
+1
+]
+],
+"grc:3788": [
+[
+"aug",
+17
+],
+[
+"aung",
+5
+],
+[
+"schausd",
+1
+]
+],
+"grc:3789": [
+[
+"schlaungan",
+2
+],
+[
+"schlaung",
+1
+]
+],
+"grc:3793": [
+[
+"leid",
+48
+],
+[
+"haufm leid",
+1
+]
+],
+"grc:3796": [
+[
+"wia fuabei woa",
+1
+]
+],
+"grc:3798": [
+[
+"auf d nochd",
+5
+],
+[
+"nochd",
+2
+]
+],
+"grc:3802": [
+[
+"dawischn kentn",
+1
+]
+],
+"grc:3813": [
+[
+"kindl",
+12
+],
+[
+"kinda",
+6
+]
+],
+"grc:3814": [
+[
+"dinsdma l",
+1
+]
+],
+"grc:3816": [
+[
+"bua",
+4
+],
+[
+"buam",
+2
+],
+[
+"diena",
+2
+]
+],
+"grc:3817": [
+[
+"ghaud hod",
+1
+]
+],
+"grc:3819": [
+[
+"laung",
+1
+]
+],
+"grc:3820": [
+[
+"oeds",
+2
+],
+[
+"oede",
+1
+]
+],
+"grc:3824": [
+[
+"oes nei wiad",
+1
+]
+],
+"grc:3825": [
+[
+"wida",
+11
+],
+[
+"nu amoe",
+5
+],
+[
+"aa",
+1
+]
+],
+"grc:3842": [
+[
+"oewäu",
+2
+]
+],
+"grc:3844": [
+[
+"bei",
+6
+],
+[
+"aun",
+2
+],
+[
+"auf",
+2
+],
+[
+"aum entlaung",
+1
+],
+[
+"kan",
+1
+],
+[
+"fua",
+1
+],
+[
+"fo",
+1
+],
+[
+"neem",
+1
+]
+],
+"grc:3845": [
+[
+"hoedn ned aun",
+1
+],
+[
+"hoedz ned aun",
+1
+]
+],
+"grc:3850": [
+[
+"gleichnis",
+9
+],
+[
+"gleichnissn",
+8
+]
+],
+"grc:3853": [
+[
+"hod augschoffm",
+2
+]
+],
+"grc:3854": [
+[
+"is kuma",
+2
+],
+[
+"san kuma",
+1
+]
+],
+"grc:3855": [
+[
+"weidagaungan is",
+2
+],
+[
+"fuabeigäd",
+1
+]
+],
+"grc:386": [
+[
+"dodn wida lewentich wean",
+2
+],
+[
+"dodn wida lewentich",
+1
+],
+[
+"wida lewentich wean",
+1
+]
+],
+"grc:3860": [
+[
+"wean ausliafan",
+4
+],
+[
+"wiad ausliafan",
+3
+],
+[
+"ausgliafad hod",
+2
+],
+[
+"ausliafan",
+2
+],
+[
+"hod ausgliafad",
+2
+],
+[
+"hosd geem",
+2
+],
+[
+"wiad ausgliafad",
+2
+],
+[
+"eigschberd wuan is",
+1
+]
+],
+"grc:3862": [
+[
+"iwalifarung",
+3
+]
+],
+"grc:3864": [
+[
+"sää",
+1
+]
+],
+"grc:3870": [
+[
+"haum augraunzd",
+3
+],
+[
+"dreesdn lossn",
+1
+],
+[
+"wean gdreesd wean",
+1
+],
+[
+"hod auxempad",
+1
+],
+[
+"hod bitn",
+1
+],
+[
+"bitn hosd",
+1
+],
+[
+"bitn",
+1
+]
+],
+"grc:3878": [
+[
+"ned heat",
+2
+]
+],
+"grc:3880": [
+[
+"hod midgnuman",
+5
+],
+[
+"nim",
+3
+],
+[
+"hod gnuman",
+2
+],
+[
+"wiad midgnuma",
+2
+],
+[
+"zu dia nimmsd",
+1
+],
+[
+"hod zu si gnuman",
+1
+],
+[
+"hoed",
+1
+],
+[
+"haum midgnuman",
+1
+]
+],
+"grc:3885": [
+[
+"mau",
+2
+],
+[
+"si nimma riarn haum kenan",
+1
+],
+[
+"kau si nimma riarn",
+1
+],
+[
+"an dea wos si nimma riarn hod kenan",
+1
+]
+],
+"grc:3899": [
+[
+"fuabeigaungan san",
+1
+]
+],
+"grc:3900": [
+[
+"feela",
+2
+]
+],
+"grc:3904": [
+[
+"freidog",
+1
+]
+],
+"grc:3908": [
+[
+"hod dazööd",
+2
+]
+],
+"grc:3916": [
+[
+"sofuat",
+1
+],
+[
+"schnö",
+1
+]
+],
+"grc:3918": [
+[
+"d kuma bisd",
+1
+]
+],
+"grc:3924": [
+[
+"waun",
+1
+]
+],
+"grc:3928": [
+[
+"fuabeigee",
+2
+],
+[
+"wean fagee",
+2
+],
+[
+"fagengan",
+1
+],
+[
+"wiad weggee",
+1
+],
+[
+"is",
+1
+],
+[
+"wiad fagee",
+1
+],
+[
+"soe fuabeigee",
+1
+]
+],
+"grc:393": [
+[
+"is aufgaungan",
+1
+],
+[
+"lossd aufgee",
+1
+],
+[
+"aufgaungan is",
+1
+]
+],
+"grc:3930": [
+[
+"sekiaz es",
+1
+]
+],
+"grc:3933": [
+[
+"jungfraun",
+3
+],
+[
+"jungfrau",
+1
+]
+],
+"grc:3936": [
+[
+"schikad",
+1
+]
+],
+"grc:3945": [
+[
+"saz wia",
+1
+]
+],
+"grc:395": [
+[
+"duat wo d sun aufgäd",
+2
+],
+[
+"wo d sun aufgäd",
+2
+],
+[
+"sun aufgäd",
+1
+]
+],
+"grc:3952": [
+[
+"kumd",
+3
+],
+[
+"kumsd",
+1
+]
+],
+"grc:3953": [
+[
+"schissl",
+1
+]
+],
+"grc:3956": [
+[
+"ole",
+50
+],
+[
+"oes",
+26
+],
+[
+"jeda",
+8
+],
+[
+"gaunze",
+7
+],
+[
+"a jeda",
+5
+],
+[
+"jede",
+4
+],
+[
+"gaunz",
+3
+],
+[
+"gaunzn",
+3
+]
+],
+"grc:3957": [
+[
+"osdan",
+2
+],
+[
+"osdaessn",
+2
+]
+],
+"grc:3958": [
+[
+"midmochn",
+1
+],
+[
+"leidn",
+1
+],
+[
+"hob midgmochd",
+1
+]
+],
+"grc:3960": [
+[
+"i wia daschlong",
+1
+],
+[
+"hod dreighaud",
+1
+]
+],
+"grc:3962": [
+[
+"foda",
+51
+],
+[
+"himefoda",
+6
+],
+[
+"himefodan",
+3
+],
+[
+"fodan",
+3
+]
+],
+"grc:3968": [
+[
+"hamad",
+2
+]
+],
+"grc:3975": [
+[
+"is hoat wuan",
+1
+]
+],
+"grc:3979": [
+[
+"zu fuass",
+1
+]
+],
+"grc:3982": [
+[
+"haum aufgheazd",
+1
+],
+[
+"hod si falossn",
+1
+],
+[
+"redn",
+1
+]
+],
+"grc:3983": [
+[
+"hob hunga ghobd",
+2
+],
+[
+"hungrich",
+2
+],
+[
+"hod hunga ghobd",
+1
+],
+[
+"hunga haum",
+1
+],
+[
+"haum an hunga ghobd",
+1
+],
+[
+"an hunga ghobd hod",
+1
+],
+[
+"hod an hunga ghobd",
+1
+]
+],
+"grc:3985": [
+[
+"haum auf d prob schdön",
+2
+],
+[
+"damid auf d prob schdöd",
+1
+],
+[
+"auf d prob schdöd",
+1
+],
+[
+"schdöz auf d prob",
+1
+],
+[
+"hod auf d prob schdön",
+1
+]
+],
+"grc:3986": [
+[
+"prob",
+2
+]
+],
+"grc:3989": [
+[
+"aum diafsdn",
+1
+]
+],
+"grc:399": [
+[
+"hod aufegfüad",
+1
+]
+],
+"grc:3992": [
+[
+"hod gschikd",
+3
+],
+[
+"gschikd",
+1
+]
+],
+"grc:3994": [
+[
+"schwigamuada",
+2
+]
+],
+"grc:3996": [
+[
+"draurich san",
+1
+],
+[
+"draurich sei",
+1
+]
+],
+"grc:40": [
+[
+"häulichn",
+6
+],
+[
+"häuliche",
+3
+],
+[
+"häulige",
+1
+]
+],
+"grc:4000": [
+[
+"fimfdausnd",
+2
+]
+],
+"grc:4002": [
+[
+"fimf",
+11
+],
+[
+"de fimf",
+1
+]
+],
+"grc:4008": [
+[
+"aundare seitn",
+4
+],
+[
+"auf aundan seitn",
+2
+],
+[
+"fo aundan seitn",
+1
+]
+],
+"grc:4009": [
+[
+"end",
+1
+]
+],
+"grc:4012": [
+[
+"iwa",
+9
+],
+[
+"um",
+6
+],
+[
+"fo",
+4
+],
+[
+"noch",
+2
+],
+[
+"fia",
+2
+],
+[
+"auf aufbassn",
+1
+],
+[
+"weng",
+1
+],
+[
+"um umadum",
+1
+]
+],
+"grc:4013": [
+[
+"is umadumgaungan",
+2
+],
+[
+"foaz iwa",
+1
+]
+],
+"grc:4016": [
+[
+"hobz auziang geem",
+2
+],
+[
+"woa aunzong",
+1
+],
+[
+"soen ma aunziang",
+1
+],
+[
+"haum auziang geem",
+1
+]
+],
+"grc:402": [
+[
+"is weidazogn",
+3
+],
+[
+"san s haam",
+1
+],
+[
+"wia weg woan",
+1
+],
+[
+"is dafoo",
+1
+],
+[
+"gäz weg",
+1
+],
+[
+"is gfoan",
+1
+],
+[
+"weidazogn",
+1
+],
+[
+"is weggaungan",
+1
+]
+],
+"grc:4036": [
+[
+"so draurich",
+1
+]
+],
+"grc:4043": [
+[
+"is gaunga",
+2
+],
+[
+"wia gaungan is",
+1
+],
+[
+"gä",
+1
+],
+[
+"gengan wida",
+1
+],
+[
+"daheagee",
+1
+],
+[
+"gengan",
+1
+]
+],
+"grc:4051": [
+[
+"foe",
+1
+]
+],
+"grc:4052": [
+[
+"iwabliim san",
+2
+],
+[
+"fü duaz",
+1
+],
+[
+"wiad mea wia gnua hom",
+1
+],
+[
+"wiad mea wia gnua haum",
+1
+]
+],
+"grc:4053": [
+[
+"mea",
+2
+],
+[
+"bsundas",
+1
+]
+],
+"grc:4057": [
+[
+"nua nu lauta",
+1
+]
+],
+"grc:4058": [
+[
+"dauwaln",
+2
+],
+[
+"dauwal",
+1
+]
+],
+"grc:406": [
+[
+"andreas",
+2
+]
+],
+"grc:4060": [
+[
+"hod umadum zogn",
+1
+],
+[
+"haum umghengd",
+1
+],
+[
+"hod gschdekd",
+1
+]
+],
+"grc:4066": [
+[
+"geengd um umadum",
+1
+],
+[
+"iwaroe umadum",
+1
+]
+],
+"grc:4071": [
+[
+"fogaln",
+4
+]
+],
+"grc:4073": [
+[
+"fösn",
+5
+]
+],
+"grc:4074": [
+[
+"petrus",
+22
+],
+[
+"in petrus",
+1
+]
+],
+"grc:4075": [
+[
+"schoda",
+2
+]
+],
+"grc:4082": [
+[
+"sakl",
+1
+]
+],
+"grc:4083": [
+[
+"schdindal",
+1
+]
+],
+"grc:4090": [
+[
+"bidaliach",
+1
+]
+],
+"grc:4091": [
+[
+"pilatus",
+9
+]
+],
+"grc:4094": [
+[
+"dablett",
+2
+]
+],
+"grc:4095": [
+[
+"drinkn",
+4
+],
+[
+"drink",
+3
+],
+[
+"drunkn",
+2
+],
+[
+"soen ma drinkn",
+1
+],
+[
+"drinkd",
+1
+],
+[
+"weaz drinkn",
+1
+],
+[
+"saufd",
+1
+],
+[
+"drinkz",
+1
+]
+],
+"grc:4097": [
+[
+"hod fakaufd",
+1
+],
+[
+"fakaufd",
+1
+],
+[
+"fakaufn",
+1
+]
+],
+"grc:4098": [
+[
+"san gfoen",
+5
+],
+[
+"foed",
+4
+],
+[
+"is gfoen",
+2
+],
+[
+"san s auf d knia gfoen",
+1
+],
+[
+"auf d knia foesd",
+1
+],
+[
+"eigfoen",
+1
+],
+[
+"is eigfoen",
+1
+],
+[
+"foen",
+1
+]
+],
+"grc:4100": [
+[
+"glaubz",
+3
+],
+[
+"hobz glaubd",
+2
+],
+[
+"sd glaubd hosd",
+1
+],
+[
+"fadraun",
+1
+],
+[
+"waun glaubz",
+1
+],
+[
+"haum glaubd",
+1
+],
+[
+"glaubd hedz",
+1
+],
+[
+"glaum ma",
+1
+]
+],
+"grc:4102": [
+[
+"zuadraun",
+7
+],
+[
+"glaubd hobz",
+1
+]
+],
+"grc:4103": [
+[
+"falässlicha",
+2
+],
+[
+"falässlich",
+2
+],
+[
+"falossn kau",
+1
+]
+],
+"grc:4105": [
+[
+"wean aunschmian",
+2
+],
+[
+"is faloan gaungan",
+1
+],
+[
+"faloan",
+1
+],
+[
+"faloan gaungan",
+1
+],
+[
+"hobz foesch fasdaundn",
+1
+],
+[
+"aunschmiad",
+1
+],
+[
+"aunschmian",
+1
+]
+],
+"grc:4106": [
+[
+"schwindl",
+1
+]
+],
+"grc:4108": [
+[
+"schwindla",
+1
+]
+],
+"grc:4113": [
+[
+"gossn",
+2
+]
+],
+"grc:4115": [
+[
+"mochn brad",
+1
+]
+],
+"grc:4116": [
+[
+"brad",
+1
+]
+],
+"grc:4118": [
+[
+"meisdn",
+1
+],
+[
+"haufm",
+1
+]
+],
+"grc:4119": [
+[
+"mea",
+6
+],
+[
+"mea wia",
+1
+]
+],
+"grc:4120": [
+[
+"haum zaumgflochdn",
+1
+]
+],
+"grc:4129": [
+[
+"mea wiad",
+1
+]
+],
+"grc:4130": [
+[
+"woa foe",
+1
+],
+[
+"hod aungfüd",
+1
+]
+],
+"grc:4133": [
+[
+"owa",
+5
+]
+],
+"grc:4134": [
+[
+"foe",
+2
+]
+],
+"grc:4137": [
+[
+"eidrifft",
+9
+],
+[
+"is eidroffm",
+2
+],
+[
+"dafüün",
+2
+],
+[
+"foe is",
+1
+],
+[
+"mochz foe",
+1
+],
+[
+"eidreffm",
+1
+]
+],
+"grc:4138": [
+[
+"flekal",
+1
+]
+],
+"grc:4139": [
+[
+"nexdn",
+3
+]
+],
+"grc:414": [
+[
+"leichda zan dadrong",
+3
+]
+],
+"grc:4143": [
+[
+"zün",
+13
+]
+],
+"grc:4145": [
+[
+"reicha",
+3
+]
+],
+"grc:4149": [
+[
+"göd",
+1
+]
+],
+"grc:4151": [
+[
+"geisd",
+16
+],
+[
+"geisda",
+2
+],
+[
+"iwa geisda",
+1
+]
+],
+"grc:4154": [
+[
+"hod blosn",
+2
+]
+],
+"grc:4155": [
+[
+"hod gwiagd",
+1
+]
+],
+"grc:4159": [
+[
+"wo hea",
+4
+],
+[
+"fo wo",
+1
+]
+],
+"grc:4160": [
+[
+"duan",
+9
+],
+[
+"mochz",
+5
+],
+[
+"bringd",
+5
+],
+[
+"mochn",
+5
+],
+[
+"haum gmochd",
+5
+],
+[
+"hod gmochd",
+4
+],
+[
+"duaz",
+4
+],
+[
+"hoed",
+3
+]
+],
+"grc:4164": [
+[
+"oelahaund",
+1
+]
+],
+"grc:4165": [
+[
+"hiadn wiad",
+1
+]
+],
+"grc:4166": [
+[
+"schofhoeda",
+1
+],
+[
+"hiad",
+1
+],
+[
+"hiadn",
+1
+]
+],
+"grc:4167": [
+[
+"headn",
+1
+]
+],
+"grc:4169": [
+[
+"wos fia",
+3
+],
+[
+"wöche",
+1
+],
+[
+"wöches",
+1
+],
+[
+"wöchn",
+1
+],
+[
+"wöcha",
+1
+]
+],
+"grc:417": [
+[
+"wind",
+8
+],
+[
+"geengwind",
+1
+]
+],
+"grc:4171": [
+[
+"griag",
+2
+]
+],
+"grc:4172": [
+[
+"schdod",
+20
+],
+[
+"oatn",
+2
+],
+[
+"a schdod",
+1
+],
+[
+"d schdod",
+1
+],
+[
+"iwaroe",
+1
+],
+[
+"nexde",
+1
+]
+],
+"grc:4178": [
+[
+"ofd",
+2
+]
+],
+"grc:4180": [
+[
+"gnua redn",
+1
+]
+],
+"grc:4183": [
+[
+"fü",
+35
+],
+[
+"haufm",
+3
+],
+[
+"gros",
+2
+],
+[
+"grossa",
+2
+],
+[
+"so fü",
+2
+],
+[
+"lauds",
+1
+],
+[
+"a haufm",
+1
+],
+[
+"meisdn",
+1
+]
+],
+"grc:4186": [
+[
+"weatvoie",
+1
+]
+],
+"grc:4189": [
+[
+"schlechds",
+1
+]
+],
+"grc:4190": [
+[
+"schlechd",
+6
+],
+[
+"unguadn",
+4
+],
+[
+"schlechdn",
+4
+],
+[
+"schlechda",
+4
+],
+[
+"schlechds",
+3
+],
+[
+"schlechde",
+3
+],
+[
+"unguade",
+1
+],
+[
+"neidich",
+1
+]
+],
+"grc:4198": [
+[
+"gäz",
+9
+],
+[
+"gä",
+3
+],
+[
+"is gaungan",
+2
+],
+[
+"gäd",
+2
+],
+[
+"san hiigaungan",
+2
+],
+[
+"gäz hii",
+1
+],
+[
+"san s weida",
+1
+],
+[
+"gäd a",
+1
+]
+],
+"grc:4202": [
+[
+"fremdgaungan is",
+1
+],
+[
+"fremdgee",
+1
+],
+[
+"fremdgaungan",
+1
+]
+],
+"grc:4204": [
+[
+"huan",
+2
+]
+],
+"grc:4206": [
+[
+"weid weg",
+1
+]
+],
+"grc:4212": [
+[
+"wia ofd",
+2
+]
+],
+"grc:4214": [
+[
+"wia fü",
+4
+],
+[
+"wia finsta",
+1
+],
+[
+"wia",
+1
+],
+[
+"wia vü",
+1
+],
+[
+"wos olas",
+1
+]
+],
+"grc:4215": [
+[
+"bäch",
+2
+]
+],
+"grc:4217": [
+[
+"wos fia a mentsch",
+1
+]
+],
+"grc:4218": [
+[
+"sunzd",
+3
+],
+[
+"damid",
+2
+],
+[
+"sunsd",
+2
+],
+[
+"ned",
+1
+]
+],
+"grc:4219": [
+[
+"waun",
+5
+],
+[
+"wia laung",
+2
+]
+],
+"grc:4221": [
+[
+"glasi",
+7
+]
+],
+"grc:4222": [
+[
+"hobz drinkn geem",
+2
+],
+[
+"drinkn gibd",
+1
+],
+[
+"haum drinkn geem",
+1
+],
+[
+"hod z drinkn geem",
+1
+]
+],
+"grc:4226": [
+[
+"wo",
+3
+],
+[
+"bloz wo",
+1
+]
+],
+"grc:4228": [
+[
+"fiass",
+8
+],
+[
+"fuas",
+1
+],
+[
+"fuass",
+1
+]
+],
+"grc:4229": [
+[
+"soch",
+1
+]
+],
+"grc:4232": [
+[
+"prätorium",
+1
+]
+],
+"grc:4234": [
+[
+"dau hod",
+1
+]
+],
+"grc:4239": [
+[
+"sanfd",
+2
+],
+[
+"sanfdn",
+1
+]
+],
+"grc:4241": [
+[
+"ghead",
+1
+]
+],
+"grc:4245": [
+[
+"oedn",
+12
+]
+],
+"grc:4250": [
+[
+"befua",
+3
+]
+],
+"grc:4253": [
+[
+"fua",
+3
+],
+[
+"befua",
+2
+]
+],
+"grc:4254": [
+[
+"is fua heagaungan",
+1
+],
+[
+"fua umefoan",
+1
+],
+[
+"fua heagaungan san",
+1
+],
+[
+"kuman fua",
+1
+],
+[
+"gee fuaraus",
+1
+],
+[
+"gehd fuaraus",
+1
+]
+],
+"grc:4260": [
+[
+"weidagaungan is",
+1
+]
+],
+"grc:4263": [
+[
+"schof",
+9
+],
+[
+"oes schof",
+1
+]
+],
+"grc:4264": [
+[
+"aufgheazd hod",
+1
+]
+],
+"grc:427": [
+[
+"one",
+1
+]
+],
+"grc:4281": [
+[
+"weida gaungan is",
+1
+]
+],
+"grc:4286": [
+[
+"häulichn",
+1
+]
+],
+"grc:4289": [
+[
+"wülich",
+1
+]
+],
+"grc:430": [
+[
+"aushoedn",
+1
+]
+],
+"grc:4302": [
+[
+"hob fuaraus xogd",
+1
+]
+],
+"grc:4314": [
+[
+"zu",
+20
+],
+[
+"zan",
+4
+],
+[
+"bei",
+4
+],
+[
+"damid",
+3
+],
+[
+"aun",
+2
+],
+[
+"so",
+1
+],
+[
+"wäu",
+1
+],
+[
+"eana",
+1
+]
+],
+"grc:432": [
+[
+"dü",
+1
+]
+],
+"grc:4328": [
+[
+"miass ma auf woatn",
+1
+],
+[
+"rechnd",
+1
+]
+],
+"grc:4334": [
+[
+"san kuma",
+15
+],
+[
+"is hii",
+7
+],
+[
+"san hii",
+7
+],
+[
+"is kuma",
+7
+],
+[
+"san zu hii",
+3
+],
+[
+"is audaunzd",
+2
+],
+[
+"is zu hii",
+2
+],
+[
+"san zu kuma",
+2
+]
+],
+"grc:4335": [
+[
+"zan bätn",
+1
+],
+[
+"bätn",
+1
+]
+],
+"grc:4336": [
+[
+"bäz",
+5
+],
+[
+"bät",
+4
+],
+[
+"hod bädt",
+3
+],
+[
+"bätn",
+1
+],
+[
+"sd bäsd",
+1
+],
+[
+"soez bätn",
+1
+]
+],
+"grc:4337": [
+[
+"bassz auf",
+5
+],
+[
+"aufbassn",
+1
+]
+],
+"grc:4339": [
+[
+"auf eicha seitn",
+1
+]
+],
+"grc:4340": [
+[
+"hoed nua a zeidl duach",
+1
+]
+],
+"grc:4341": [
+[
+"hod zu si gruafm",
+6
+]
+],
+"grc:435": [
+[
+"mau",
+4
+],
+[
+"mauna",
+3
+],
+[
+"leid",
+1
+]
+],
+"grc:4350": [
+[
+"d aunschdessd",
+1
+],
+[
+"hod geng gschmissn",
+1
+]
+],
+"grc:4351": [
+[
+"hod groed",
+1
+]
+],
+"grc:4352": [
+[
+"is auf d knia gfoen",
+4
+],
+[
+"san auf d knia gfoen",
+3
+],
+[
+"damid auf d knia foen",
+1
+],
+[
+"auf d knia foe",
+1
+],
+[
+"haum ea gem",
+1
+],
+[
+"sd foesd",
+1
+],
+[
+"soesd auf d knia foen",
+1
+],
+[
+"auf d knia gfoen",
+1
+]
+],
+"grc:4355": [
+[
+"hod auf d seitn gnuman",
+1
+]
+],
+"grc:4357": [
+[
+"san",
+1
+]
+],
+"grc:436": [
+[
+"schdöz eich geng",
+1
+]
+],
+"grc:4363": [
+[
+"hod geng gschmissn",
+1
+]
+],
+"grc:4367": [
+[
+"augschoffd hod",
+2
+]
+],
+"grc:4369": [
+[
+"um länga mochn",
+1
+],
+[
+"griagz dazua",
+1
+]
+],
+"grc:4374": [
+[
+"haum brochd",
+7
+],
+[
+"bring",
+2
+],
+[
+"haum s brochd",
+2
+],
+[
+"sd bringsd",
+1
+],
+[
+"hob brochd",
+1
+],
+[
+"hod brochd",
+1
+]
+],
+"grc:4377": [
+[
+"zuaruafm",
+1
+]
+],
+"grc:4383": [
+[
+"xichd",
+7
+],
+[
+"hea",
+1
+],
+[
+"wia ausschaud",
+1
+],
+[
+"wea",
+1
+]
+],
+"grc:4394": [
+[
+"brofezeid",
+1
+]
+],
+"grc:4395": [
+[
+"haum brofezeid",
+2
+],
+[
+"hod brofezeid",
+1
+],
+[
+"brofezei",
+1
+]
+],
+"grc:4396": [
+[
+"brofätn",
+28
+],
+[
+"brofät",
+8
+],
+[
+"oes brofätn",
+1
+]
+],
+"grc:4399": [
+[
+"is zuafuakuma",
+1
+]
+],
+"grc:44": [
+[
+"aungl",
+1
+]
+],
+"grc:4404": [
+[
+"in da frua",
+2
+],
+[
+"frua",
+1
+]
+],
+"grc:4405": [
+[
+"frua",
+1
+]
+],
+"grc:4410": [
+[
+"easchdn sessln",
+1
+]
+],
+"grc:4411": [
+[
+"fuan sizzn",
+1
+]
+],
+"grc:4412": [
+[
+"zeaschd",
+8
+],
+[
+"easchdn",
+1
+]
+],
+"grc:4413": [
+[
+"easchdn",
+8
+],
+[
+"easchde",
+5
+],
+[
+"zeaschd",
+1
+],
+[
+"aufaung",
+1
+]
+],
+"grc:4419": [
+[
+"schbizz",
+1
+]
+],
+"grc:4420": [
+[
+"fligln",
+1
+]
+],
+"grc:4425": [
+[
+"wuafschaufe",
+1
+]
+],
+"grc:4430": [
+[
+"dodn",
+1
+],
+[
+"kadawa",
+1
+]
+],
+"grc:4431": [
+[
+"zaumbruch",
+1
+]
+],
+"grc:4434": [
+[
+"oaman",
+4
+],
+[
+"oam",
+1
+]
+],
+"grc:4439": [
+[
+"diar",
+4
+]
+],
+"grc:444": [
+[
+"leid",
+30
+],
+[
+"mentschnbua",
+25
+],
+[
+"mau",
+17
+],
+[
+"mentschn",
+12
+],
+[
+"mentsch",
+11
+],
+[
+"mentschnbuam",
+4
+],
+[
+"ana",
+2
+],
+[
+"a",
+2
+]
+],
+"grc:4440": [
+[
+"doa",
+1
+]
+],
+"grc:4441": [
+[
+"hod ausgfrogd",
+1
+]
+],
+"grc:4442": [
+[
+"feia",
+9
+],
+[
+"feiaofm",
+2
+],
+[
+"im feia",
+1
+]
+],
+"grc:4444": [
+[
+"hochschdand",
+1
+]
+],
+"grc:4445": [
+[
+"a fiawa hod",
+1
+]
+],
+"grc:4446": [
+[
+"fiawa",
+1
+]
+],
+"grc:4449": [
+[
+"is feiarod",
+2
+]
+],
+"grc:4453": [
+[
+"fakaufd haum",
+2
+],
+[
+"griagd",
+1
+],
+[
+"fakaufd",
+1
+],
+[
+"fakauf",
+1
+],
+[
+"fakaufn",
+1
+]
+],
+"grc:4454": [
+[
+"junges",
+1
+],
+[
+"fülln",
+1
+],
+[
+"junge",
+1
+]
+],
+"grc:4459": [
+[
+"wia",
+13
+],
+[
+"wiaso",
+1
+]
+],
+"grc:4461": [
+[
+"rabbi",
+4
+]
+],
+"grc:4464": [
+[
+"schdekn",
+1
+]
+],
+"grc:4469": [
+[
+"raka",
+1
+]
+],
+"grc:4470": [
+[
+"schdof",
+1
+]
+],
+"grc:4471": [
+[
+"rama",
+1
+]
+],
+"grc:4474": [
+[
+"haud",
+1
+],
+[
+"haum watschn geem",
+1
+]
+],
+"grc:4476": [
+[
+"nodl",
+1
+]
+],
+"grc:4477": [
+[
+"rahab",
+1
+]
+],
+"grc:4478": [
+[
+"rahel",
+1
+]
+],
+"grc:4486": [
+[
+"gengan los",
+1
+],
+[
+"reissn",
+1
+]
+],
+"grc:4487": [
+[
+"woat",
+4
+],
+[
+"soch",
+1
+]
+],
+"grc:449": [
+[
+"mid ungwoschane",
+1
+]
+],
+"grc:4491": [
+[
+"wuazln",
+3
+]
+],
+"grc:4496": [
+[
+"hüflos",
+1
+],
+[
+"haum glegd",
+1
+],
+[
+"hod einegschmissn",
+1
+]
+],
+"grc:4497": [
+[
+"rehabeam rehabeam",
+1
+]
+],
+"grc:450": [
+[
+"is aufgschdauntn",
+2
+],
+[
+"wean aufschdee",
+1
+],
+[
+"griang",
+1
+]
+],
+"grc:4503": [
+[
+"rut",
+1
+]
+],
+"grc:4505": [
+[
+"gossn",
+1
+]
+],
+"grc:4506": [
+[
+"rett",
+1
+],
+[
+"soe rettn",
+1
+]
+],
+"grc:4518": [
+[
+"sabachtani",
+1
+]
+],
+"grc:4521": [
+[
+"schabbes",
+10
+],
+[
+"fo wochn",
+1
+]
+],
+"grc:4522": [
+[
+"nezz",
+1
+]
+],
+"grc:4523": [
+[
+"sadduzäa",
+7
+]
+],
+"grc:4524": [
+[
+"zadok zadok",
+1
+]
+],
+"grc:4526": [
+[
+"sakgwaund",
+1
+]
+],
+"grc:4528": [
+[
+"schealtiël schealtiël",
+1
+]
+],
+"grc:4531": [
+[
+"hii und hea biagd",
+1
+],
+[
+"wean wakln",
+1
+]
+],
+"grc:4533": [
+[
+"salmon",
+2
+]
+],
+"grc:4536": [
+[
+"drompetn",
+1
+]
+],
+"grc:4537": [
+[
+"blos drompetn",
+1
+]
+],
+"grc:4541": [
+[
+"samarita",
+1
+]
+],
+"grc:455": [
+[
+"wiad aufgmochd",
+2
+],
+[
+"san aufgaungan",
+2
+],
+[
+"haum s aufgmochd",
+1
+],
+[
+"is aufgaungan",
+1
+],
+[
+"hod augfaungd",
+1
+],
+[
+"wia aufmochn",
+1
+],
+[
+"aufmochsd",
+1
+],
+[
+"aufgengan",
+1
+]
+],
+"grc:4550": [
+[
+"schlechd",
+2
+],
+[
+"schlechde",
+1
+],
+[
+"schlechda",
+1
+],
+[
+"schlechdn",
+1
+]
+],
+"grc:4561": [
+[
+"fleisch",
+4
+],
+[
+"mentsch",
+1
+]
+],
+"grc:4563": [
+[
+"auskead",
+1
+]
+],
+"grc:4567": [
+[
+"satan",
+4
+]
+],
+"grc:4568": [
+[
+"sak",
+1
+]
+],
+"grc:4570": [
+[
+"wiad ausleschn",
+1
+],
+[
+"gengan aus",
+1
+]
+],
+"grc:4572": [
+[
+"di",
+2
+],
+[
+"di söwa",
+2
+],
+[
+"da söwa",
+1
+]
+],
+"grc:4576": [
+[
+"bätn au",
+1
+]
+],
+"grc:4578": [
+[
+"eadbeem",
+3
+],
+[
+"schduam",
+1
+]
+],
+"grc:4579": [
+[
+"is aufruar gwesn",
+1
+],
+[
+"hod beemd",
+1
+],
+[
+"haum zidad",
+1
+]
+],
+"grc:458": [
+[
+"unrechd",
+4
+]
+],
+"grc:4582": [
+[
+"mond",
+1
+]
+],
+"grc:4583": [
+[
+"kraumpf ghobd haum",
+1
+],
+[
+"hod an kraumpf",
+1
+]
+],
+"grc:4592": [
+[
+"zeichn",
+9
+],
+[
+"a zeichn",
+4
+]
+],
+"grc:4594": [
+[
+"heit",
+8
+]
+],
+"grc:4597": [
+[
+"schobn",
+2
+]
+],
+"grc:46": [
+[
+"neichn",
+1
+]
+],
+"grc:4600": [
+[
+"bakn",
+1
+]
+],
+"grc:4605": [
+[
+"sidon",
+3
+]
+],
+"grc:4613": [
+[
+"simon",
+9
+]
+],
+"grc:4615": [
+[
+"semfdkeandl",
+2
+]
+],
+"grc:4616": [
+[
+"leinduach",
+1
+]
+],
+"grc:4619": [
+[
+"masdfiech",
+1
+]
+],
+"grc:4621": [
+[
+"waazn",
+4
+]
+],
+"grc:4622": [
+[
+"zion",
+1
+]
+],
+"grc:4623": [
+[
+"schdaad sei soen",
+1
+],
+[
+"is schdaad bliim",
+1
+]
+],
+"grc:4624": [
+[
+"zu ana linkn fafüad",
+3
+],
+[
+"linkn fafüad",
+2
+],
+[
+"wean oofoen",
+2
+],
+[
+"si schdessd",
+1
+],
+[
+"gibd auf",
+1
+],
+[
+"haum gschdessn",
+1
+],
+[
+"gschdessn haum",
+1
+],
+[
+"schdessn",
+1
+]
+],
+"grc:4625": [
+[
+"de zu ana linkn fafüan",
+1
+],
+[
+"a schdaa im weg",
+1
+],
+[
+"sochn zu ana linkn fafüan",
+1
+],
+[
+"s",
+1
+],
+[
+"so wos",
+1
+]
+],
+"grc:4632": [
+[
+"sochn",
+1
+]
+],
+"grc:4633": [
+[
+"hitn",
+1
+]
+],
+"grc:4639": [
+[
+"schoddn",
+1
+]
+],
+"grc:4641": [
+[
+"hoats heaz",
+1
+]
+],
+"grc:4642": [
+[
+"hoata",
+1
+]
+],
+"grc:465": [
+[
+"im dausch",
+1
+]
+],
+"grc:4650": [
+[
+"schdraad ausanaunda",
+1
+]
+],
+"grc:4652": [
+[
+"in finstan",
+1
+]
+],
+"grc:4653": [
+[
+"finstan",
+2
+]
+],
+"grc:4654": [
+[
+"wiad finsta wean",
+1
+]
+],
+"grc:4655": [
+[
+"finstare",
+4
+],
+[
+"finstanis",
+1
+],
+[
+"finsta",
+1
+]
+],
+"grc:4659": [
+[
+"grandigs xichd",
+1
+]
+],
+"grc:4660": [
+[
+"oogschundn",
+1
+]
+],
+"grc:4666": [
+[
+"myrrhn",
+1
+]
+],
+"grc:4670": [
+[
+"sodom",
+3
+]
+],
+"grc:4672": [
+[
+"salomo",
+4
+],
+[
+"oes salomo",
+1
+]
+],
+"grc:4674": [
+[
+"dein",
+4
+],
+[
+"dein eiganan",
+1
+],
+[
+"dei",
+1
+],
+[
+"du",
+1
+],
+[
+"dia",
+1
+]
+],
+"grc:4678": [
+[
+"weisheid",
+3
+]
+],
+"grc:4680": [
+[
+"gscheidn",
+1
+],
+[
+"gscheide",
+1
+]
+],
+"grc:4686": [
+[
+"kompanii",
+1
+]
+],
+"grc:4687": [
+[
+"aunbaud wuan is",
+5
+],
+[
+"aunbaud hod",
+4
+],
+[
+"aunbaud",
+2
+],
+[
+"baun au",
+1
+],
+[
+"baua",
+1
+],
+[
+"aunbaun",
+1
+],
+[
+"hod aunbaud",
+1
+],
+[
+"hosd aunbaud",
+1
+]
+],
+"grc:4690": [
+[
+"keandln",
+5
+],
+[
+"kinda",
+2
+]
+],
+"grc:4693": [
+[
+"a reiwahöön",
+1
+]
+],
+"grc:4697": [
+[
+"hod si daboamd",
+4
+],
+[
+"daboam mi",
+1
+]
+],
+"grc:4699": [
+[
+"schwomm",
+1
+]
+],
+"grc:4700": [
+[
+"aschn",
+1
+]
+],
+"grc:4702": [
+[
+"okka",
+1
+]
+],
+"grc:4711": [
+[
+"kearb",
+2
+]
+],
+"grc:4712": [
+[
+"schdrekn",
+1
+]
+],
+"grc:4715": [
+[
+"süwamünzn",
+1
+]
+],
+"grc:4716": [
+[
+"kreiz",
+5
+]
+],
+"grc:4717": [
+[
+"ans kreiz aufhengan",
+2
+],
+[
+"ans kreiz aufghengd wiad",
+2
+],
+[
+"ans kreiz mid eam",
+2
+],
+[
+"kreiz aufhengan",
+1
+],
+[
+"ans kreiz aufghengd ghobd haum",
+1
+],
+[
+"san ans kreiz aufghengd wuan",
+1
+],
+[
+"ans kreiz aufghengd haum",
+1
+]
+],
+"grc:4718": [
+[
+"weinbeal",
+1
+]
+],
+"grc:4719": [
+[
+"keandln",
+1
+]
+],
+"grc:472": [
+[
+"hoed zu",
+1
+]
+],
+"grc:4721": [
+[
+"doch",
+1
+]
+],
+"grc:4728": [
+[
+"enge",
+1
+],
+[
+"eng",
+1
+]
+],
+"grc:473": [
+[
+"um",
+2
+],
+[
+"fia",
+2
+],
+[
+"aunschdod",
+1
+]
+],
+"grc:4735": [
+[
+"a kron",
+1
+]
+],
+"grc:4750": [
+[
+"mäu",
+9
+],
+[
+"redn",
+1
+],
+[
+"aussog",
+1
+]
+],
+"grc:4753": [
+[
+"soedodn",
+1
+]
+],
+"grc:4757": [
+[
+"soedodn",
+3
+]
+],
+"grc:476": [
+[
+"gegna",
+2
+]
+],
+"grc:4762": [
+[
+"hod si umdraad",
+2
+],
+[
+"draa hii",
+1
+],
+[
+"draan si um",
+1
+],
+[
+"umdraaz",
+1
+],
+[
+"hod zrukbrochd",
+1
+]
+],
+"grc:4765": [
+[
+"schbozzn",
+2
+]
+],
+"grc:4766": [
+[
+"haum bradt",
+1
+],
+[
+"haum gschdraad",
+1
+]
+],
+"grc:4768": [
+[
+"driab",
+1
+]
+],
+"grc:4771": [
+[
+"eich",
+150
+],
+[
+"dei",
+41
+],
+[
+"di",
+31
+],
+[
+"du",
+27
+],
+[
+"dein",
+26
+],
+[
+"da",
+24
+],
+[
+"eicha",
+23
+],
+[
+"dia",
+22
+]
+],
+"grc:4801": [
+[
+"zaumgschbaund hod",
+1
+]
+],
+"grc:4808": [
+[
+"feignbaam",
+5
+]
+],
+"grc:4810": [
+[
+"feing",
+1
+]
+],
+"grc:4815": [
+[
+"damid bokz",
+1
+]
+],
+"grc:4816": [
+[
+"ausreissn",
+2
+],
+[
+"brokd",
+1
+],
+[
+"reissz aus",
+1
+],
+[
+"zaumsammld",
+1
+],
+[
+"wean zaumsammln",
+1
+],
+[
+"duan",
+1
+]
+],
+"grc:4823": [
+[
+"haum si zaumgredt",
+1
+]
+],
+"grc:4824": [
+[
+"si zaumgredt",
+2
+],
+[
+"zaumgredt",
+1
+],
+[
+"si",
+1
+],
+[
+"ausgmochd",
+1
+]
+],
+"grc:4846": [
+[
+"dasdikn",
+1
+]
+],
+"grc:4851": [
+[
+"is bessa",
+3
+],
+[
+"waa bessa",
+1
+]
+],
+"grc:4856": [
+[
+"einich wean",
+1
+],
+[
+"is einich wuan",
+1
+],
+[
+"bisd einich wuan",
+1
+]
+],
+"grc:4862": [
+[
+"mid",
+4
+]
+],
+"grc:4863": [
+[
+"san zaumkuma",
+5
+],
+[
+"hobz aufgnuman",
+2
+],
+[
+"hod zaumgruafm",
+1
+],
+[
+"wiad einebringa",
+1
+],
+[
+"sammln",
+1
+],
+[
+"zaumsammld",
+1
+],
+[
+"bringz",
+1
+],
+[
+"zaumbringd",
+1
+]
+],
+"grc:4864": [
+[
+"sinagoong",
+9
+]
+],
+"grc:4868": [
+[
+"oorechna",
+2
+],
+[
+"hod oogrechnd",
+1
+]
+],
+"grc:4873": [
+[
+"haum si mid zan disch xezzd",
+1
+],
+[
+"mid eam bei n essn xessn san",
+1
+]
+],
+"grc:4885": [
+[
+"midanaunda woxn",
+1
+]
+],
+"grc:4889": [
+[
+"midiena",
+5
+]
+],
+"grc:4892": [
+[
+"sanhedrin",
+2
+],
+[
+"gricht",
+1
+]
+],
+"grc:4905": [
+[
+"zaumzogn san",
+1
+]
+],
+"grc:4908": [
+[
+"gschdudiadn",
+1
+]
+],
+"grc:4912": [
+[
+"gschdrofd",
+1
+]
+],
+"grc:4917": [
+[
+"wiad zschmeddad",
+1
+]
+],
+"grc:4920": [
+[
+"fasdengan",
+2
+],
+[
+"fasdäd",
+2
+],
+[
+"haum fasdaundn",
+2
+],
+[
+"fasdee weaz",
+1
+],
+[
+"hobz fasdaundn",
+1
+],
+[
+"fasdez",
+1
+]
+],
+"grc:4929": [
+[
+"augschoffm hod",
+3
+]
+],
+"grc:4930": [
+[
+"end",
+4
+],
+[
+"aus is",
+1
+]
+],
+"grc:4933": [
+[
+"bleim guad",
+1
+]
+],
+"grc:4937": [
+[
+"gnikdn",
+1
+]
+],
+"grc:4947": [
+[
+"syrien",
+1
+]
+],
+"grc:4962": [
+[
+"wia zaumkuma san",
+1
+]
+],
+"grc:4970": [
+[
+"fuachdboa",
+3
+],
+[
+"gaunz",
+2
+],
+[
+"gaunz grosse",
+1
+],
+[
+"uandlich",
+1
+]
+],
+"grc:4972": [
+[
+"haum fasiegld",
+1
+]
+],
+"grc:4977": [
+[
+"is grissn",
+1
+],
+[
+"san zschbrunga",
+1
+]
+],
+"grc:4978": [
+[
+"loch",
+1
+]
+],
+"grc:4980": [
+[
+"laa",
+1
+]
+],
+"grc:4982": [
+[
+"wiad grett",
+2
+],
+[
+"rettn",
+2
+],
+[
+"grettd wean",
+2
+],
+[
+"wiad rettn",
+1
+],
+[
+"hüf uns",
+1
+],
+[
+"wia xund",
+1
+],
+[
+"hod xund gmochd",
+1
+],
+[
+"woa xund",
+1
+]
+],
+"grc:4983": [
+[
+"leib",
+12
+],
+[
+"leich",
+2
+]
+],
+"grc:5007": [
+[
+"talentn",
+9
+],
+[
+"talent",
+3
+]
+],
+"grc:5009": [
+[
+"kammal",
+1
+],
+[
+"kammaln",
+1
+]
+],
+"grc:5011": [
+[
+"demiadich",
+1
+]
+],
+"grc:5013": [
+[
+"glan mochd",
+2
+],
+[
+"wiad glan gmochd",
+1
+]
+],
+"grc:5015": [
+[
+"is gaunz duachanaund gwesn",
+1
+],
+[
+"san daschrocka",
+1
+]
+],
+"grc:5021": [
+[
+"hiibschdöd ghobd hod",
+1
+]
+],
+"grc:5022": [
+[
+"ochsn",
+1
+]
+],
+"grc:5027": [
+[
+"begrom",
+1
+]
+],
+"grc:5028": [
+[
+"grob",
+4
+],
+[
+"greba",
+2
+]
+],
+"grc:5035": [
+[
+"gschwind",
+2
+],
+[
+"glei",
+1
+]
+],
+"grc:504": [
+[
+"ka wossa",
+1
+]
+],
+"grc:5043": [
+[
+"kinda",
+10
+],
+[
+"bua",
+2
+],
+[
+"kindl",
+1
+],
+[
+"buam",
+1
+]
+],
+"grc:5045": [
+[
+"zimmamau",
+1
+]
+],
+"grc:5046": [
+[
+"fokuman",
+3
+]
+],
+"grc:5053": [
+[
+"is gschdoam",
+2
+],
+[
+"wia gschdoam is",
+1
+],
+[
+"muas schdeam",
+1
+]
+],
+"grc:5054": [
+[
+"gschdoam is",
+1
+]
+],
+"grc:5055": [
+[
+"featich woa",
+3
+],
+[
+"mid featich woa",
+1
+],
+[
+"weaz gwesn sei",
+1
+],
+[
+"ghobd hod",
+1
+],
+[
+"zoed",
+1
+]
+],
+"grc:5056": [
+[
+"schlus",
+2
+],
+[
+"end",
+2
+],
+[
+"zoe",
+1
+],
+[
+"ausgäd",
+1
+]
+],
+"grc:5057": [
+[
+"zoena",
+7
+],
+[
+"fo zoena",
+1
+]
+],
+"grc:5058": [
+[
+"zoe",
+1
+]
+],
+"grc:5059": [
+[
+"wunda",
+1
+]
+],
+"grc:5062": [
+[
+"fiazk",
+2
+]
+],
+"grc:5064": [
+[
+"fia",
+1
+]
+],
+"grc:5067": [
+[
+"fiadn",
+1
+]
+],
+"grc:5070": [
+[
+"fiadausnd",
+2
+]
+],
+"grc:5076": [
+[
+"fiaschd",
+1
+]
+],
+"grc:5083": [
+[
+"hoedz drau",
+1
+],
+[
+"haum aufbassd",
+1
+],
+[
+"aufbassd haum",
+1
+],
+[
+"wochda",
+1
+],
+[
+"hoedn",
+1
+]
+],
+"grc:5087": [
+[
+"schdöd",
+1
+],
+[
+"wia lenga",
+1
+],
+[
+"i leeg",
+1
+],
+[
+"wiad geem",
+1
+],
+[
+"hod glegd",
+1
+]
+],
+"grc:5088": [
+[
+"si wiad griang",
+1
+],
+[
+"wiad auf d wöd bringan",
+1
+],
+[
+"s griagd hod",
+1
+],
+[
+"neichgeboane",
+1
+]
+],
+"grc:5089": [
+[
+"z rupfm",
+1
+]
+],
+"grc:509": [
+[
+"oom",
+1
+]
+],
+"grc:5091": [
+[
+"hoed in ean",
+2
+],
+[
+"in ean hoedn",
+1
+],
+[
+"ean",
+1
+],
+[
+"gschäzd hod",
+1
+],
+[
+"gschäzd haum",
+1
+]
+],
+"grc:5092": [
+[
+"bluadgöd",
+1
+],
+[
+"breis",
+1
+]
+],
+"grc:5100": [
+[
+"ana",
+7
+],
+[
+"wos",
+4
+],
+[
+"kana",
+4
+],
+[
+"a boa",
+4
+],
+[
+"boa",
+1
+],
+[
+"a",
+1
+]
+],
+"grc:5101": [
+[
+"wos",
+51
+],
+[
+"wea",
+15
+],
+[
+"wiaso",
+13
+],
+[
+"wem",
+7
+],
+[
+"mid wos",
+1
+],
+[
+"nix",
+1
+],
+[
+"wos wea",
+1
+],
+[
+"wos fia",
+1
+]
+],
+"grc:5108": [
+[
+"so a",
+1
+],
+[
+"so",
+1
+],
+[
+"so wia de",
+1
+]
+],
+"grc:5110": [
+[
+"zinsn",
+1
+]
+],
+"grc:5111": [
+[
+"hod si draud",
+1
+]
+],
+"grc:5117": [
+[
+"aaschichd",
+3
+],
+[
+"bladz",
+2
+],
+[
+"fo",
+1
+],
+[
+"do duat",
+1
+],
+[
+"wo hiighead",
+1
+],
+[
+"an bladz",
+1
+],
+[
+"schädlbladz",
+1
+]
+],
+"grc:5118": [
+[
+"so fü",
+2
+],
+[
+"so",
+1
+]
+],
+"grc:5119": [
+[
+"daun",
+68
+],
+[
+"domoes",
+14
+],
+[
+"wia",
+2
+],
+[
+"nocha",
+2
+],
+[
+"drauf",
+1
+],
+[
+"au",
+1
+],
+[
+"jezd",
+1
+],
+[
+"daun au",
+1
+]
+],
+"grc:5122": [
+[
+"ghaassn hod",
+1
+]
+],
+"grc:513": [
+[
+"hakn",
+1
+]
+],
+"grc:5132": [
+[
+"disch",
+2
+]
+],
+"grc:5133": [
+[
+"gödwexla",
+1
+]
+],
+"grc:5137": [
+[
+"gnak",
+1
+]
+],
+"grc:514": [
+[
+"weat",
+7
+],
+[
+"zan bassn",
+1
+],
+[
+"is weat",
+1
+]
+],
+"grc:5140": [
+[
+"drei",
+12
+]
+],
+"grc:5142": [
+[
+"gibd fressn",
+1
+],
+[
+"haum essn geem",
+1
+]
+],
+"grc:5143": [
+[
+"is hiigrend",
+1
+],
+[
+"san grend",
+1
+]
+],
+"grc:5144": [
+[
+"dreissk",
+3
+],
+[
+"dreisskfoch",
+2
+]
+],
+"grc:5146": [
+[
+"disdln",
+1
+]
+],
+"grc:5147": [
+[
+"weg",
+1
+]
+],
+"grc:5151": [
+[
+"dreimoe",
+2
+]
+],
+"grc:5154": [
+[
+"dridn",
+5
+],
+[
+"dridde",
+1
+],
+[
+"dridn moe",
+1
+]
+],
+"grc:5158": [
+[
+"so wia",
+1
+]
+],
+"grc:5160": [
+[
+"essn",
+4
+]
+],
+"grc:5165": [
+[
+"schissl",
+1
+]
+],
+"grc:5176": [
+[
+"haum gessn",
+1
+]
+],
+"grc:518": [
+[
+"haum dazööd",
+3
+],
+[
+"sogz s",
+1
+],
+[
+"dazööz",
+1
+],
+[
+"wiad dazöön",
+1
+],
+[
+"dazöön",
+1
+],
+[
+"sogz",
+1
+]
+],
+"grc:5180": [
+[
+"haun",
+1
+],
+[
+"haum imma wida ghaud",
+1
+]
+],
+"grc:5184": [
+[
+"tyrus",
+2
+],
+[
+"fia tyrus",
+1
+]
+],
+"grc:5185": [
+[
+"blinde",
+11
+],
+[
+"blindn",
+2
+],
+[
+"hod nix xäng",
+1
+],
+[
+"blinde blinda",
+1
+],
+[
+"blinda",
+1
+]
+],
+"grc:5188": [
+[
+"glosd",
+1
+]
+],
+"grc:519": [
+[
+"hod si aufghengd",
+1
+]
+],
+"grc:5195": [
+[
+"haum schiach zuagrichd",
+1
+]
+],
+"grc:5199": [
+[
+"xund",
+1
+],
+[
+"xund san",
+1
+]
+],
+"grc:520": [
+[
+"fiad",
+2
+],
+[
+"haum wegfüad",
+2
+],
+[
+"haum gfüad",
+1
+]
+],
+"grc:5204": [
+[
+"wossa",
+7
+]
+],
+"grc:5207": [
+[
+"buam",
+31
+],
+[
+"mentschnbua",
+25
+],
+[
+"bua",
+24
+],
+[
+"mentschnbuam",
+4
+],
+[
+"ausgmochd woa",
+1
+],
+[
+"hochzeidsgesd",
+1
+],
+[
+"jungan",
+1
+],
+[
+"ghead",
+1
+]
+],
+"grc:5214": [
+[
+"lobliad xungan ghobd haum",
+1
+]
+],
+"grc:5217": [
+[
+"gä",
+8
+],
+[
+"gäz",
+6
+],
+[
+"schleich di",
+2
+],
+[
+"gäd hii",
+1
+],
+[
+"gä hii",
+1
+],
+[
+"gäd fuat",
+1
+]
+],
+"grc:5219": [
+[
+"barian",
+1
+]
+],
+"grc:522": [
+[
+"weggnuman wiad",
+1
+]
+],
+"grc:5221": [
+[
+"san iwa n weg grend",
+1
+],
+[
+"is entgegnkuma",
+1
+]
+],
+"grc:5222": [
+[
+"entgeng",
+1
+]
+],
+"grc:5225": [
+[
+"wos hosd",
+1
+],
+[
+"hod",
+1
+],
+[
+"ghobd hod",
+1
+]
+],
+"grc:5228": [
+[
+"mea",
+2
+],
+[
+"liawa wia",
+2
+],
+[
+"fia",
+1
+]
+],
+"grc:5257": [
+[
+"wochta",
+1
+],
+[
+"wochda",
+1
+]
+],
+"grc:5258": [
+[
+"aufgwochd",
+1
+]
+],
+"grc:5259": [
+[
+"unta",
+5
+],
+[
+"fo",
+4
+],
+[
+"heagod",
+2
+],
+[
+"fon",
+1
+],
+[
+"si noch richdn muas",
+1
+],
+[
+"im",
+1
+],
+[
+"aufgheazd",
+1
+],
+[
+"haum",
+1
+]
+],
+"grc:5263": [
+[
+"hod eigsogd",
+1
+]
+],
+"grc:5266": [
+[
+"schuach",
+2
+]
+],
+"grc:5268": [
+[
+"lasddia",
+1
+]
+],
+"grc:527": [
+[
+"woach",
+1
+]
+],
+"grc:5270": [
+[
+"unta",
+1
+]
+],
+"grc:5272": [
+[
+"scheinheiligkeid",
+1
+]
+],
+"grc:5273": [
+[
+"scheinheilign",
+12
+],
+[
+"scheinheiliga",
+1
+]
+],
+"grc:5278": [
+[
+"duachhoed",
+2
+]
+],
+"grc:5286": [
+[
+"schemal",
+1
+]
+],
+"grc:529": [
+[
+"entgeng",
+1
+]
+],
+"grc:5302": [
+[
+"ned",
+1
+]
+],
+"grc:5305": [
+[
+"zan schlus",
+3
+],
+[
+"schbeda",
+2
+],
+[
+"nocha",
+1
+]
+],
+"grc:5308": [
+[
+"hochn",
+2
+]
+],
+"grc:5310": [
+[
+"hää",
+1
+]
+],
+"grc:5312": [
+[
+"wiasd aufeghobn",
+1
+],
+[
+"gros mochd",
+1
+],
+[
+"wiad gros gmochd",
+1
+]
+],
+"grc:5314": [
+[
+"fressa",
+1
+]
+],
+"grc:5315": [
+[
+"essn",
+5
+],
+[
+"z essn",
+2
+],
+[
+"haum gessn",
+2
+],
+[
+"soen ma essn",
+1
+],
+[
+"gessn haum",
+1
+],
+[
+"osdaessn",
+1
+],
+[
+"essz",
+1
+]
+],
+"grc:5316": [
+[
+"is easchinan",
+3
+],
+[
+"säng",
+2
+],
+[
+"säng is",
+1
+],
+[
+"merkn",
+1
+],
+[
+"hod ma xäng",
+1
+],
+[
+"is zan fuaschein kuma",
+1
+],
+[
+"schaun aus",
+1
+],
+[
+"schauz aus",
+1
+]
+],
+"grc:5318": [
+[
+"umadumdazöön",
+1
+]
+],
+"grc:5326": [
+[
+"gschbensd",
+1
+]
+],
+"grc:5329": [
+[
+"perez",
+2
+]
+],
+"grc:533": [
+[
+"wiasd faleignan",
+2
+],
+[
+"soe faleignan",
+1
+],
+[
+"i faleign",
+1
+]
+],
+"grc:5330": [
+[
+"farisea",
+29
+]
+],
+"grc:5338": [
+[
+"liachd",
+1
+]
+],
+"grc:5342": [
+[
+"bringz hea",
+2
+],
+[
+"is brochd wuan",
+1
+],
+[
+"hod brochd",
+1
+]
+],
+"grc:5343": [
+[
+"renn dafoo",
+1
+],
+[
+"dafoorena kenz",
+1
+],
+[
+"san davogrend",
+1
+],
+[
+"renz dafoo",
+1
+],
+[
+"kenz dafoorenna",
+1
+],
+[
+"soen dafoorenna",
+1
+],
+[
+"san dafoogrend",
+1
+]
+],
+"grc:5345": [
+[
+"gredt hod",
+1
+]
+],
+"grc:5346": [
+[
+"hod xogd",
+7
+],
+[
+"drauf",
+4
+],
+[
+"hod gmaand",
+2
+],
+[
+"ea",
+2
+],
+[
+"jesus",
+1
+]
+],
+"grc:5348": [
+[
+"is do",
+1
+]
+],
+"grc:5355": [
+[
+"neid",
+1
+]
+],
+"grc:5368": [
+[
+"liawa hod",
+2
+],
+[
+"gean",
+1
+],
+[
+"haum gean",
+1
+],
+[
+"bussl geem wia",
+1
+]
+],
+"grc:537": [
+[
+"oes",
+2
+],
+[
+"ole",
+1
+]
+],
+"grc:5376": [
+[
+"philippus",
+2
+],
+[
+"philippi",
+1
+]
+],
+"grc:5384": [
+[
+"freind",
+1
+]
+],
+"grc:539": [
+[
+"aunschmiad",
+1
+]
+],
+"grc:5392": [
+[
+"is schdaad bliim",
+1
+],
+[
+"mäu gschdopfd hod",
+1
+]
+],
+"grc:5399": [
+[
+"hobz fedan",
+7
+],
+[
+"haum si gfiachd",
+2
+],
+[
+"hob fedan",
+1
+],
+[
+"hod si ned draud",
+1
+],
+[
+"haum s si gfiachd",
+1
+],
+[
+"hod si gfiachd",
+1
+],
+[
+"hod fedan griagd",
+1
+],
+[
+"haum fedan",
+1
+]
+],
+"grc:5401": [
+[
+"fedan",
+3
+]
+],
+"grc:5406": [
+[
+"meada",
+1
+]
+],
+"grc:5407": [
+[
+"soesd haamdraan",
+2
+],
+[
+"haamdraad",
+1
+],
+[
+"haamdraad haum",
+1
+],
+[
+"haamdraad hobz",
+1
+]
+],
+"grc:5408": [
+[
+"haamdraan",
+1
+]
+],
+"grc:5409": [
+[
+"drong",
+1
+]
+],
+"grc:5412": [
+[
+"schwa drong haum",
+1
+]
+],
+"grc:5413": [
+[
+"aufleeg",
+1
+],
+[
+"lasdn",
+1
+]
+],
+"grc:5417": [
+[
+"hod ausbeidschn lossn",
+1
+]
+],
+"grc:5418": [
+[
+"zaun",
+1
+]
+],
+"grc:5419": [
+[
+"eakläa",
+1
+]
+],
+"grc:5426": [
+[
+"du hosd im kobf",
+1
+]
+],
+"grc:5429": [
+[
+"gscheid",
+3
+],
+[
+"gscheidn",
+3
+],
+[
+"gscheida",
+1
+]
+],
+"grc:5437": [
+[
+"dafoorenna",
+1
+]
+],
+"grc:5438": [
+[
+"heefm",
+8
+],
+[
+"nochdwoch",
+2
+]
+],
+"grc:5440": [
+[
+"bätkabsln",
+1
+]
+],
+"grc:5442": [
+[
+"hob ghoedn",
+1
+]
+],
+"grc:5443": [
+[
+"schdämm",
+2
+]
+],
+"grc:5444": [
+[
+"bladln",
+2
+]
+],
+"grc:5451": [
+[
+"pflaunzn",
+1
+]
+],
+"grc:5452": [
+[
+"eigsezzd hod",
+1
+],
+[
+"hod aunglegd",
+1
+]
+],
+"grc:5454": [
+[
+"lecha",
+1
+]
+],
+"grc:5455": [
+[
+"graad hod",
+2
+],
+[
+"hod gruafm",
+1
+],
+[
+"hod graad",
+1
+],
+[
+"ruafd",
+1
+]
+],
+"grc:5456": [
+[
+"schdimm",
+4
+],
+[
+"a schdimm",
+2
+],
+[
+"a gschrei",
+1
+]
+],
+"grc:5457": [
+[
+"liachd",
+7
+]
+],
+"grc:5460": [
+[
+"in liachd",
+1
+],
+[
+"liachde",
+1
+]
+],
+"grc:5463": [
+[
+"griass di",
+2
+],
+[
+"haum s ghobd",
+1
+],
+[
+"gfreiz eich",
+1
+],
+[
+"gfreid si",
+1
+],
+[
+"griass eich",
+1
+]
+],
+"grc:5467": [
+[
+"wüd",
+1
+]
+],
+"grc:5475": [
+[
+"kupfa",
+1
+]
+],
+"grc:5478": [
+[
+"kanaanäa",
+1
+]
+],
+"grc:5479": [
+[
+"freid",
+6
+]
+],
+"grc:5491": [
+[
+"lippm",
+1
+]
+],
+"grc:5494": [
+[
+"unwedda",
+1
+],
+[
+"winta",
+1
+]
+],
+"grc:5495": [
+[
+"haund",
+13
+],
+[
+"hend",
+11
+]
+],
+"grc:5501": [
+[
+"grässa",
+1
+],
+[
+"schlechda",
+1
+],
+[
+"schlimma",
+1
+]
+],
+"grc:5509": [
+[
+"hemad",
+1
+],
+[
+"hemada",
+1
+]
+],
+"grc:5510": [
+[
+"schnee",
+1
+]
+],
+"grc:5511": [
+[
+"mauntl",
+2
+]
+],
+"grc:5519": [
+[
+"sei",
+4
+]
+],
+"grc:5521": [
+[
+"goe",
+1
+]
+],
+"grc:5523": [
+[
+"chorazin",
+1
+]
+],
+"grc:5526": [
+[
+"san sod wuan",
+2
+],
+[
+"wean augfüüd wean",
+1
+],
+[
+"sod mochn",
+1
+]
+],
+"grc:5528": [
+[
+"gros",
+3
+]
+],
+"grc:5532": [
+[
+"brauchn",
+2
+],
+[
+"miassad",
+1
+],
+[
+"brauchz",
+1
+],
+[
+"brauchd",
+1
+]
+],
+"grc:5535": [
+[
+"brauchz",
+1
+]
+],
+"grc:5537": [
+[
+"xogd wuan is",
+2
+]
+],
+"grc:5543": [
+[
+"guad zan drong",
+1
+]
+],
+"grc:5547": [
+[
+"messias",
+14
+],
+[
+"christus",
+2
+]
+],
+"grc:5549": [
+[
+"lossd si zeid",
+1
+],
+[
+"zeid lossn hod",
+1
+]
+],
+"grc:5550": [
+[
+"zeid",
+2
+],
+[
+"laung",
+1
+]
+],
+"grc:5557": [
+[
+"goed",
+5
+]
+],
+"grc:5560": [
+[
+"de wos hinkn",
+1
+],
+[
+"de hinkn",
+1
+],
+[
+"de ghinkd haum",
+1
+],
+[
+"hinkada",
+1
+],
+[
+"hinkn",
+1
+]
+],
+"grc:5561": [
+[
+"laund",
+2
+],
+[
+"geengd",
+1
+]
+],
+"grc:5562": [
+[
+"kumd",
+1
+],
+[
+"kenan aunema",
+1
+],
+[
+"aunema soe aunema",
+1
+]
+],
+"grc:5563": [
+[
+"soe drenna",
+1
+]
+],
+"grc:5564": [
+[
+"an fleck",
+1
+]
+],
+"grc:5565": [
+[
+"one",
+3
+]
+],
+"grc:5574": [
+[
+"liang",
+1
+]
+],
+"grc:5575": [
+[
+"foesche zeign",
+1
+]
+],
+"grc:5576": [
+[
+"soesd foesch aussogn",
+1
+]
+],
+"grc:5577": [
+[
+"foische zeignaussogn",
+1
+],
+[
+"foesche aussog",
+1
+]
+],
+"grc:5578": [
+[
+"foische brofätn",
+2
+],
+[
+"foischn brofätn",
+1
+]
+],
+"grc:5580": [
+[
+"foische messias",
+1
+]
+],
+"grc:5589": [
+[
+"bresln",
+1
+]
+],
+"grc:5590": [
+[
+"leem",
+8
+],
+[
+"söö",
+7
+],
+[
+"mei",
+1
+]
+],
+"grc:5593": [
+[
+"koeds wossa",
+1
+]
+],
+"grc:5594": [
+[
+"wiad koed wean",
+1
+]
+],
+"grc:5599": [
+[
+"frau",
+1
+]
+],
+"grc:5601": [
+[
+"obed",
+2
+]
+],
+"grc:5602": [
+[
+"do",
+17
+],
+[
+"do hea",
+1
+]
+],
+"grc:5604": [
+[
+"schmeazzn",
+1
+]
+],
+"grc:5606": [
+[
+"schuitan",
+1
+]
+],
+"grc:561": [
+[
+"gegnüwa",
+1
+]
+],
+"grc:5610": [
+[
+"schdund",
+20
+],
+[
+"schbod",
+1
+]
+],
+"grc:5611": [
+[
+"schee",
+1
+]
+],
+"grc:5613": [
+[
+"wia",
+30
+],
+[
+"so wia",
+3
+],
+[
+"fia",
+2
+],
+[
+"wos",
+1
+],
+[
+"a so wia",
+1
+],
+[
+"wia so",
+1
+],
+[
+"genau so wia",
+1
+],
+[
+"so guad wia",
+1
+]
+],
+"grc:5614": [
+[
+"hosianna",
+3
+]
+],
+"grc:5615": [
+[
+"genau a so",
+2
+],
+[
+"genau des gleiche",
+1
+],
+[
+"grod a so",
+1
+]
+],
+"grc:5616": [
+[
+"wia",
+2
+],
+[
+"so a",
+1
+]
+],
+"grc:5618": [
+[
+"wia",
+7
+],
+[
+"so wia",
+1
+],
+[
+"genau so wia",
+1
+],
+[
+"wäu wia",
+1
+]
+],
+"grc:5620": [
+[
+"das",
+6
+],
+[
+"damid",
+2
+],
+[
+"oesdan",
+2
+],
+[
+"und",
+2
+],
+[
+"a so das",
+1
+],
+[
+"und daun",
+1
+],
+[
+"oeso",
+1
+]
+],
+"grc:5621": [
+[
+"uawaschl",
+1
+]
+],
+"grc:5623": [
+[
+"geem",
+1
+],
+[
+"hod dafo",
+1
+],
+[
+"ausrichdn kau",
+1
+]
+],
+"grc:565": [
+[
+"is weggaungan",
+6
+],
+[
+"is hii",
+3
+],
+[
+"gee",
+2
+],
+[
+"san eine",
+2
+],
+[
+"is hiigaungan",
+2
+],
+[
+"san gaungan",
+2
+],
+[
+"hod is umadumgaungan",
+1
+],
+[
+"kumd",
+1
+]
+],
+"grc:568": [
+[
+"haum scho griagd",
+3
+],
+[
+"woa weg",
+1
+],
+[
+"is",
+1
+]
+],
+"grc:570": [
+[
+"ka zuadraun",
+1
+]
+],
+"grc:571": [
+[
+"ka zuadraun",
+1
+]
+],
+"grc:573": [
+[
+"kloa",
+1
+]
+],
+"grc:575": [
+[
+"fo",
+39
+],
+[
+"aus",
+13
+],
+[
+"fua",
+13
+],
+[
+"fon",
+12
+],
+[
+"fo au",
+10
+],
+[
+"weg",
+5
+],
+[
+"an",
+4
+],
+[
+"weng",
+2
+]
+],
+"grc:58": [
+[
+"moakd",
+3
+]
+],
+"grc:586": [
+[
+"gebz zehntn",
+1
+]
+],
+"grc:589": [
+[
+"is in d fremd gaungan",
+1
+],
+[
+"weg is",
+1
+],
+[
+"is fuat",
+1
+]
+],
+"grc:59": [
+[
+"kaufd",
+2
+],
+[
+"kaufn",
+2
+],
+[
+"hod kaufd",
+1
+],
+[
+"kaufz",
+1
+],
+[
+"haum kaufd",
+1
+]
+],
+"grc:591": [
+[
+"wiad fagödn",
+4
+],
+[
+"zoe zruk",
+2
+],
+[
+"zoed hosd",
+1
+],
+[
+"muasd hoedn",
+1
+],
+[
+"wean grodschdee miassn",
+1
+],
+[
+"zrukzoen",
+1
+],
+[
+"zrukzoed",
+1
+],
+[
+"zoe",
+1
+]
+],
+"grc:593": [
+[
+"weggschmissn haum",
+1
+]
+],
+"grc:596": [
+[
+"schdodl",
+2
+],
+[
+"schdodln",
+1
+]
+],
+"grc:599": [
+[
+"san umkuman",
+1
+],
+[
+"is dood",
+1
+],
+[
+"schdeabd",
+1
+],
+[
+"is gschdoam",
+1
+],
+[
+"schdeam",
+1
+]
+],
+"grc:6": [
+[
+"abel",
+1
+]
+],
+"grc:600": [
+[
+"is wida wuan",
+1
+],
+[
+"wiad wida in uadnung bringa",
+1
+]
+],
+"grc:601": [
+[
+"aufdekd wiad",
+1
+],
+[
+"hosd zaagd",
+1
+],
+[
+"zaang",
+1
+],
+[
+"hod zaagd",
+1
+]
+],
+"grc:607": [
+[
+"ooschlong lossn",
+1
+]
+],
+"grc:611": [
+[
+"drauf",
+29
+],
+[
+"hod gaundwoat",
+3
+],
+[
+"zruk",
+2
+],
+[
+"haum gaundwoat",
+2
+],
+[
+"hod xogd",
+2
+],
+[
+"wean aundwoatn",
+2
+],
+[
+"hod gmaand",
+1
+],
+[
+"haum xogd",
+1
+]
+],
+"grc:615": [
+[
+"umbrochd",
+3
+],
+[
+"umbringa",
+2
+],
+[
+"umbringan",
+1
+],
+[
+"umbrochd wiad",
+1
+],
+[
+"wean umbringa",
+1
+],
+[
+"haum umbrochd",
+1
+],
+[
+"bring um",
+1
+],
+[
+"weaz umbringa",
+1
+]
+],
+"grc:617": [
+[
+"hod weggroed",
+1
+]
+],
+"grc:622": [
+[
+"wiad faliarn",
+3
+],
+[
+"faliasd",
+2
+],
+[
+"faloan",
+2
+],
+[
+"faliad",
+2
+],
+[
+"umbringd",
+1
+],
+[
+"mia gengan unta",
+1
+],
+[
+"san hii",
+1
+],
+[
+"zgrund richdn",
+1
+]
+],
+"grc:630": [
+[
+"si scheidn lossd",
+2
+],
+[
+"schik weg",
+2
+],
+[
+"haamgschikd hod",
+2
+],
+[
+"freilos",
+2
+],
+[
+"drennd",
+1
+],
+[
+"gschiedane",
+1
+],
+[
+"haamgschikd ghobd hod",
+1
+],
+[
+"haamschikn",
+1
+]
+],
+"grc:633": [
+[
+"hod gwoschn",
+1
+]
+],
+"grc:645": [
+[
+"hod aussezogn",
+1
+]
+],
+"grc:647": [
+[
+"scheidungsbriaf",
+2
+]
+],
+"grc:649": [
+[
+"hod gschikd",
+6
+],
+[
+"schik",
+4
+],
+[
+"hod ausgschikd",
+3
+],
+[
+"wiad ausschikn",
+2
+],
+[
+"gschikd hod",
+1
+],
+[
+"haum ausgschikd",
+1
+],
+[
+"bin gschikd wuan",
+1
+],
+[
+"lossd mid",
+1
+]
+],
+"grc:652": [
+[
+"aposchdl",
+1
+]
+],
+"grc:654": [
+[
+"draa di weg",
+1
+],
+[
+"gib",
+1
+]
+],
+"grc:659": [
+[
+"gschdekd",
+1
+]
+],
+"grc:66": [
+[
+"wüdn",
+1
+]
+],
+"grc:672": [
+[
+"schleichz eich",
+1
+]
+],
+"grc:68": [
+[
+"okka",
+14
+],
+[
+"fööd",
+2
+],
+[
+"bluadokka",
+1
+]
+],
+"grc:680": [
+[
+"hod augriad",
+6
+],
+[
+"i augriad hob",
+1
+],
+[
+"aunriarn deafn",
+1
+],
+[
+"augriad haum",
+1
+]
+],
+"grc:684": [
+[
+"fadeam",
+1
+],
+[
+"fadschwendn",
+1
+]
+],
+"grc:686": [
+[
+"daun",
+1
+]
+],
+"grc:687": [
+[
+"daun",
+2
+],
+[
+"n daun",
+1
+],
+[
+"oeso",
+1
+]
+],
+"grc:689": [
+[
+"aram",
+2
+]
+],
+"grc:692": [
+[
+"umasunzd",
+1
+],
+[
+"nix z duan ghobd haum",
+1
+],
+[
+"duaz nix",
+1
+]
+],
+"grc:694": [
+[
+"süwamünzn",
+5
+],
+[
+"göd",
+4
+]
+],
+"grc:696": [
+[
+"süwa",
+1
+]
+],
+"grc:7": [
+[
+"abija abija",
+1
+]
+],
+"grc:700": [
+[
+"hod gfoen",
+1
+]
+],
+"grc:705": [
+[
+"zöd",
+1
+]
+],
+"grc:707": [
+[
+"arimatäa",
+1
+]
+],
+"grc:71": [
+[
+"wean bringan",
+1
+],
+[
+"bringz hea",
+1
+],
+[
+"haum brochd",
+1
+],
+[
+"gem ma",
+1
+]
+],
+"grc:710": [
+[
+"linke haund",
+1
+]
+],
+"grc:712": [
+[
+"essn",
+1
+]
+],
+"grc:713": [
+[
+"hod gnua",
+1
+],
+[
+"glangd",
+1
+]
+],
+"grc:714": [
+[
+"is gnua",
+1
+]
+],
+"grc:720": [
+[
+"hod faleignd",
+2
+],
+[
+"faleignd",
+1
+],
+[
+"faleign",
+1
+]
+],
+"grc:724": [
+[
+"raffarei",
+1
+]
+],
+"grc:726": [
+[
+"reissn aun si",
+1
+],
+[
+"nema",
+1
+],
+[
+"reissd weg",
+1
+]
+],
+"grc:727": [
+[
+"reissade",
+1
+]
+],
+"grc:730": [
+[
+"mau",
+1
+]
+],
+"grc:732": [
+[
+"marodn",
+1
+]
+],
+"grc:737": [
+[
+"jezd",
+3
+],
+[
+"jezd au",
+2
+],
+[
+"grod",
+1
+],
+[
+"glei",
+1
+]
+],
+"grc:740": [
+[
+"brod",
+21
+]
+],
+"grc:744": [
+[
+"leid fo friia",
+2
+]
+],
+"grc:745": [
+[
+"archelaus",
+1
+]
+],
+"grc:746": [
+[
+"aufaung",
+4
+]
+],
+"grc:749": [
+[
+"owapfoffm",
+18
+],
+[
+"owasdn pfoff",
+4
+],
+[
+"owasde pfoff",
+3
+]
+],
+"grc:756": [
+[
+"hod augfaungd",
+5
+],
+[
+"haum augfaungd",
+2
+],
+[
+"augfaungd hod",
+2
+],
+[
+"hod aungfaungd",
+1
+],
+[
+"faung au",
+1
+],
+[
+"aufaungd",
+1
+],
+[
+"is",
+1
+]
+],
+"grc:758": [
+[
+"owan",
+3
+],
+[
+"owadeife",
+2
+]
+],
+"grc:760": [
+[
+"asaf",
+2
+]
+],
+"grc:762": [
+[
+"nia ausgäd",
+1
+]
+],
+"grc:769": [
+[
+"wos schwoch mochd",
+1
+]
+],
+"grc:770": [
+[
+"marodn",
+1
+],
+[
+"woa marod",
+1
+],
+[
+"marod",
+1
+]
+],
+"grc:772": [
+[
+"marod",
+2
+],
+[
+"schwoch",
+1
+]
+],
+"grc:779": [
+[
+"fassln",
+4
+]
+],
+"grc:782": [
+[
+"griassz",
+2
+]
+],
+"grc:783": [
+[
+"griassd wean",
+1
+]
+],
+"grc:787": [
+[
+"groschn",
+1
+]
+],
+"grc:79": [
+[
+"schwestan",
+2
+],
+[
+"schwesta",
+1
+]
+],
+"grc:792": [
+[
+"schdean",
+5
+]
+],
+"grc:796": [
+[
+"blids",
+2
+]
+],
+"grc:80": [
+[
+"bruada",
+25
+],
+[
+"briada",
+12
+],
+[
+"bruada bruadan",
+1
+]
+],
+"grc:801": [
+[
+"kan fasdaund",
+1
+]
+],
+"grc:805": [
+[
+"guad bewochd",
+1
+],
+[
+"bewochz",
+1
+],
+[
+"haum bewochd",
+1
+]
+],
+"grc:820": [
+[
+"weat",
+1
+]
+],
+"grc:832": [
+[
+"haum aufgschbüd",
+1
+]
+],
+"grc:833": [
+[
+"hof",
+3
+]
+],
+"grc:834": [
+[
+"pfeifa",
+1
+]
+],
+"grc:835": [
+[
+"hod nochd fabrochd",
+1
+]
+],
+"grc:837": [
+[
+"woxn",
+1
+],
+[
+"aufgwoxn is",
+1
+]
+],
+"grc:839": [
+[
+"muang",
+2
+],
+[
+"dog fo muang",
+1
+]
+],
+"grc:846": [
+[
+"eam",
+154
+],
+[
+"s",
+111
+],
+[
+"eana",
+93
+],
+[
+"n",
+85
+],
+[
+"sei",
+64
+],
+[
+"seine",
+56
+],
+[
+"zu eam",
+44
+],
+[
+"sein",
+43
+]
+],
+"grc:847": [
+[
+"do",
+1
+]
+],
+"grc:85": [
+[
+"is aung baung wuan",
+1
+]
+],
+"grc:851": [
+[
+"hod ooghaud",
+1
+]
+],
+"grc:853": [
+[
+"fazian",
+1
+],
+[
+"zaumfressn",
+1
+],
+[
+"zaumfrissd",
+1
+]
+],
+"grc:856": [
+[
+"heisal",
+1
+]
+],
+"grc:859": [
+[
+"beegld wean",
+1
+]
+],
+"grc:863": [
+[
+"lossz",
+4
+],
+[
+"los",
+3
+],
+[
+"wiad beegld wean",
+3
+],
+[
+"wiad zrukglossn",
+3
+],
+[
+"hod in rua lossn",
+2
+],
+[
+"beeglz",
+2
+],
+[
+"beegld",
+2
+],
+[
+"woad",
+2
+]
+],
+"grc:873": [
+[
+"wean drenna",
+1
+],
+[
+"wiad drenna",
+1
+],
+[
+"drennd",
+1
+]
+],
+"grc:881": [
+[
+"ahas ahas",
+1
+]
+],
+"grc:885": [
+[
+"achim achim",
+1
+]
+],
+"grc:888": [
+[
+"zu nix guad",
+1
+]
+],
+"grc:891": [
+[
+"bis",
+1
+]
+],
+"grc:892": [
+[
+"schbrei",
+1
+]
+],
+"grc:897": [
+[
+"noch babylon",
+3
+]
+],
+"grc:899": [
+[
+"diafe",
+1
+]
+],
+"grc:906": [
+[
+"schmeis",
+5
+],
+[
+"gschmissn wiad",
+3
+],
+[
+"gschmissn",
+2
+],
+[
+"haum gschmissn",
+2
+],
+[
+"damid bring",
+2
+],
+[
+"wean schmeissn",
+2
+],
+[
+"gschmissn wiasd",
+2
+],
+[
+"aussehaun",
+1
+]
+],
+"grc:907": [
+[
+"haum daufm lossn",
+1
+],
+[
+"dauf",
+1
+],
+[
+"wiad daufm",
+1
+],
+[
+"daufm lossd",
+1
+],
+[
+"daufm lossn",
+1
+],
+[
+"daufd woa",
+1
+],
+[
+"daufz",
+1
+]
+],
+"grc:908": [
+[
+"daufm",
+2
+]
+],
+"grc:91": [
+[
+"dua unrechd",
+1
+]
+],
+"grc:910": [
+[
+"dauft",
+5
+],
+[
+"dea wos dauft",
+2
+]
+],
+"grc:912": [
+[
+"barabbas",
+5
+]
+],
+"grc:914": [
+[
+"barachias",
+1
+]
+],
+"grc:916": [
+[
+"schwea",
+1
+]
+],
+"grc:917": [
+[
+"schwa",
+1
+]
+],
+"grc:918": [
+[
+"bartholomäus",
+1
+]
+],
+"grc:920": [
+[
+"bua fon jonas",
+1
+]
+],
+"grc:922": [
+[
+"plog",
+1
+]
+],
+"grc:926": [
+[
+"schweare",
+1
+],
+[
+"wichdichare",
+1
+]
+],
+"grc:927": [
+[
+"deian",
+1
+]
+],
+"grc:928": [
+[
+"hod schmeazzn",
+1
+],
+[
+"das d drischaksd",
+1
+],
+[
+"haum beidld",
+1
+]
+],
+"grc:930": [
+[
+"schinda",
+1
+]
+],
+"grc:931": [
+[
+"schmeazzn",
+1
+]
+],
+"grc:932": [
+[
+"reich",
+53
+],
+[
+"reiche",
+1
+],
+[
+"aundare",
+1
+]
+],
+"grc:935": [
+[
+"kenich",
+20
+],
+[
+"kenig",
+1
+],
+[
+"kenige",
+1
+]
+],
+"grc:936": [
+[
+"kenich is",
+1
+]
+],
+"grc:938": [
+[
+"kenigin",
+1
+]
+],
+"grc:94": [
+[
+"ned duan",
+1
+]
+],
+"grc:941": [
+[
+"drog",
+1
+],
+[
+"drogn",
+1
+],
+[
+"drong haum",
+1
+]
+],
+"grc:945": [
+[
+"leiaz so dahea",
+1
+]
+],
+"grc:946": [
+[
+"grausliche",
+1
+]
+],
+"grc:953": [
+[
+"ned hoedn",
+1
+]
+],
+"grc:954": [
+[
+"beelzebul",
+3
+]
+],
+"grc:963": [
+[
+"betanien",
+2
+]
+],
+"grc:965": [
+[
+"betlehem",
+5
+]
+],
+"grc:966": [
+[
+"betsaida",
+1
+]
+],
+"grc:967": [
+[
+"betphage",
+1
+]
+],
+"grc:968": [
+[
+"richtastui",
+1
+]
+],
+"grc:971": [
+[
+"wiad gwoed audau",
+1
+]
+],
+"grc:973": [
+[
+"gwoedtäda",
+1
+]
+],
+"grc:975": [
+[
+"scheidungsbriaf",
+1
+]
+],
+"grc:976": [
+[
+"listn",
+1
+]
+],
+"grc:985": [
+[
+"aufgaungan is",
+1
+]
+],
+"grc:987": [
+[
+"redt geng in heagod",
+1
+],
+[
+"hod geng in heagod gredt",
+1
+],
+[
+"haum heazogn",
+1
+]
+],
+"grc:988": [
+[
+"geng in heagod redn",
+1
+],
+[
+"redt",
+1
+],
+[
+"ausrichdn",
+1
+],
+[
+"geng heagod redt",
+1
+]
+],
+"grc:991": [
+[
+"säng",
+4
+],
+[
+"siagd",
+3
+],
+[
+"siagz",
+3
+],
+[
+"auschaud",
+1
+],
+[
+"siagsd",
+1
+],
+[
+"xäng",
+1
+],
+[
+"schaun",
+1
+],
+[
+"schaun weaz",
+1
+]
+],
+"grc:994": [
+[
+"fo an schreid",
+1
+]
+],
+"grc:997": [
+[
+"hüf",
+1
+]
+],
+"grc:999": [
+[
+"loch",
+2
+]
+],
 "hbo:0001": [
 [
 "foda",
