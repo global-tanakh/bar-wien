@@ -1,0 +1,17679 @@
+{
+"format": "make-tanakh-glosses/1",
+"language": "bar",
+"source": {
+"repo": "larsgson/make-tanakh-work",
+"commit": "d4a28df0",
+"editions": [
+"de-at-wien_BSB"
+],
+"chapters": 135
+},
+"licence": "CC0-1.0 (counts from our drafts); lexemes: MACULA Hebrew (WLC) via lexeme-spine-macula, CC BY 4.0",
+"lexemes": {
+"hbo:0001": [
+[
+"foda",
+44
+],
+[
+"fuafoan",
+20
+],
+[
+"sein foda",
+1
+],
+[
+"famülie",
+1
+],
+[
+"fawaundtschofd",
+1
+]
+],
+"hbo:0006": [
+[
+"gaunz gwiss",
+1
+],
+[
+"zgrund richdn",
+1
+],
+[
+"gäd zgrund",
+1
+]
+],
+"hbo:0014": [
+[
+"hod woen",
+1
+],
+[
+"woen",
+1
+]
+],
+"hbo:0015a": [
+[
+"mei foda",
+1
+]
+],
+"hbo:0041": [
+[
+"abinadab",
+1
+]
+],
+"hbo:0056": [
+[
+"hod drauad",
+1
+],
+[
+"drauan",
+1
+]
+],
+"hbo:0057": [
+[
+"voe kumma",
+1
+]
+],
+"hbo:0060": [
+[
+"drauad",
+1
+],
+[
+"drauan",
+1
+]
+],
+"hbo:0061": [
+[
+"naa",
+1
+]
+],
+"hbo:0065": [
+[
+"abel mehola",
+1
+]
+],
+"hbo:0068": [
+[
+"schdaa",
+4
+],
+[
+"schdaana",
+4
+],
+[
+"haglschdaana",
+1
+],
+[
+"an schdaa",
+1
+]
+],
+"hbo:0076": [
+[
+"gschwiare",
+1
+]
+],
+"hbo:0085": [
+[
+"abraham",
+49
+]
+],
+"hbo:0086": [
+[
+"in knia",
+1
+]
+],
+"hbo:0087": [
+[
+"abram",
+28
+],
+[
+"eam",
+1
+]
+],
+"hbo:0113": [
+[
+"hea",
+12
+],
+[
+"hean",
+4
+],
+[
+"sei hea",
+1
+]
+],
+"hbo:0120": [
+[
+"mentschn",
+22
+],
+[
+"mentsch",
+9
+],
+[
+"adam",
+1
+]
+],
+"hbo:0121": [
+[
+"adam",
+2
+]
+],
+"hbo:0121a": [
+[
+"adam",
+1
+]
+],
+"hbo:0122": [
+[
+"rodn",
+2
+]
+],
+"hbo:0123": [
+[
+"edom",
+1
+]
+],
+"hbo:0127": [
+[
+"bodn",
+12
+],
+[
+"ead",
+7
+],
+[
+"laund",
+2
+]
+],
+"hbo:0132": [
+[
+"feiarod",
+1
+],
+[
+"rodbakkad",
+1
+]
+],
+"hbo:0134": [
+[
+"sokln",
+1
+]
+],
+"hbo:0136": [
+[
+"hea",
+8
+]
+],
+"hbo:0139": [
+[
+"adoni zedek",
+1
+]
+],
+"hbo:0151": [
+[
+"adoram",
+1
+]
+],
+"hbo:0155": [
+[
+"pöz",
+1
+]
+],
+"hbo:0157": [
+[
+"hod gean ghobd",
+5
+],
+[
+"gean hosd",
+1
+],
+[
+"gean hob",
+1
+],
+[
+"gean ghobd",
+1
+],
+[
+"soesd schdee",
+1
+],
+[
+"schdeesd",
+1
+]
+],
+"hbo:0160": [
+[
+"gean",
+1
+]
+],
+"hbo:0168": [
+[
+"zöd",
+7
+],
+[
+"zöda",
+5
+],
+[
+"zöddoch",
+1
+]
+],
+"hbo:0175": [
+[
+"aaron",
+25
+]
+],
+"hbo:0176": [
+[
+"oda",
+2
+]
+],
+"hbo:0182": [
+[
+"um gaungan",
+1
+]
+],
+"hbo:0194": [
+[
+"fülaichd",
+2
+]
+],
+"hbo:0199": [
+[
+"so woa",
+1
+]
+],
+"hbo:0212": [
+[
+"reda",
+1
+]
+],
+"hbo:0213": [
+[
+"glei",
+1
+]
+],
+"hbo:0215": [
+[
+"obeliachdn",
+2
+],
+[
+"liachd",
+1
+],
+[
+"hod liachd gmochd",
+1
+]
+],
+"hbo:0216": [
+[
+"liachd",
+9
+]
+],
+"hbo:0223": [
+[
+"urija",
+3
+]
+],
+"hbo:0226": [
+[
+"zeichn",
+9
+]
+],
+"hbo:0227": [
+[
+"domoes",
+3
+],
+[
+"seid",
+3
+],
+[
+"zeid",
+1
+],
+[
+"daun",
+1
+]
+],
+"hbo:0241": [
+[
+"uawaschln",
+3
+]
+],
+"hbo:0251": [
+[
+"briada",
+31
+],
+[
+"bruada",
+25
+],
+[
+"nanaund",
+2
+],
+[
+"leid",
+2
+],
+[
+"fawaundtn",
+1
+],
+[
+"aundan",
+1
+],
+[
+"anaunda",
+1
+],
+[
+"si",
+1
+]
+],
+"hbo:0256": [
+[
+"ahab",
+8
+]
+],
+"hbo:0259": [
+[
+"ana",
+7
+],
+[
+"easchdn",
+7
+],
+[
+"an",
+5
+],
+[
+"anzichn",
+4
+],
+[
+"anzichs",
+3
+],
+[
+"a",
+2
+],
+[
+"amoe",
+2
+],
+[
+"easchde",
+1
+]
+],
+"hbo:0260": [
+[
+"schüüf",
+1
+]
+],
+"hbo:0269": [
+[
+"schwesta",
+6
+]
+],
+"hbo:0270": [
+[
+"fanga hod",
+1
+],
+[
+"hod fesdghoedn",
+1
+],
+[
+"haum bsizz zuaglengd",
+1
+],
+[
+"bok",
+1
+]
+],
+"hbo:0272": [
+[
+"bsizz",
+1
+],
+[
+"grund",
+1
+]
+],
+"hbo:0305": [
+[
+"waun",
+1
+]
+],
+"hbo:0310": [
+[
+"noch",
+21
+],
+[
+"hinta",
+4
+],
+[
+"nocha",
+3
+],
+[
+"nochgaungan",
+2
+],
+[
+"fafoegd",
+2
+],
+[
+"nochgrennd",
+2
+],
+[
+"nochgrend",
+2
+],
+[
+"zu",
+2
+]
+],
+"hbo:0312": [
+[
+"aundare",
+8
+],
+[
+"aundan",
+4
+],
+[
+"amoe",
+3
+],
+[
+"negsdn",
+1
+],
+[
+"an",
+1
+]
+],
+"hbo:0314": [
+[
+"nocha",
+1
+]
+],
+"hbo:0322": [
+[
+"wida zruk",
+1
+]
+],
+"hbo:0335": [
+[
+"wo",
+1
+]
+],
+"hbo:0339": [
+[
+"ufa",
+1
+]
+],
+"hbo:0341": [
+[
+"feind",
+11
+]
+],
+"hbo:0342": [
+[
+"feindschoft",
+1
+]
+],
+"hbo:0346": [
+[
+"wo",
+1
+]
+],
+"hbo:0348": [
+[
+"isebel",
+1
+]
+],
+"hbo:0349": [
+[
+"wia",
+2
+]
+],
+"hbo:0352": [
+[
+"widda",
+2
+]
+],
+"hbo:0357": [
+[
+"ajalon",
+1
+]
+],
+"hbo:0362": [
+[
+"elim",
+2
+]
+],
+"hbo:0367": [
+[
+"fedan",
+1
+]
+],
+"hbo:0369": [
+[
+"kana",
+11
+],
+[
+"ned",
+9
+],
+[
+"ka",
+5
+],
+[
+"gibd kan",
+2
+],
+[
+"ka kuma",
+2
+],
+[
+"woa ka do",
+1
+],
+[
+"sunsd",
+1
+],
+[
+"nimma",
+1
+]
+],
+"hbo:0370": [
+[
+"wo",
+1
+]
+],
+"hbo:0376": [
+[
+"mau",
+31
+],
+[
+"mauna",
+22
+],
+[
+"jeda",
+10
+],
+[
+"kana",
+6
+],
+[
+"ana",
+5
+],
+[
+"d mauna",
+5
+],
+[
+"leid",
+4
+],
+[
+"jedn",
+4
+]
+],
+"hbo:0386": [
+[
+"friia",
+1
+]
+],
+"hbo:0389": [
+[
+"nua",
+4
+],
+[
+"wia",
+1
+],
+[
+"owa",
+1
+]
+],
+"hbo:0398": [
+[
+"essn",
+10
+],
+[
+"deafsd essn",
+3
+],
+[
+"essz",
+3
+],
+[
+"hod gessn",
+3
+],
+[
+"wiasd essn",
+3
+],
+[
+"isd",
+2
+],
+[
+"deafz essn",
+2
+],
+[
+"hob gessn",
+2
+]
+],
+"hbo:0400": [
+[
+"essn",
+6
+],
+[
+"wos essn",
+2
+]
+],
+"hbo:0402": [
+[
+"essn",
+2
+]
+],
+"hbo:0408": [
+[
+"ned",
+12
+],
+[
+"kane",
+8
+],
+[
+"nix",
+2
+],
+[
+"naa",
+1
+],
+[
+"nimma",
+1
+]
+],
+"hbo:0410": [
+[
+"heagod",
+7
+],
+[
+"god",
+1
+]
+],
+"hbo:0413": [
+[
+"zu",
+123
+],
+[
+"zan",
+112
+],
+[
+"in",
+35
+],
+[
+"eam",
+12
+],
+[
+"auf",
+11
+],
+[
+"da",
+9
+],
+[
+"bei",
+5
+],
+[
+"ins",
+4
+]
+],
+"hbo:0423": [
+[
+"schwua",
+1
+]
+],
+"hbo:0424": [
+[
+"aachn",
+1
+]
+],
+"hbo:0426": [
+[
+"god",
+1
+]
+],
+"hbo:0428": [
+[
+"de",
+6
+],
+[
+"do",
+6
+],
+[
+"des",
+4
+],
+[
+"eana",
+1
+],
+[
+"zeid",
+1
+],
+[
+"genau söbe",
+1
+]
+],
+"hbo:0430": [
+[
+"heagod",
+185
+],
+[
+"god",
+21
+],
+[
+"gedda",
+20
+],
+[
+"mia",
+1
+],
+[
+"a god",
+1
+]
+],
+"hbo:0435": [
+[
+"elul",
+1
+]
+],
+"hbo:0436": [
+[
+"aachn",
+1
+]
+],
+"hbo:0452": [
+[
+"elias",
+12
+]
+],
+"hbo:0461": [
+[
+"elieser",
+1
+]
+],
+"hbo:0463": [
+[
+"eliam",
+1
+]
+],
+"hbo:0477": [
+[
+"elischa",
+1
+]
+],
+"hbo:0481a": [
+[
+"bundn",
+1
+]
+],
+"hbo:0485": [
+[
+"gaam",
+4
+]
+],
+"hbo:0490": [
+[
+"witwn",
+1
+]
+],
+"hbo:0505": [
+[
+"dausnd",
+4
+],
+[
+"mauna",
+1
+],
+[
+"dausndsimhundad",
+1
+],
+[
+"ausgsuachde",
+1
+]
+],
+"hbo:0517": [
+[
+"muada",
+10
+],
+[
+"muadan",
+1
+],
+[
+"grossmuada",
+1
+]
+],
+"hbo:0518": [
+[
+"waun",
+22
+],
+[
+"oda",
+12
+],
+[
+"nua",
+4
+],
+[
+"ka",
+3
+],
+[
+"aussa",
+2
+],
+[
+"ob",
+2
+],
+[
+"naa",
+2
+],
+[
+"sondan",
+1
+]
+],
+"hbo:0519": [
+[
+"dinsdma l",
+7
+]
+],
+"hbo:0520": [
+[
+"öön",
+9
+]
+],
+"hbo:0539": [
+[
+"glaum",
+3
+],
+[
+"hod glaubd",
+1
+],
+[
+"wiad zaagn schdiman",
+1
+],
+[
+"haum glaubd",
+1
+],
+[
+"zuadraud",
+1
+],
+[
+"wean bleim",
+1
+]
+],
+"hbo:0553": [
+[
+"wiad schdäaka sei",
+1
+],
+[
+"hob schneid",
+1
+],
+[
+"gschwind",
+1
+]
+],
+"hbo:0559": [
+[
+"hod xogd",
+232
+],
+[
+"haum xogd",
+27
+],
+[
+"xogd",
+18
+],
+[
+"sogd",
+13
+],
+[
+"sogn",
+6
+],
+[
+"sog",
+6
+],
+[
+"xogd ghobd hod",
+3
+],
+[
+"haum gfrogd",
+3
+]
+],
+"hbo:0567": [
+[
+"amorita",
+6
+]
+],
+"hbo:0571": [
+[
+"dreie",
+4
+],
+[
+"woahheid",
+1
+],
+[
+"woa",
+1
+]
+],
+"hbo:0572": [
+[
+"sak",
+4
+],
+[
+"sakln",
+1
+]
+],
+"hbo:0575": [
+[
+"laung",
+2
+]
+],
+"hbo:0577": [
+[
+"o mei",
+1
+]
+],
+"hbo:0584": [
+[
+"haum gschdeend",
+1
+]
+],
+"hbo:0587": [
+[
+"mia",
+3
+],
+[
+"san",
+1
+],
+[
+"ma",
+1
+]
+],
+"hbo:0589": [
+[
+"i",
+32
+],
+[
+"mi",
+1
+],
+[
+"ma",
+1
+]
+],
+"hbo:0591": [
+[
+"schüüf",
+1
+]
+],
+"hbo:0595": [
+[
+"i",
+35
+],
+[
+"mi",
+1
+]
+],
+"hbo:0609": [
+[
+"asa",
+4
+]
+],
+"hbo:0615": [
+[
+"gfaungan",
+1
+]
+],
+"hbo:0622": [
+[
+"leg zua",
+1
+],
+[
+"is haamgholt",
+1
+],
+[
+"hod weggnuman",
+1
+],
+[
+"is haamgholt wuan",
+1
+],
+[
+"hod zaum eigschberd",
+1
+],
+[
+"wiasd haamgholt wean",
+1
+],
+[
+"haamgholt wuan",
+1
+],
+[
+"lezdn",
+1
+]
+],
+"hbo:0623": [
+[
+"asaf",
+1
+]
+],
+"hbo:0631": [
+[
+"hod heagrichd",
+2
+],
+[
+"eigschberd woan",
+1
+],
+[
+"bleibz eigschberd",
+1
+],
+[
+"soe bleim",
+1
+],
+[
+"hod zaumbundn",
+1
+],
+[
+"glegd",
+1
+]
+],
+"hbo:0637": [
+[
+"wiaklich",
+1
+],
+[
+"umso mea",
+1
+]
+],
+"hbo:0639": [
+[
+"gifd",
+3
+],
+[
+"zuan",
+3
+],
+[
+"nosn",
+2
+],
+[
+"schdian",
+1
+],
+[
+"gsicht",
+1
+],
+[
+"schiach",
+1
+]
+],
+"hbo:0644a": [
+[
+"beka",
+1
+]
+],
+"hbo:0645": [
+[
+"daun",
+1
+]
+],
+"hbo:0646": [
+[
+"efod",
+1
+]
+],
+"hbo:0653": [
+[
+"schdokfinsta",
+1
+]
+],
+"hbo:0657": [
+[
+"owa",
+1
+]
+],
+"hbo:0676": [
+[
+"finga",
+1
+]
+],
+"hbo:0680": [
+[
+"aufghom",
+1
+]
+],
+"hbo:0681": [
+[
+"zu",
+1
+]
+],
+"hbo:0697": [
+[
+"heischreckn",
+5
+]
+],
+"hbo:0702": [
+[
+"fiahundad",
+3
+],
+[
+"joa",
+2
+],
+[
+"fia",
+2
+],
+[
+"fiazeendn",
+1
+]
+],
+"hbo:0705": [
+[
+"fiazk",
+13
+],
+[
+"fiazgsdn",
+1
+]
+],
+"hbo:0713": [
+[
+"puapua",
+1
+]
+],
+"hbo:0727": [
+[
+"bundeslodn",
+5
+],
+[
+"lodn",
+4
+],
+[
+"soag",
+1
+]
+],
+"hbo:0730": [
+[
+"zedanhoez",
+1
+]
+],
+"hbo:0734": [
+[
+"weg",
+1
+]
+],
+"hbo:0736": [
+[
+"karawanan",
+1
+]
+],
+"hbo:0748": [
+[
+"laung",
+1
+],
+[
+"weaz leem",
+1
+],
+[
+"laung lebm",
+1
+]
+],
+"hbo:0753": [
+[
+"laung",
+2
+],
+[
+"zeid",
+1
+]
+],
+"hbo:0758": [
+[
+"aram",
+3
+],
+[
+"aramäa",
+2
+]
+],
+"hbo:0761": [
+[
+"aramäa",
+3
+]
+],
+"hbo:0775": [
+[
+"arpachschad",
+2
+]
+],
+"hbo:0776": [
+[
+"laund",
+151
+],
+[
+"ead",
+63
+],
+[
+"bodn",
+12
+],
+[
+"wöd",
+5
+],
+[
+"lända",
+3
+],
+[
+"wüdn",
+2
+],
+[
+"gegnd",
+1
+]
+],
+"hbo:0779": [
+[
+"fafluachd",
+4
+],
+[
+"fafluach",
+1
+]
+],
+"hbo:0780": [
+[
+"ararat",
+1
+]
+],
+"hbo:0783": [
+[
+"artaxerxes",
+1
+]
+],
+"hbo:0784": [
+[
+"feia",
+14
+],
+[
+"feiasäun",
+2
+],
+[
+"blids",
+1
+],
+[
+"blizzd",
+1
+]
+],
+"hbo:0801": [
+[
+"opfa feia",
+1
+]
+],
+"hbo:0802": [
+[
+"frau",
+23
+],
+[
+"oede",
+21
+],
+[
+"oedn",
+13
+],
+[
+"weiwa",
+4
+],
+[
+"fraun",
+4
+],
+[
+"hua",
+1
+],
+[
+"gheirat",
+1
+],
+[
+"witwn",
+1
+]
+],
+"hbo:0804": [
+[
+"assur",
+4
+]
+],
+"hbo:0817": [
+[
+"schuidopfa",
+1
+]
+],
+"hbo:0819": [
+[
+"schuid",
+2
+]
+],
+"hbo:0821": [
+[
+"nochdwoch",
+1
+]
+],
+"hbo:0834": [
+[
+"wos",
+51
+],
+[
+"de wos",
+42
+],
+[
+"wia",
+26
+],
+[
+"des wos",
+22
+],
+[
+"wo",
+19
+],
+[
+"den wos",
+17
+],
+[
+"dea wos",
+11
+],
+[
+"den",
+8
+]
+],
+"hbo:0835a": [
+[
+"leiwaund",
+1
+]
+],
+"hbo:0836": [
+[
+"ascher",
+2
+]
+],
+"hbo:0842": [
+[
+"aschera",
+1
+],
+[
+"ascherapfoe",
+1
+]
+],
+"hbo:0853": [
+[
+"s",
+11
+],
+[
+"n",
+7
+],
+[
+"eam",
+5
+],
+[
+"fua",
+4
+],
+[
+"um",
+2
+],
+[
+"fia",
+2
+],
+[
+"da",
+1
+],
+[
+"as",
+1
+]
+],
+"hbo:0854": [
+[
+"mid",
+47
+],
+[
+"bei",
+10
+],
+[
+"fo",
+5
+],
+[
+"mitsaumt",
+1
+],
+[
+"zu",
+1
+],
+[
+"zan",
+1
+],
+[
+"aus",
+1
+],
+[
+"neem",
+1
+]
+],
+"hbo:0856": [
+[
+"etbaal",
+1
+]
+],
+"hbo:0859": [
+[
+"du",
+42
+],
+[
+"d",
+3
+],
+[
+"bisd du",
+1
+],
+[
+"ia",
+1
+]
+],
+"hbo:0859a": [
+[
+"es",
+12
+],
+[
+"saz",
+2
+],
+[
+"ia",
+2
+],
+[
+"eich",
+2
+],
+[
+"s",
+1
+]
+],
+"hbo:0865": [
+[
+"scho",
+1
+]
+],
+"hbo:0871a": [
+[
+"in",
+198
+],
+[
+"im",
+80
+],
+[
+"mid",
+66
+],
+[
+"auf",
+46
+],
+[
+"aum",
+44
+],
+[
+"iwa",
+36
+],
+[
+"wia",
+23
+],
+[
+"duach",
+19
+]
+],
+"hbo:0871b": [
+[
+"noch",
+1
+],
+[
+"in",
+1
+]
+],
+"hbo:0875": [
+[
+"brunnan",
+2
+]
+],
+"hbo:0881": [
+[
+"beerot",
+1
+]
+],
+"hbo:0883": [
+[
+"beer lahai roi",
+1
+]
+],
+"hbo:0884": [
+[
+"fo",
+1
+],
+[
+"beerscheba",
+1
+]
+],
+"hbo:0894": [
+[
+"babylon",
+6
+],
+[
+"babel",
+1
+]
+],
+"hbo:0899": [
+[
+"gwanda",
+5
+],
+[
+"gwaund",
+2
+]
+],
+"hbo:0905": [
+[
+"alaa",
+2
+],
+[
+"one",
+1
+],
+[
+"anziche",
+1
+]
+],
+"hbo:0905a": [
+[
+"schdaungan",
+4
+]
+],
+"hbo:0908": [
+[
+"ausdenkd",
+1
+]
+],
+"hbo:0914": [
+[
+"hod drennd",
+2
+],
+[
+"drennan",
+2
+],
+[
+"drenna",
+1
+]
+],
+"hbo:0922": [
+[
+"lea",
+1
+]
+],
+"hbo:0926": [
+[
+"daschrokn",
+1
+]
+],
+"hbo:0929": [
+[
+"fiech",
+17
+]
+],
+"hbo:0935": [
+[
+"san kuma",
+18
+],
+[
+"is kuma",
+13
+],
+[
+"kuma",
+7
+],
+[
+"is einegaungan",
+5
+],
+[
+"kumd",
+5
+],
+[
+"brochd",
+5
+],
+[
+"kuman",
+5
+],
+[
+"hod brochd",
+4
+]
+],
+"hbo:0943": [
+[
+"ian umadum",
+1
+]
+],
+"hbo:0953": [
+[
+"gruam",
+6
+],
+[
+"loch",
+1
+],
+[
+"heefm",
+1
+]
+],
+"hbo:0954": [
+[
+"haum si gschaamt",
+1
+]
+],
+"hbo:0954a": [
+[
+"laung",
+1
+]
+],
+"hbo:0957": [
+[
+"beite",
+1
+]
+],
+"hbo:0959": [
+[
+"gring gschäzd",
+2
+],
+[
+"owegschaud",
+2
+]
+],
+"hbo:0961": [
+[
+"ausraubm",
+1
+]
+],
+"hbo:0974": [
+[
+"wiad prob schdön",
+1
+],
+[
+"zaagd schdiman",
+1
+]
+],
+"hbo:0977": [
+[
+"ausgsuachde",
+2
+],
+[
+"ausgsuachd",
+2
+],
+[
+"suach aus",
+1
+],
+[
+"suachz aus",
+1
+],
+[
+"aussuachn",
+1
+]
+],
+"hbo:0990": [
+[
+"bauch",
+2
+],
+[
+"kinda",
+1
+]
+],
+"hbo:0992": [
+[
+"bisdazien",
+1
+]
+],
+"hbo:0994": [
+[
+"bitschee",
+2
+]
+],
+"hbo:0995": [
+[
+"fasdändich",
+1
+],
+[
+"fasdee",
+1
+]
+],
+"hbo:0996": [
+[
+"zwischn",
+14
+],
+[
+"fo",
+3
+],
+[
+"fon",
+1
+],
+[
+"aum",
+1
+]
+],
+"hbo:1004": [
+[
+"haus",
+58
+],
+[
+"heisa",
+8
+],
+[
+"heefm",
+3
+],
+[
+"leid",
+2
+],
+[
+"haam",
+2
+],
+[
+"fawaundtschofd",
+2
+],
+[
+"palast",
+2
+],
+[
+"dempe",
+2
+]
+],
+"hbo:1008": [
+[
+"bet el",
+2
+]
+],
+"hbo:1029": [
+[
+"bet schitta",
+1
+]
+],
+"hbo:1032": [
+[
+"bet horon",
+2
+]
+],
+"hbo:1047": [
+[
+"bet peor",
+1
+]
+],
+"hbo:1058": [
+[
+"hod gread",
+5
+],
+[
+"haum gread",
+3
+]
+],
+"hbo:1060": [
+[
+"easchdgeboanan",
+8
+],
+[
+"easchdgeboane",
+1
+]
+],
+"hbo:1061": [
+[
+"easchdn reifn",
+1
+]
+],
+"hbo:1062": [
+[
+"easchdgebuadsrechd",
+4
+]
+],
+"hbo:1065": [
+[
+"rean",
+1
+]
+],
+"hbo:1087": [
+[
+"oede",
+2
+]
+],
+"hbo:1097": [
+[
+"ned",
+1
+]
+],
+"hbo:1101": [
+[
+"bringa ma duachanaund",
+1
+],
+[
+"hod duachanaundbrochd",
+1
+]
+],
+"hbo:1104": [
+[
+"haum owegschlukd",
+2
+]
+],
+"hbo:1115": [
+[
+"ned",
+2
+]
+],
+"hbo:1116": [
+[
+"opfahechn",
+1
+]
+],
+"hbo:1121": [
+[
+"buam",
+76
+],
+[
+"israelitn",
+72
+],
+[
+"bua",
+26
+],
+[
+"kinda",
+11
+],
+[
+"oed",
+9
+],
+[
+"fo",
+2
+],
+[
+"leid",
+2
+],
+[
+"ammonita",
+2
+]
+],
+"hbo:1129": [
+[
+"hod baud",
+5
+],
+[
+"baun",
+3
+],
+[
+"baud",
+2
+],
+[
+"bau",
+2
+],
+[
+"hod gmochd",
+1
+],
+[
+"baun ma",
+1
+],
+[
+"baud haum",
+1
+],
+[
+"griag kinda",
+1
+]
+],
+"hbo:1143": [
+[
+"kempfa",
+1
+]
+],
+"hbo:1144": [
+[
+"benjamin",
+5
+]
+],
+"hbo:1157": [
+[
+"hinta",
+1
+],
+[
+"fia",
+1
+]
+],
+"hbo:1165": [
+[
+"fiech",
+2
+]
+],
+"hbo:1166": [
+[
+"mau woa",
+1
+]
+],
+"hbo:1167": [
+[
+"draamdaunz",
+1
+]
+],
+"hbo:1168": [
+[
+"baal",
+10
+]
+],
+"hbo:1189": [
+[
+"baal zefon",
+2
+]
+],
+"hbo:1197": [
+[
+"hod brend",
+1
+],
+[
+"fabrend",
+1
+]
+],
+"hbo:1208": [
+[
+"mauan rundumadum",
+1
+]
+],
+"hbo:1215": [
+[
+"dafo",
+1
+]
+],
+"hbo:1219b": [
+[
+"unmeglich",
+1
+]
+],
+"hbo:1234": [
+[
+"hod ghakd",
+1
+],
+[
+"drenn ausanaund",
+1
+],
+[
+"hod si drennd",
+1
+],
+[
+"zrissn",
+1
+]
+],
+"hbo:1237": [
+[
+"ewane",
+1
+],
+[
+"däla",
+1
+]
+],
+"hbo:1240": [
+[
+"aunschausd",
+1
+]
+],
+"hbo:1241": [
+[
+"rinda",
+4
+]
+],
+"hbo:1242": [
+[
+"frua",
+16
+],
+[
+"dog",
+1
+]
+],
+"hbo:1245": [
+[
+"hod woen",
+1
+],
+[
+"hod bitd",
+1
+]
+],
+"hbo:1250": [
+[
+"droad",
+2
+]
+],
+"hbo:1254": [
+[
+"hod gschoffm",
+4
+],
+[
+"gschoffm hod",
+1
+],
+[
+"gschoffm hob",
+1
+],
+[
+"bassiad",
+1
+]
+],
+"hbo:1259": [
+[
+"hagl",
+8
+],
+[
+"haglschdaana",
+1
+]
+],
+"hbo:1262": [
+[
+"gessn",
+1
+]
+],
+"hbo:1272": [
+[
+"dafoogrennd is",
+1
+],
+[
+"hau ob",
+1
+],
+[
+"is davogrennd",
+1
+],
+[
+"dafoogrennd san",
+1
+]
+],
+"hbo:1277": [
+[
+"dikn",
+1
+],
+[
+"dike",
+1
+]
+],
+"hbo:1280": [
+[
+"riegl",
+1
+]
+],
+"hbo:1285": [
+[
+"bund",
+35
+],
+[
+"bundeslodn",
+4
+]
+],
+"hbo:1288": [
+[
+"hod gsengd",
+11
+],
+[
+"seng",
+7
+],
+[
+"gsengd",
+4
+],
+[
+"wean gsengd",
+2
+],
+[
+"sengd",
+2
+],
+[
+"wia uandlich seng",
+1
+],
+[
+"gsengd hod",
+1
+],
+[
+"gem hod",
+1
+]
+],
+"hbo:1293": [
+[
+"segn",
+5
+],
+[
+"sengn",
+3
+],
+[
+"gschenk",
+2
+]
+],
+"hbo:1300": [
+[
+"blidse",
+1
+]
+],
+"hbo:1310": [
+[
+"kochd",
+1
+]
+],
+"hbo:1311": [
+[
+"kochd",
+1
+]
+],
+"hbo:1320": [
+[
+"fleisch",
+22
+],
+[
+"mentschn",
+1
+],
+[
+"lebd",
+1
+],
+[
+"fuahaud",
+1
+],
+[
+"dike",
+1
+],
+[
+"magare",
+1
+],
+[
+"fleischdepf",
+1
+]
+],
+"hbo:1322": [
+[
+"schaund",
+1
+]
+],
+"hbo:1323": [
+[
+"dochda",
+13
+],
+[
+"dechda",
+5
+],
+[
+"ma l",
+1
+]
+],
+"hbo:1328": [
+[
+"betuel",
+3
+]
+],
+"hbo:1339": [
+[
+"batseba",
+1
+]
+],
+"hbo:1342": [
+[
+"gros zaagd",
+2
+]
+],
+"hbo:1363": [
+[
+"gros",
+1
+]
+],
+"hbo:1366": [
+[
+"laund",
+1
+],
+[
+"gegnd",
+1
+]
+],
+"hbo:1368": [
+[
+"kempfa",
+2
+],
+[
+"schneidichn",
+1
+],
+[
+"soedodn",
+1
+],
+[
+"schdoaka",
+1
+]
+],
+"hbo:1369": [
+[
+"gwunna",
+1
+]
+],
+"hbo:1375": [
+[
+"bocha",
+1
+]
+],
+"hbo:1376": [
+[
+"hea",
+1
+]
+],
+"hbo:1377": [
+[
+"kenigsmuada",
+1
+]
+],
+"hbo:1391": [
+[
+"gibeon",
+7
+]
+],
+"hbo:1396": [
+[
+"is gschdiegn",
+1
+]
+],
+"hbo:1397": [
+[
+"mauna",
+1
+]
+],
+"hbo:1404": [
+[
+"frau",
+3
+]
+],
+"hbo:1406": [
+[
+"doch",
+3
+]
+],
+"hbo:1413a": [
+[
+"gschnien",
+1
+]
+],
+"hbo:1415": [
+[
+"ufa",
+1
+]
+],
+"hbo:1416": [
+[
+"reiwabandn",
+4
+],
+[
+"raub",
+1
+]
+],
+"hbo:1419": [
+[
+"grosses",
+6
+],
+[
+"grosse",
+6
+],
+[
+"grossn",
+4
+],
+[
+"ödan",
+2
+],
+[
+"laud",
+2
+],
+[
+"lauds",
+2
+],
+[
+"lauda",
+2
+],
+[
+"grässare",
+1
+]
+],
+"hbo:1423": [
+[
+"junga",
+1
+]
+],
+"hbo:1431": [
+[
+"is grässa wuan",
+2
+],
+[
+"moch gros",
+1
+],
+[
+"san grässa wuan",
+1
+],
+[
+"bin grässa",
+1
+],
+[
+"grässa wuan",
+1
+],
+[
+"gros wuan is",
+1
+],
+[
+"bisd gros",
+1
+]
+],
+"hbo:1433": [
+[
+"gros",
+1
+]
+],
+"hbo:1439": [
+[
+"gideon",
+13
+]
+],
+"hbo:1470": [
+[
+"gosan",
+1
+]
+],
+"hbo:1471": [
+[
+"föka",
+12
+],
+[
+"foek",
+11
+],
+[
+"s foek",
+1
+],
+[
+"unsrign",
+1
+]
+],
+"hbo:1478": [
+[
+"hod schnaufa gmochd",
+2
+],
+[
+"wiad zgrund gee",
+1
+]
+],
+"hbo:1481": [
+[
+"wohnd",
+1
+]
+],
+"hbo:1492": [
+[
+"fö",
+2
+]
+],
+"hbo:1512": [
+[
+"bauch",
+1
+]
+],
+"hbo:1516": [
+[
+"doe",
+1
+],
+[
+"schluchd",
+1
+]
+],
+"hbo:1537": [
+[
+"gilgal",
+4
+]
+],
+"hbo:1538": [
+[
+"jedn",
+1
+]
+],
+"hbo:1540": [
+[
+"wegbrochd",
+2
+],
+[
+"dafoan",
+1
+]
+],
+"hbo:1544": [
+[
+"gedznbüda",
+1
+]
+],
+"hbo:1548": [
+[
+"hod rasiad",
+1
+]
+],
+"hbo:1551": [
+[
+"galiläa",
+1
+]
+],
+"hbo:1555": [
+[
+"goliat",
+1
+]
+],
+"hbo:1558": [
+[
+"weng",
+1
+]
+],
+"hbo:1568": [
+[
+"gilead",
+4
+]
+],
+"hbo:1571": [
+[
+"aa",
+25
+],
+[
+"und",
+4
+],
+[
+"jezd",
+1
+],
+[
+"schauz",
+1
+],
+[
+"weda",
+1
+],
+[
+"nu",
+1
+],
+[
+"schau",
+1
+],
+[
+"wiaklich",
+1
+]
+],
+"hbo:1573": [
+[
+"binsn",
+1
+]
+],
+"hbo:1580": [
+[
+"is obgschdüd wuan",
+1
+],
+[
+"obgschdüd wuan is",
+1
+]
+],
+"hbo:1581": [
+[
+"kamöö",
+5
+]
+],
+"hbo:1588": [
+[
+"goatn",
+11
+]
+],
+"hbo:1589": [
+[
+"soesd schdön",
+1
+]
+],
+"hbo:1613": [
+[
+"zypressnhoez",
+1
+]
+],
+"hbo:1616": [
+[
+"fremda",
+1
+],
+[
+"fremde",
+1
+]
+],
+"hbo:1622": [
+[
+"girgaschita",
+1
+]
+],
+"hbo:1644": [
+[
+"hod aussegjaukd",
+1
+],
+[
+"jauk ausse",
+1
+],
+[
+"wiad aussejaukn",
+1
+],
+[
+"jaukd ausse",
+1
+]
+],
+"hbo:1648": [
+[
+"gerschom",
+1
+]
+],
+"hbo:1653": [
+[
+"reng",
+2
+]
+],
+"hbo:1657": [
+[
+"goschen",
+3
+]
+],
+"hbo:1660": [
+[
+"weipressn",
+1
+]
+],
+"hbo:1661": [
+[
+"gat",
+1
+]
+],
+"hbo:1681": [
+[
+"schlechd",
+1
+]
+],
+"hbo:1688a": [
+[
+"debir",
+1
+]
+],
+"hbo:1692": [
+[
+"wiad hoedn",
+1
+],
+[
+"san dicht gwesn",
+1
+]
+],
+"hbo:1696": [
+[
+"hod gredt",
+10
+],
+[
+"gredt",
+7
+],
+[
+"xogd",
+7
+],
+[
+"hod xogd",
+5
+],
+[
+"sog",
+3
+],
+[
+"xogd hobz",
+2
+],
+[
+"aufdrogn hod",
+1
+],
+[
+"fasprochn ghobd hod",
+1
+]
+],
+"hbo:1697": [
+[
+"woat",
+13
+],
+[
+"wead",
+8
+],
+[
+"soch",
+8
+],
+[
+"wöata",
+7
+],
+[
+"xogd",
+5
+],
+[
+"des",
+3
+],
+[
+"gschichtn",
+2
+],
+[
+"gebode",
+2
+]
+],
+"hbo:1698": [
+[
+"pesd",
+2
+]
+],
+"hbo:1706": [
+[
+"hönich",
+4
+]
+],
+"hbo:1710": [
+[
+"fiisch",
+2
+]
+],
+"hbo:1715": [
+[
+"droad",
+1
+]
+],
+"hbo:1732": [
+[
+"david",
+40
+],
+[
+"sein",
+1
+]
+],
+"hbo:1755": [
+[
+"leid",
+3
+],
+[
+"gschlecht",
+3
+],
+[
+"gschlecht gschlecht",
+1
+]
+],
+"hbo:1766": [
+[
+"gschundn",
+1
+]
+],
+"hbo:1767": [
+[
+"heischreckn",
+1
+]
+],
+"hbo:1785": [
+[
+"maua",
+1
+]
+],
+"hbo:1792": [
+[
+"zschmeddad",
+2
+]
+],
+"hbo:1800": [
+[
+"oame",
+1
+]
+],
+"hbo:1818": [
+[
+"bluad",
+10
+]
+],
+"hbo:1823": [
+[
+"gleich",
+1
+]
+],
+"hbo:1826": [
+[
+"bleib schdee",
+1
+],
+[
+"is schdee bliim",
+1
+]
+],
+"hbo:1826a": [
+[
+"schdüü",
+1
+]
+],
+"hbo:1834": [
+[
+"damaskus",
+1
+]
+],
+"hbo:1835": [
+[
+"dan",
+3
+]
+],
+"hbo:1847": [
+[
+"wissn",
+2
+]
+],
+"hbo:1847b": [
+[
+"waas",
+1
+]
+],
+"hbo:1851": [
+[
+"magan",
+2
+],
+[
+"magare",
+1
+],
+[
+"dinns",
+1
+],
+[
+"fein",
+1
+]
+],
+"hbo:1854": [
+[
+"schdaub woa",
+1
+]
+],
+"hbo:1856": [
+[
+"schdich duach",
+1
+],
+[
+"schdechn duach",
+1
+]
+],
+"hbo:1863": [
+[
+"disdln",
+1
+]
+],
+"hbo:1870": [
+[
+"weg",
+19
+],
+[
+"dogreisn",
+3
+],
+[
+"den weg",
+1
+],
+[
+"auf weg",
+1
+],
+[
+"reisn",
+1
+],
+[
+"wo gengan",
+1
+],
+[
+"schdroß",
+1
+]
+],
+"hbo:1875": [
+[
+"frogd",
+1
+],
+[
+"hod eakundichd",
+1
+],
+[
+"schdudiad",
+1
+]
+],
+"hbo:1876": [
+[
+"soe woxn lossn",
+1
+]
+],
+"hbo:1877": [
+[
+"gros",
+1
+],
+[
+"greane",
+1
+]
+],
+"hbo:1878": [
+[
+"schmiasd ei",
+1
+]
+],
+"hbo:1882": [
+[
+"gsezz",
+1
+]
+],
+"hbo:1886": [
+[
+"dotan",
+2
+]
+],
+"hbo:1886a": [
+[
+"d",
+225
+],
+[
+"da",
+110
+],
+[
+"s",
+92
+],
+[
+"de",
+66
+],
+[
+"des",
+48
+],
+[
+"fon",
+45
+],
+[
+"in",
+33
+],
+[
+"den",
+28
+]
+],
+"hbo:1886b": [
+[
+"ob",
+6
+],
+[
+"oda",
+2
+],
+[
+"hosd ebba",
+1
+],
+[
+"ned",
+1
+],
+[
+"ebba",
+1
+],
+[
+"wüsd",
+1
+],
+[
+"woez",
+1
+],
+[
+"hod",
+1
+]
+],
+"hbo:1886c": [
+[
+"noch",
+20
+],
+[
+"in",
+6
+],
+[
+"ins",
+5
+],
+[
+"auf",
+4
+],
+[
+"ausse",
+2
+],
+[
+"bis",
+2
+],
+[
+"hoch",
+1
+],
+[
+"aufe",
+1
+]
+],
+"hbo:1886d": [
+[
+"s",
+41
+],
+[
+"ia",
+39
+],
+[
+"ian",
+9
+],
+[
+"seina",
+6
+],
+[
+"seine",
+6
+],
+[
+"duat",
+4
+],
+[
+"schdod",
+3
+],
+[
+"drin",
+3
+]
+],
+"hbo:1886j": [
+[
+"zeaschd",
+2
+],
+[
+"s",
+1
+],
+[
+"ghobd",
+1
+],
+[
+"owe",
+1
+]
+],
+"hbo:1897": [
+[
+"denkd noch",
+1
+]
+],
+"hbo:1904": [
+[
+"hagar",
+10
+]
+],
+"hbo:1930a": [
+[
+"n",
+40
+],
+[
+"sein",
+7
+],
+[
+"eam",
+5
+],
+[
+"s",
+5
+],
+[
+"seina",
+3
+],
+[
+"sei",
+2
+],
+[
+"ana",
+2
+],
+[
+"seine",
+2
+]
+],
+"hbo:1931": [
+[
+"ea",
+21
+],
+[
+"a",
+14
+],
+[
+"des",
+11
+],
+[
+"dea",
+9
+],
+[
+"den",
+6
+],
+[
+"is",
+3
+],
+[
+"dera",
+2
+],
+[
+"sööm",
+2
+]
+],
+"hbo:1931a": [
+[
+"s",
+4
+],
+[
+"des",
+3
+],
+[
+"si",
+2
+],
+[
+"den",
+1
+],
+[
+"a",
+1
+],
+[
+"duat",
+1
+],
+[
+"is",
+1
+],
+[
+"rahab",
+1
+]
+],
+"hbo:1933a": [
+[
+"sei",
+1
+]
+],
+"hbo:1944": [
+[
+"hoham",
+1
+]
+],
+"hbo:1954": [
+[
+"hoschea",
+1
+]
+],
+"hbo:1958b": [
+[
+"seine",
+1
+]
+],
+"hbo:1961": [
+[
+"woa",
+29
+],
+[
+"is wuan",
+20
+],
+[
+"is",
+7
+],
+[
+"woan",
+6
+],
+[
+"is kuma",
+6
+],
+[
+"wiad sei",
+6
+],
+[
+"hod geem",
+5
+],
+[
+"soen sei",
+4
+]
+],
+"hbo:1964": [
+[
+"dempe",
+1
+]
+],
+"hbo:1976": [
+[
+"dea",
+1
+]
+],
+"hbo:1980": [
+[
+"gee",
+19
+],
+[
+"is gaungan",
+8
+],
+[
+"is hiigaungan",
+7
+],
+[
+"gäz",
+7
+],
+[
+"gäd",
+6
+],
+[
+"san gaungan",
+4
+],
+[
+"gengan",
+3
+],
+[
+"gaungan",
+3
+]
+],
+"hbo:1984a": [
+[
+"preisn",
+2
+],
+[
+"preisd",
+1
+]
+],
+"hbo:1988": [
+[
+"nexda",
+1
+],
+[
+"do hea",
+1
+]
+],
+"hbo:1992": [
+[
+"de",
+8
+],
+[
+"s",
+5
+],
+[
+"si",
+2
+],
+[
+"dera",
+1
+],
+[
+"zeid",
+1
+],
+[
+"des",
+1
+],
+[
+"und",
+1
+],
+[
+"dene",
+1
+]
+],
+"hbo:1995": [
+[
+"fü",
+2
+],
+[
+"schwean",
+1
+],
+[
+"leid",
+1
+]
+],
+"hbo:2000": [
+[
+"hod duachanaundbrochd",
+1
+]
+],
+"hbo:2004": [
+[
+"eana",
+2
+]
+],
+"hbo:2005": [
+[
+"schau",
+3
+],
+[
+"schauz",
+1
+],
+[
+"waun",
+1
+]
+],
+"hbo:2007": [
+[
+"de",
+1
+],
+[
+"drin",
+1
+]
+],
+"hbo:2008": [
+[
+"do hea",
+3
+],
+[
+"heit",
+1
+],
+[
+"do",
+1
+]
+],
+"hbo:2009": [
+[
+"schau",
+40
+],
+[
+"do",
+11
+],
+[
+"schauz",
+6
+],
+[
+"jezd",
+2
+],
+[
+"schau do",
+2
+],
+[
+"bass auf",
+2
+],
+[
+"auf amoe",
+1
+],
+[
+"waun",
+1
+]
+],
+"hbo:2013": [
+[
+"hod rua brochd",
+1
+]
+],
+"hbo:2015": [
+[
+"si hii und hea draad",
+1
+],
+[
+"is wuan",
+1
+],
+[
+"si aundas iwaleegd",
+1
+],
+[
+"eine kugld",
+1
+],
+[
+"umdraad",
+1
+]
+],
+"hbo:2022": [
+[
+"beag",
+19
+],
+[
+"beagland",
+3
+],
+[
+"beagln",
+1
+]
+],
+"hbo:2026": [
+[
+"bring um",
+1
+],
+[
+"bring ma um",
+1
+],
+[
+"ma umbringan",
+1
+],
+[
+"umbringa",
+1
+],
+[
+"daschloong",
+1
+],
+[
+"umbrochd",
+1
+]
+],
+"hbo:2029": [
+[
+"is schwanga wuan",
+4
+],
+[
+"schwanga",
+2
+],
+[
+"hod kindl griagd",
+1
+],
+[
+"is schwanga",
+1
+]
+],
+"hbo:2030": [
+[
+"schwanga",
+1
+]
+],
+"hbo:2032": [
+[
+"schwanga",
+1
+]
+],
+"hbo:2048": [
+[
+"lusdich gmochd",
+1
+]
+],
+"hbo:2050b": [
+[
+"und",
+1895
+],
+[
+"daun",
+136
+],
+[
+"owa",
+118
+],
+[
+"do",
+91
+],
+[
+"wia",
+25
+],
+[
+"damid",
+20
+],
+[
+"mid",
+12
+],
+[
+"drum",
+11
+]
+],
+"hbo:2050c": [
+[
+"eam",
+170
+],
+[
+"seine",
+120
+],
+[
+"sein",
+94
+],
+[
+"sei",
+89
+],
+[
+"n",
+41
+],
+[
+"a",
+19
+],
+[
+"s",
+17
+],
+[
+"seina",
+14
+]
+],
+"hbo:2050d": [
+[
+"und",
+2
+]
+],
+"hbo:2063": [
+[
+"des",
+24
+],
+[
+"do",
+5
+],
+[
+"de",
+3
+],
+[
+"s",
+2
+],
+[
+"de aundare",
+1
+],
+[
+"ia",
+1
+],
+[
+"damid",
+1
+],
+[
+"den",
+1
+]
+],
+"hbo:2074": [
+[
+"sebulon",
+2
+]
+],
+"hbo:2076": [
+[
+"opfan",
+1
+],
+[
+"haum gopfad",
+1
+]
+],
+"hbo:2077": [
+[
+"osdaopfa",
+1
+],
+[
+"fridnsopfa",
+1
+]
+],
+"hbo:2088": [
+[
+"do",
+26
+],
+[
+"des",
+19
+],
+[
+"den",
+9
+],
+[
+"dera",
+5
+],
+[
+"heit",
+5
+],
+[
+"de",
+4
+],
+[
+"dea do",
+3
+],
+[
+"dem",
+3
+]
+],
+"hbo:2091": [
+[
+"goed",
+5
+],
+[
+"goedane",
+2
+],
+[
+"goedanen",
+2
+]
+],
+"hbo:2100": [
+[
+"rind",
+3
+]
+],
+"hbo:2108": [
+[
+"aussa",
+2
+]
+],
+"hbo:2115": [
+[
+"hod zaumdrukd",
+1
+]
+],
+"hbo:2132": [
+[
+"ööbaambladl",
+1
+]
+],
+"hbo:2142": [
+[
+"denk",
+3
+],
+[
+"denk aun",
+2
+],
+[
+"hod an denkd",
+1
+],
+[
+"foen ei",
+1
+],
+[
+"san eigfoen",
+1
+],
+[
+"hod denkd",
+1
+],
+[
+"hob denkd",
+1
+],
+[
+"denkz",
+1
+]
+],
+"hbo:2143": [
+[
+"denkn",
+1
+]
+],
+"hbo:2145": [
+[
+"mandl",
+4
+],
+[
+"mau",
+1
+],
+[
+"mauna",
+1
+]
+],
+"hbo:2161": [
+[
+"fuanemand",
+1
+]
+],
+"hbo:2173": [
+[
+"bestn",
+1
+]
+],
+"hbo:2176": [
+[
+"liad",
+1
+]
+],
+"hbo:2180": [
+[
+"schwaaf",
+1
+]
+],
+"hbo:2181": [
+[
+"huan gwesn",
+1
+],
+[
+"hua gaungan",
+1
+]
+],
+"hbo:2184": [
+[
+"untreie",
+1
+]
+],
+"hbo:2185": [
+[
+"hua",
+2
+]
+],
+"hbo:2188": [
+[
+"schwaass",
+1
+]
+],
+"hbo:2199": [
+[
+"haum gschrian",
+1
+],
+[
+"haum zaumgruafm",
+1
+]
+],
+"hbo:2203": [
+[
+"bech",
+1
+]
+],
+"hbo:2204": [
+[
+"woa oed",
+2
+],
+[
+"oed wuan is",
+1
+],
+[
+"bin oed",
+1
+]
+],
+"hbo:2205": [
+[
+"oedn",
+8
+],
+[
+"oed",
+2
+],
+[
+"ödasdn",
+1
+]
+],
+"hbo:2208": [
+[
+"oedn dog",
+2
+]
+],
+"hbo:2209": [
+[
+"oed",
+1
+]
+],
+"hbo:2219": [
+[
+"hod gschdraad",
+1
+]
+],
+"hbo:2232": [
+[
+"drogd",
+1
+],
+[
+"aunbaud",
+1
+]
+],
+"hbo:2233": [
+[
+"nochkuman",
+24
+],
+[
+"sauman",
+2
+],
+[
+"aunbaun",
+1
+]
+],
+"hbo:2236": [
+[
+"hod gschmissn",
+1
+],
+[
+"hod gschbrizzd",
+1
+],
+[
+"soen schbrizzn",
+1
+]
+],
+"hbo:2239": [
+[
+"schbaun",
+1
+]
+],
+"hbo:2244": [
+[
+"haum si faschdekd",
+1
+],
+[
+"hob mi faschdekd",
+1
+]
+],
+"hbo:2249": [
+[
+"habor",
+1
+]
+],
+"hbo:2250": [
+[
+"wundn",
+1
+]
+],
+"hbo:2251": [
+[
+"droschn",
+1
+]
+],
+"hbo:2256": [
+[
+"schdrig",
+1
+]
+],
+"hbo:2263": [
+[
+"hod umoamd",
+1
+]
+],
+"hbo:2275": [
+[
+"hebron",
+6
+]
+],
+"hbo:2280": [
+[
+"hod aufgsadld",
+1
+]
+],
+"hbo:2282": [
+[
+"fesd",
+2
+]
+],
+"hbo:2287": [
+[
+"fesd feian",
+1
+]
+],
+"hbo:2290a": [
+[
+"schiazn",
+1
+]
+],
+"hbo:2296": [
+[
+"umhom",
+1
+]
+],
+"hbo:2308": [
+[
+"haum aufghead",
+1
+],
+[
+"aufghead hod",
+1
+],
+[
+"los rua",
+1
+]
+],
+"hbo:2310": [
+[
+"falossn",
+1
+]
+],
+"hbo:2315": [
+[
+"schlofzimma",
+1
+]
+],
+"hbo:2319": [
+[
+"neicha",
+1
+],
+[
+"neichn",
+1
+]
+],
+"hbo:2320": [
+[
+"monad",
+21
+]
+],
+"hbo:2332": [
+[
+"eva",
+1
+]
+],
+"hbo:2340": [
+[
+"hiwita",
+2
+]
+],
+"hbo:2342a": [
+[
+"fawundt",
+1
+]
+],
+"hbo:2344": [
+[
+"saund",
+3
+]
+],
+"hbo:2346": [
+[
+"maua",
+3
+]
+],
+"hbo:2351": [
+[
+"aussn",
+1
+],
+[
+"ausse",
+1
+],
+[
+"freie",
+1
+],
+[
+"ausahoeb",
+1
+]
+],
+"hbo:2388": [
+[
+"sei schdoak",
+2
+],
+[
+"hoed fesd",
+1
+],
+[
+"schiach woa",
+1
+],
+[
+"hod bokd",
+1
+],
+[
+"moch hoat",
+1
+],
+[
+"hobz schneid",
+1
+],
+[
+"haum ghoedn",
+1
+],
+[
+"hod gsiagd",
+1
+]
+],
+"hbo:2389": [
+[
+"schdoakn",
+3
+],
+[
+"laud",
+1
+],
+[
+"schdoak",
+1
+],
+[
+"schdärka",
+1
+],
+[
+"schlimm",
+1
+]
+],
+"hbo:2390": [
+[
+"imma",
+1
+]
+],
+"hbo:2392": [
+[
+"schdoakn",
+1
+]
+],
+"hbo:2398": [
+[
+"fasindichd",
+3
+],
+[
+"hob fasindichd",
+1
+],
+[
+"haum fasindichd",
+1
+],
+[
+"fafüad",
+1
+]
+],
+"hbo:2399": [
+[
+"feela",
+1
+]
+],
+"hbo:2400": [
+[
+"büücha",
+2
+]
+],
+"hbo:2401": [
+[
+"linke",
+1
+],
+[
+"fasindichd",
+1
+]
+],
+"hbo:2403": [
+[
+"linkn",
+4
+],
+[
+"linke",
+2
+]
+],
+"hbo:2406": [
+[
+"woaz",
+1
+]
+],
+"hbo:2416": [
+[
+"leem",
+11
+],
+[
+"lewentichn",
+4
+],
+[
+"lebd",
+4
+],
+[
+"leb",
+1
+],
+[
+"so woa leb",
+1
+]
+],
+"hbo:2416a": [
+[
+"lebd",
+5
+],
+[
+"lewentichn",
+4
+],
+[
+"lewentiche",
+2
+],
+[
+"lewentichs",
+1
+],
+[
+"lewentichn wesn",
+1
+],
+[
+"lebsd",
+1
+],
+[
+"glebd",
+1
+]
+],
+"hbo:2416c": [
+[
+"fiecha",
+6
+],
+[
+"fiech",
+2
+],
+[
+"lewentich",
+1
+],
+[
+"wüdn fiecha",
+1
+]
+],
+"hbo:2421": [
+[
+"lebd",
+1
+],
+[
+"aum leem bleim",
+1
+],
+[
+"lewentich bleim deafad",
+1
+],
+[
+"glebd hod",
+1
+],
+[
+"leem dahoed",
+1
+],
+[
+"is wida aufglebd",
+1
+],
+[
+"lossz leem",
+1
+],
+[
+"lebsd",
+1
+]
+],
+"hbo:2428": [
+[
+"soedodn",
+4
+],
+[
+"schneidicha",
+2
+],
+[
+"schneidichn",
+1
+]
+],
+"hbo:2436": [
+[
+"oam",
+1
+]
+],
+"hbo:2449": [
+[
+"gscheid umgee",
+1
+]
+],
+"hbo:2450": [
+[
+"gscheidn",
+1
+],
+[
+"gscheid",
+1
+],
+[
+"kenan",
+1
+]
+],
+"hbo:2461": [
+[
+"müch",
+3
+]
+],
+"hbo:2470": [
+[
+"leidn lossn",
+1
+]
+],
+"hbo:2472": [
+[
+"draam",
+14
+],
+[
+"dram",
+6
+],
+[
+"draamdaunz",
+1
+],
+[
+"draamd",
+1
+]
+],
+"hbo:2474": [
+[
+"fensta",
+1
+]
+],
+"hbo:2476": [
+[
+"faloan",
+1
+]
+],
+"hbo:2477": [
+[
+"halach",
+1
+]
+],
+"hbo:2483": [
+[
+"kraunksei",
+1
+]
+],
+"hbo:2490": [
+[
+"aunfaungd haum",
+1
+],
+[
+"aufaung",
+1
+],
+[
+"haum aungfaungd",
+1
+]
+],
+"hbo:2490a": [
+[
+"duachbohrd",
+1
+]
+],
+"hbo:2491": [
+[
+"dood",
+1
+]
+],
+"hbo:2492a": [
+[
+"hod ghobd",
+3
+],
+[
+"hob ghobd",
+2
+],
+[
+"ghobd hob",
+1
+],
+[
+"hod draam ghobd",
+1
+],
+[
+"hom ghobd",
+1
+],
+[
+"ghobd hod",
+1
+],
+[
+"draamd",
+1
+]
+],
+"hbo:2498": [
+[
+"hod gwexld",
+1
+]
+],
+"hbo:2502a": [
+[
+"soedodn",
+1
+]
+],
+"hbo:2506": [
+[
+"duan",
+1
+]
+],
+"hbo:2513a": [
+[
+"glotte schdö",
+1
+]
+],
+"hbo:2526": [
+[
+"ham",
+3
+]
+],
+"hbo:2527": [
+[
+"hizz",
+1
+]
+],
+"hbo:2530": [
+[
+"soesd glusdn",
+2
+],
+[
+"schee",
+1
+],
+[
+"sehnan kau",
+1
+]
+],
+"hbo:2530a": [
+[
+"schensdn",
+1
+]
+],
+"hbo:2534": [
+[
+"zuan",
+1
+]
+],
+"hbo:2543": [
+[
+"esl",
+5
+],
+[
+"esln",
+1
+]
+],
+"hbo:2549": [
+[
+"fümfdn",
+2
+]
+],
+"hbo:2550": [
+[
+"hod daboamd",
+1
+],
+[
+"si daboamd hod",
+1
+]
+],
+"hbo:2555": [
+[
+"gwoed",
+2
+],
+[
+"unrechd",
+1
+]
+],
+"hbo:2557": [
+[
+"germ gmochd",
+1
+]
+],
+"hbo:2560b": [
+[
+"hod eigschmiad",
+1
+]
+],
+"hbo:2563b": [
+[
+"malta",
+1
+]
+],
+"hbo:2564": [
+[
+"asfalt",
+1
+]
+],
+"hbo:2568": [
+[
+"fimf",
+4
+],
+[
+"fuchzeendn",
+2
+],
+[
+"fuchzen",
+1
+],
+[
+"fümfasiebzk",
+1
+],
+[
+"hundadfümfasiebzk",
+1
+],
+[
+"fümfazwanzgsdn",
+1
+]
+],
+"hbo:2571": [
+[
+"heagrichd",
+1
+]
+],
+"hbo:2572": [
+[
+"fuchzk",
+2
+],
+[
+"hundadfuchzk",
+1
+],
+[
+"zwaraffuchzk",
+1
+]
+],
+"hbo:2573": [
+[
+"schlauch",
+2
+],
+[
+"wossaschlauch",
+1
+]
+],
+"hbo:2574": [
+[
+"hamat",
+1
+]
+],
+"hbo:2580": [
+[
+"gnod",
+7
+]
+],
+"hbo:2583": [
+[
+"haum loga aufgschlong",
+5
+],
+[
+"loga aufschlong",
+2
+],
+[
+"loga ghobd",
+1
+],
+[
+"hod loga aufgschlong",
+1
+],
+[
+"aufgschlong",
+1
+]
+],
+"hbo:2590": [
+[
+"haum einbalsamiad",
+1
+]
+],
+"hbo:2595": [
+[
+"schbiass",
+2
+]
+],
+"hbo:2603": [
+[
+"hod gnod gem",
+1
+],
+[
+"soe gnädich sei",
+1
+],
+[
+"daboam",
+1
+]
+],
+"hbo:2617": [
+[
+"gnod",
+5
+]
+],
+"hbo:2623": [
+[
+"häulicha",
+1
+]
+],
+"hbo:2636": [
+[
+"flokn",
+1
+]
+],
+"hbo:2637": [
+[
+"is weniga wuan",
+1
+],
+[
+"ausgee",
+1
+],
+[
+"ausgaungan",
+1
+],
+[
+"mia gäd oo",
+1
+]
+],
+"hbo:2649": [
+[
+"gschwind",
+1
+]
+],
+"hbo:2654": [
+[
+"freid hod",
+1
+],
+[
+"hod woen",
+1
+]
+],
+"hbo:2656": [
+[
+"freid",
+1
+],
+[
+"wos wü",
+1
+]
+],
+"hbo:2658": [
+[
+"ausschbionian",
+1
+]
+],
+"hbo:2673": [
+[
+"hod aufdäut",
+2
+],
+[
+"hod aufdäud",
+1
+]
+],
+"hbo:2676": [
+[
+"midanochd",
+1
+]
+],
+"hbo:2677": [
+[
+"midanochd",
+1
+],
+[
+"midn",
+1
+]
+],
+"hbo:2689": [
+[
+"drompetn",
+1
+]
+],
+"hbo:2691": [
+[
+"hof",
+1
+]
+],
+"hbo:2706": [
+[
+"uadnungen",
+2
+],
+[
+"gsezz",
+1
+],
+[
+"uadnung",
+1
+]
+],
+"hbo:2708": [
+[
+"uadnungen",
+3
+],
+[
+"bräuch",
+2
+]
+],
+"hbo:2717": [
+[
+"is drukn gwesn",
+1
+],
+[
+"woa drukn",
+1
+]
+],
+"hbo:2719": [
+[
+"schweat",
+16
+],
+[
+"schweata",
+1
+]
+],
+"hbo:2722": [
+[
+"horeb",
+2
+]
+],
+"hbo:2724": [
+[
+"drukanan",
+2
+],
+[
+"drukane",
+2
+]
+],
+"hbo:2729": [
+[
+"haum zidad umdraad",
+1
+],
+[
+"hod zidad",
+1
+],
+[
+"hod gwakld",
+1
+]
+],
+"hbo:2730": [
+[
+"zidad",
+1
+]
+],
+"hbo:2734": [
+[
+"hod gifd",
+4
+],
+[
+"graten",
+1
+],
+[
+"gifz",
+1
+],
+[
+"is graten",
+1
+],
+[
+"is zuanich",
+1
+]
+],
+"hbo:2747": [
+[
+"meissl",
+1
+]
+],
+"hbo:2748": [
+[
+"zauwara",
+4
+]
+],
+"hbo:2750": [
+[
+"gifd",
+1
+]
+],
+"hbo:2758": [
+[
+"aunbaun",
+1
+]
+],
+"hbo:2763": [
+[
+"gaunz fanichdn",
+1
+],
+[
+"gaunz fanichd",
+1
+]
+],
+"hbo:2771a": [
+[
+"haran",
+3
+]
+],
+"hbo:2778": [
+[
+"lusdich gmochd",
+1
+]
+],
+"hbo:2779": [
+[
+"winta",
+1
+]
+],
+"hbo:2781": [
+[
+"schaund",
+1
+]
+],
+"hbo:2790a": [
+[
+"bleibz",
+1
+]
+],
+"hbo:2791": [
+[
+"haamlich",
+1
+]
+],
+"hbo:2803": [
+[
+"hod aungrechnd",
+1
+],
+[
+"ghoedn",
+1
+]
+],
+"hbo:2820": [
+[
+"fuaenthoedn hosd",
+2
+]
+],
+"hbo:2821": [
+[
+"schwoaz wuan is",
+1
+]
+],
+"hbo:2822": [
+[
+"finstanis",
+7
+],
+[
+"schdokfinsta",
+1
+],
+[
+"finstan",
+1
+]
+],
+"hbo:2850": [
+[
+"hetita",
+5
+]
+],
+"hbo:2859a": [
+[
+"schwigafoda",
+1
+]
+],
+"hbo:2865": [
+[
+"loss kobf hengan",
+1
+]
+],
+"hbo:2876": [
+[
+"leibwoch",
+3
+],
+[
+"wochn",
+1
+]
+],
+"hbo:2881": [
+[
+"haum eidunkd",
+1
+],
+[
+"eidunkd",
+1
+],
+[
+"untadauchd",
+1
+]
+],
+"hbo:2883": [
+[
+"is einegaungan",
+1
+],
+[
+"is eigsunkn",
+1
+]
+],
+"hbo:2885": [
+[
+"sieglring",
+1
+]
+],
+"hbo:2888": [
+[
+"tabbat",
+1
+]
+],
+"hbo:2889": [
+[
+"saubane",
+2
+]
+],
+"hbo:2891": [
+[
+"sauwa",
+2
+],
+[
+"sauwa wuan",
+1
+]
+],
+"hbo:2896": [
+[
+"guad",
+15
+],
+[
+"guads",
+4
+],
+[
+"bessa",
+3
+],
+[
+"guadn",
+2
+],
+[
+"schee",
+2
+],
+[
+"wüsd",
+1
+],
+[
+"schen",
+1
+],
+[
+"schens kindl",
+1
+]
+],
+"hbo:2896b": [
+[
+"guade",
+1
+]
+],
+"hbo:2904": [
+[
+"hod gschmissn",
+1
+]
+],
+"hbo:2909": [
+[
+"pfeu fliagd",
+1
+]
+],
+"hbo:2912": [
+[
+"hod zamoen",
+1
+]
+],
+"hbo:2916": [
+[
+"dreg",
+2
+]
+],
+"hbo:2919": [
+[
+"dau",
+5
+]
+],
+"hbo:2932": [
+[
+"unsauwakeid",
+1
+]
+],
+"hbo:2934": [
+[
+"hod fagrom",
+1
+]
+],
+"hbo:2945": [
+[
+"kinda",
+3
+]
+],
+"hbo:2962": [
+[
+"nu",
+2
+],
+[
+"bewua",
+2
+],
+[
+"bevua",
+2
+],
+[
+"nu ned",
+1
+]
+],
+"hbo:2963": [
+[
+"hod gaunz zrissn",
+1
+]
+],
+"hbo:2965": [
+[
+"frisch obrokkas",
+1
+]
+],
+"hbo:2967a": [
+[
+"mei",
+64
+],
+[
+"mein",
+43
+],
+[
+"mia",
+42
+],
+[
+"ma",
+34
+],
+[
+"mi",
+23
+],
+[
+"meine",
+20
+],
+[
+"i",
+16
+],
+[
+"meina",
+2
+]
+],
+"hbo:2974": [
+[
+"woa einfasdaundn",
+1
+],
+[
+"soe gfoen",
+1
+]
+],
+"hbo:2975": [
+[
+"nil",
+10
+],
+[
+"fluss",
+1
+]
+],
+"hbo:2981": [
+[
+"gwoxn",
+1
+]
+],
+"hbo:2983": [
+[
+"jebusita",
+2
+]
+],
+"hbo:3001": [
+[
+"drukn woa",
+1
+],
+[
+"woa drukn",
+1
+]
+],
+"hbo:3004": [
+[
+"drukane",
+2
+],
+[
+"drukanan",
+2
+]
+],
+"hbo:3027": [
+[
+"haund",
+65
+],
+[
+"hend",
+13
+],
+[
+"da haund",
+2
+],
+[
+"duach",
+2
+],
+[
+"seine",
+1
+],
+[
+"ufa",
+1
+],
+[
+"aundan",
+1
+],
+[
+"mochd",
+1
+]
+],
+"hbo:3028": [
+[
+"haund",
+1
+]
+],
+"hbo:3034": [
+[
+"dankn",
+1
+]
+],
+"hbo:3045": [
+[
+"waas",
+10
+],
+[
+"wissn",
+3
+],
+[
+"hod kimmad",
+2
+],
+[
+"ken",
+2
+],
+[
+"gwussd",
+2
+],
+[
+"kend",
+2
+],
+[
+"wissz",
+1
+],
+[
+"haum gmeakd",
+1
+]
+],
+"hbo:3050": [
+[
+"heagod",
+1
+]
+],
+"hbo:3051": [
+[
+"kumz",
+3
+],
+[
+"gib",
+1
+]
+],
+"hbo:3061": [
+[
+"juda",
+1
+]
+],
+"hbo:3063": [
+[
+"juda",
+14
+]
+],
+"hbo:3068": [
+[
+"heagod",
+346
+],
+[
+"s heagod",
+1
+],
+[
+"eam",
+1
+],
+[
+"in heagod",
+1
+]
+],
+"hbo:3069": [
+[
+"heagod",
+5
+]
+],
+"hbo:3083": [
+[
+"jonatan",
+1
+]
+],
+"hbo:3091": [
+[
+"josua",
+26
+]
+],
+"hbo:3097": [
+[
+"joab",
+1
+]
+],
+"hbo:3101": [
+[
+"joasch",
+3
+]
+],
+"hbo:3104": [
+[
+"widdahiana",
+1
+]
+],
+"hbo:3117": [
+[
+"dog",
+81
+],
+[
+"heit",
+18
+],
+[
+"zeid",
+8
+],
+[
+"laung",
+5
+],
+[
+"leem",
+3
+],
+[
+"dogreisn",
+3
+],
+[
+"joa",
+2
+],
+[
+"zeaschd",
+2
+]
+],
+"hbo:3119": [
+[
+"dog",
+5
+]
+],
+"hbo:3123": [
+[
+"dauwal",
+5
+]
+],
+"hbo:3130": [
+[
+"joseph",
+59
+]
+],
+"hbo:3162a": [
+[
+"midanaunda",
+4
+]
+],
+"hbo:3173": [
+[
+"anzichn",
+3
+]
+],
+"hbo:3176": [
+[
+"hod gwoat",
+2
+]
+],
+"hbo:3196": [
+[
+"wei",
+1
+],
+[
+"weifassln",
+1
+]
+],
+"hbo:3201": [
+[
+"kenan",
+4
+],
+[
+"haum kenan",
+3
+],
+[
+"kaunsd",
+1
+],
+[
+"hod kenan",
+1
+],
+[
+"schoff gwiss",
+1
+],
+[
+"kau",
+1
+]
+],
+"hbo:3205": [
+[
+"hod griagd",
+7
+],
+[
+"griagd hod",
+3
+],
+[
+"griagd",
+3
+],
+[
+"auf d wöd kuma san",
+2
+],
+[
+"wiasd auf d wöd bringa",
+1
+],
+[
+"kinda griang",
+1
+],
+[
+"wean obschdaumma",
+1
+],
+[
+"auf d wöd kuma is",
+1
+]
+],
+"hbo:3206": [
+[
+"kindl",
+8
+],
+[
+"kind",
+5
+],
+[
+"buam",
+2
+],
+[
+"kinda",
+2
+],
+[
+"bua",
+1
+],
+[
+"jungan mauna",
+1
+]
+],
+"hbo:3209": [
+[
+"wöd kumd",
+1
+]
+],
+"hbo:3211": [
+[
+"auf d wöd kuma san",
+1
+],
+[
+"nochkuman",
+1
+]
+],
+"hbo:3213": [
+[
+"jaummaz",
+1
+]
+],
+"hbo:3220": [
+[
+"sää",
+28
+],
+[
+"soezsää",
+1
+]
+],
+"hbo:3225": [
+[
+"rechz",
+2
+],
+[
+"rechdn",
+1
+]
+],
+"hbo:3243": [
+[
+"schdüüd",
+1
+],
+[
+"schdüü",
+1
+],
+[
+"hod gschdüüd",
+1
+]
+],
+"hbo:3243a": [
+[
+"kindsfrau",
+1
+],
+[
+"schdüüd",
+1
+]
+],
+"hbo:3245": [
+[
+"grundschdaa glegd",
+2
+]
+],
+"hbo:3246": [
+[
+"hod gmochd",
+1
+]
+],
+"hbo:3254": [
+[
+"wia",
+2
+],
+[
+"mea",
+2
+],
+[
+"hod wida",
+1
+],
+[
+"desmoe is",
+1
+],
+[
+"soe dazuagem",
+1
+],
+[
+"haum",
+1
+],
+[
+"haum ned kenan",
+1
+],
+[
+"schlogn",
+1
+]
+],
+"hbo:3256": [
+[
+"ghaud",
+1
+],
+[
+"hau",
+1
+]
+],
+"hbo:3259": [
+[
+"haum zaumdau",
+1
+]
+],
+"hbo:3272": [
+[
+"rodgeba",
+1
+]
+],
+"hbo:3282": [
+[
+"wäu",
+3
+]
+],
+"hbo:3289": [
+[
+"gem",
+1
+],
+[
+"rod gholt",
+1
+]
+],
+"hbo:3289a": [
+[
+"rodgeba",
+1
+]
+],
+"hbo:3290": [
+[
+"jakob",
+43
+],
+[
+"zan jakob",
+1
+]
+],
+"hbo:3303": [
+[
+"schene",
+2
+],
+[
+"fescha",
+1
+],
+[
+"fescha schen",
+1
+]
+],
+"hbo:3309": [
+[
+"jafia",
+1
+]
+],
+"hbo:3312": [
+[
+"jefunne",
+2
+]
+],
+"hbo:3315": [
+[
+"jafet",
+2
+]
+],
+"hbo:3318": [
+[
+"aussegfüad",
+6
+],
+[
+"is aussekuma",
+3
+],
+[
+"aussefüa",
+3
+],
+[
+"gee",
+3
+],
+[
+"auszogn",
+3
+],
+[
+"gee ausse",
+2
+],
+[
+"is aussegaungan",
+2
+],
+[
+"kumd",
+2
+]
+],
+"hbo:3320": [
+[
+"hod hiigschdöd",
+1
+],
+[
+"bleibz schdee",
+1
+],
+[
+"haum hiigschdöd",
+1
+]
+],
+"hbo:3322": [
+[
+"hod gschdöd",
+1
+]
+],
+"hbo:3327": [
+[
+"isaak",
+36
+]
+],
+"hbo:3332": [
+[
+"hod gschitt",
+1
+],
+[
+"schüdz",
+1
+]
+],
+"hbo:3335": [
+[
+"hod gfuamd",
+1
+],
+[
+"gfuamd ghobd hod",
+1
+]
+],
+"hbo:3336": [
+[
+"ausdenkn",
+1
+],
+[
+"wos ausdenkd",
+1
+]
+],
+"hbo:3351": [
+[
+"lebd",
+1
+],
+[
+"glebd",
+1
+]
+],
+"hbo:3364": [
+[
+"is aufgwochd",
+1
+],
+[
+"aufgwekd",
+1
+]
+],
+"hbo:3372": [
+[
+"hob fedan",
+6
+],
+[
+"gfiachd",
+3
+],
+[
+"haum fedan griagd",
+2
+],
+[
+"hobz fedan",
+2
+],
+[
+"hob fedan griagd",
+1
+],
+[
+"hod fedan griagd",
+1
+],
+[
+"gfiachd hod",
+1
+],
+[
+"fedan",
+1
+]
+],
+"hbo:3373": [
+[
+"fiachd",
+2
+],
+[
+"reschbekd",
+1
+]
+],
+"hbo:3379": [
+[
+"jerobeam",
+4
+]
+],
+"hbo:3381": [
+[
+"owakuma",
+3
+],
+[
+"is owakuma",
+2
+],
+[
+"san owegfoan",
+2
+],
+[
+"gem ma owe",
+1
+],
+[
+"owe",
+1
+],
+[
+"gee owe",
+1
+],
+[
+"is owegfiad wuan",
+1
+],
+[
+"brochd haum",
+1
+]
+],
+"hbo:3383": [
+[
+"jordan",
+10
+]
+],
+"hbo:3384": [
+[
+"bognschitzn",
+1
+]
+],
+"hbo:3389": [
+[
+"jerusalem",
+15
+]
+],
+"hbo:3390": [
+[
+"jerusalem",
+1
+]
+],
+"hbo:3391": [
+[
+"monad",
+1
+]
+],
+"hbo:3394": [
+[
+"mond",
+3
+]
+],
+"hbo:3405": [
+[
+"jericho",
+7
+]
+],
+"hbo:3407": [
+[
+"zöd",
+1
+]
+],
+"hbo:3409": [
+[
+"hüfdn",
+1
+]
+],
+"hbo:3412": [
+[
+"jarmut",
+2
+]
+],
+"hbo:3414a": [
+[
+"jeremias",
+4
+]
+],
+"hbo:3418": [
+[
+"greans",
+1
+]
+],
+"hbo:3423": [
+[
+"wiad eab sei",
+2
+],
+[
+"einimsd",
+2
+],
+[
+"wiad eab",
+1
+],
+[
+"eabn",
+1
+],
+[
+"wean einame",
+1
+],
+[
+"nema ei",
+1
+],
+[
+"moch hii",
+1
+],
+[
+"einemz",
+1
+]
+],
+"hbo:3426": [
+[
+"ghobd hod",
+3
+],
+[
+"hob",
+1
+],
+[
+"gibd",
+1
+]
+],
+"hbo:3427": [
+[
+"wohnan",
+7
+],
+[
+"hod hiigsezzd",
+3
+],
+[
+"bleib",
+3
+],
+[
+"hod glebd",
+2
+],
+[
+"haum gwohnd",
+2
+],
+[
+"leid",
+2
+],
+[
+"gwohnd",
+2
+],
+[
+"aunsidld",
+2
+]
+],
+"hbo:3444": [
+[
+"rettn",
+1
+],
+[
+"rettung",
+1
+]
+],
+"hbo:3448": [
+[
+"isai",
+2
+]
+],
+"hbo:3458": [
+[
+"ismael",
+6
+]
+],
+"hbo:3459": [
+[
+"ismaelita",
+4
+]
+],
+"hbo:3462": [
+[
+"gschlofm hod",
+1
+]
+],
+"hbo:3463": [
+[
+"schlofd",
+1
+]
+],
+"hbo:3467": [
+[
+"hod grettd",
+2
+],
+[
+"rett",
+2
+],
+[
+"grettd",
+2
+],
+[
+"haum grettd",
+1
+],
+[
+"rettn",
+1
+]
+],
+"hbo:3477": [
+[
+"rechd",
+1
+]
+],
+"hbo:3477a": [
+[
+"aaschdendichn",
+1
+]
+],
+"hbo:3478": [
+[
+"israel",
+99
+],
+[
+"israelitn",
+74
+],
+[
+"israelit",
+1
+]
+],
+"hbo:3498": [
+[
+"iwrich lossn hod",
+1
+],
+[
+"is iwrich bliim",
+1
+],
+[
+"lossz iwrich",
+1
+],
+[
+"iwrich bleibd",
+1
+],
+[
+"iwrich is",
+1
+]
+],
+"hbo:3499": [
+[
+"resd",
+2
+],
+[
+"aundan",
+1
+]
+],
+"hbo:3503": [
+[
+"jitro",
+1
+]
+],
+"hbo:3509a": [
+[
+"wia",
+42
+],
+[
+"so",
+14
+],
+[
+"so wia",
+6
+],
+[
+"genau",
+6
+],
+[
+"noch",
+5
+],
+[
+"genau so",
+5
+],
+[
+"wäu",
+4
+],
+[
+"a so",
+3
+]
+],
+"hbo:3509b": [
+[
+"dei",
+81
+],
+[
+"dia",
+58
+],
+[
+"deine",
+58
+],
+[
+"dein",
+54
+],
+[
+"di",
+50
+],
+[
+"da",
+50
+],
+[
+"du",
+11
+],
+[
+"d",
+5
+]
+],
+"hbo:3509c": [
+[
+"dia",
+4
+],
+[
+"dein",
+3
+],
+[
+"di",
+3
+],
+[
+"deina",
+3
+],
+[
+"da",
+2
+],
+[
+"dei",
+2
+],
+[
+"deine",
+1
+],
+[
+"hosd",
+1
+]
+],
+"hbo:3509d": [
+[
+"wäu",
+1
+]
+],
+"hbo:3509e": [
+[
+"dein",
+1
+],
+[
+"deina",
+1
+]
+],
+"hbo:3513": [
+[
+"schweara wean",
+1
+],
+[
+"is hoat bliim",
+1
+],
+[
+"hoed in ean",
+1
+],
+[
+"hefticha wuan",
+1
+],
+[
+"schweas aufglegd",
+1
+],
+[
+"ean bringa",
+1
+]
+],
+"hbo:3515": [
+[
+"schweare",
+2
+],
+[
+"schweas",
+1
+],
+[
+"haufm",
+1
+],
+[
+"schwaa",
+1
+],
+[
+"fü",
+1
+],
+[
+"dike",
+1
+]
+],
+"hbo:3517": [
+[
+"schwaa",
+1
+]
+],
+"hbo:3519": [
+[
+"bracht",
+5
+]
+],
+"hbo:3532": [
+[
+"schof",
+1
+],
+[
+"lampln",
+1
+]
+],
+"hbo:3533": [
+[
+"mochz untadan",
+1
+]
+],
+"hbo:3536": [
+[
+"ofm",
+1
+],
+[
+"feiaofm",
+1
+]
+],
+"hbo:3537": [
+[
+"kriagln",
+5
+],
+[
+"kruag",
+4
+]
+],
+"hbo:3541": [
+[
+"so",
+7
+],
+[
+"a so",
+6
+],
+[
+"ume",
+1
+],
+[
+"noch seitn",
+1
+],
+[
+"seitn",
+1
+],
+[
+"des",
+1
+]
+],
+"hbo:3543": [
+[
+"schwoch woan",
+1
+]
+],
+"hbo:3548": [
+[
+"pfoffm",
+9
+],
+[
+"pfoff",
+4
+]
+],
+"hbo:3556": [
+[
+"schdean",
+4
+]
+],
+"hbo:3557": [
+[
+"essn gibd",
+1
+]
+],
+"hbo:3559": [
+[
+"moch fesd",
+2
+],
+[
+"fesd bschlossn",
+1
+],
+[
+"heagrichdn",
+1
+],
+[
+"fesd",
+1
+],
+[
+"fesd schdee",
+1
+],
+[
+"hod ghengd",
+1
+],
+[
+"fesdmochd",
+1
+]
+],
+"hbo:3563": [
+[
+"glasi",
+1
+]
+],
+"hbo:3566": [
+[
+"kyrus",
+4
+]
+],
+"hbo:3575a": [
+[
+"kuta",
+1
+]
+],
+"hbo:3581": [
+[
+"kroft",
+1
+]
+],
+"hbo:3588": [
+[
+"wäu",
+117
+],
+[
+"das",
+50
+],
+[
+"waun",
+8
+],
+[
+"owa",
+5
+],
+[
+"wia",
+4
+],
+[
+"naa",
+4
+],
+[
+"nua",
+4
+],
+[
+"sondan",
+3
+]
+],
+"hbo:3591": [
+[
+"wuafschbiass",
+1
+]
+],
+"hbo:3595": [
+[
+"woschbekn",
+1
+]
+],
+"hbo:3602": [
+[
+"a so",
+1
+]
+],
+"hbo:3605": [
+[
+"ole",
+131
+],
+[
+"gaunze",
+54
+],
+[
+"oes",
+45
+],
+[
+"gaunzn",
+40
+],
+[
+"gaunz",
+15
+],
+[
+"jedn",
+7
+],
+[
+"ka",
+4
+],
+[
+"jeda",
+4
+]
+],
+"hbo:3612": [
+[
+"kaleb",
+3
+]
+],
+"hbo:3615": [
+[
+"hod featich ghobd",
+2
+],
+[
+"lea",
+2
+],
+[
+"san featich wuan",
+1
+],
+[
+"soesd featich mochn",
+1
+],
+[
+"ausgaungan is",
+1
+],
+[
+"wiad zgrund richdn",
+1
+],
+[
+"woan aus",
+1
+],
+[
+"ausgredt",
+1
+]
+],
+"hbo:3617": [
+[
+"gaunz",
+1
+]
+],
+"hbo:3627": [
+[
+"sochn",
+6
+],
+[
+"woffndroga",
+2
+],
+[
+"wofm",
+1
+],
+[
+"sakln",
+1
+],
+[
+"daschn",
+1
+]
+],
+"hbo:3641b": [
+[
+"eich",
+71
+],
+[
+"eichare",
+20
+],
+[
+"eichan",
+7
+],
+[
+"eicha",
+5
+],
+[
+"s",
+3
+],
+[
+"es",
+2
+],
+[
+"eanare",
+1
+],
+[
+"briada",
+1
+]
+],
+"hbo:3644": [
+[
+"wia",
+3
+],
+[
+"so wia",
+1
+],
+[
+"a",
+1
+],
+[
+"so",
+1
+]
+],
+"hbo:3651": [
+[
+"so",
+13
+],
+[
+"a so",
+11
+],
+[
+"drum",
+2
+],
+[
+"nocha",
+2
+],
+[
+"des so",
+1
+],
+[
+"eam",
+1
+],
+[
+"desto mea",
+1
+],
+[
+"desto",
+1
+]
+],
+"hbo:3651a": [
+[
+"aaschdendiche",
+1
+],
+[
+"aaschdendich",
+1
+]
+],
+"hbo:3653": [
+[
+"gschdö",
+1
+]
+],
+"hbo:3653a": [
+[
+"aumt",
+1
+]
+],
+"hbo:3654": [
+[
+"gösn",
+2
+]
+],
+"hbo:3654b": [
+[
+"gösn",
+1
+]
+],
+"hbo:3667": [
+[
+"kanaan",
+12
+]
+],
+"hbo:3669": [
+[
+"kanaanita",
+5
+]
+],
+"hbo:3671": [
+[
+"fligln",
+1
+]
+],
+"hbo:3678": [
+[
+"dron",
+7
+]
+],
+"hbo:3680": [
+[
+"haum zuadekd",
+2
+],
+[
+"hod zuadekd",
+2
+],
+[
+"woan zuadekd",
+1
+],
+[
+"zuadekn",
+1
+]
+],
+"hbo:3699": [
+[
+"griang",
+1
+]
+],
+"hbo:3701": [
+[
+"göd",
+5
+],
+[
+"süwa",
+3
+],
+[
+"um göd",
+1
+],
+[
+"süwalinge",
+1
+],
+[
+"süwanan",
+1
+]
+],
+"hbo:3707": [
+[
+"haum zuanich gmochd",
+1
+],
+[
+"zuanich gmochd",
+1
+]
+],
+"hbo:3709": [
+[
+"haund",
+2
+]
+],
+"hbo:3713a": [
+[
+"reif",
+1
+]
+],
+"hbo:3716": [
+[
+"kefira",
+1
+]
+],
+"hbo:3722": [
+[
+"schmia ei",
+1
+]
+],
+"hbo:3724a": [
+[
+"pech",
+1
+]
+],
+"hbo:3727": [
+[
+"gnodnschdui",
+1
+]
+],
+"hbo:3742": [
+[
+"cherubim",
+1
+]
+],
+"hbo:3760a": [
+[
+"karmel",
+1
+]
+],
+"hbo:3767": [
+[
+"haxn",
+1
+]
+],
+"hbo:3772": [
+[
+"hod gmochd",
+4
+],
+[
+"moch",
+4
+],
+[
+"gmochd",
+3
+],
+[
+"wiad ausradiad",
+1
+],
+[
+"mochd",
+1
+],
+[
+"aufghead",
+1
+],
+[
+"mochz",
+1
+],
+[
+"gäd aus",
+1
+]
+],
+"hbo:3778": [
+[
+"chaldäa",
+1
+]
+],
+"hbo:3789": [
+[
+"gschriem",
+2
+],
+[
+"schreib",
+2
+],
+[
+"schdäd",
+2
+],
+[
+"hod gschriem",
+1
+]
+],
+"hbo:3794": [
+[
+"zypern",
+1
+]
+],
+"hbo:3801": [
+[
+"gwaund",
+7
+],
+[
+"gwanda",
+1
+],
+[
+"des gwaund",
+1
+]
+],
+"hbo:3807a": [
+[
+"fia",
+75
+],
+[
+"fua",
+66
+],
+[
+"damid",
+44
+],
+[
+"zu",
+43
+],
+[
+"in",
+31
+],
+[
+"zan",
+28
+],
+[
+"eam",
+24
+],
+[
+"mid",
+22
+]
+],
+"hbo:3807b": [
+[
+"damid",
+1
+]
+],
+"hbo:3807z": [
+[
+"s",
+1
+]
+],
+"hbo:3808": [
+[
+"ned",
+121
+],
+[
+"ka",
+21
+],
+[
+"nia",
+13
+],
+[
+"nimma",
+9
+],
+[
+"nix",
+9
+],
+[
+"kane",
+6
+],
+[
+"kana",
+6
+],
+[
+"kan",
+3
+]
+],
+"hbo:3812": [
+[
+"lea",
+1
+]
+],
+"hbo:3816": [
+[
+"leid",
+2
+],
+[
+"foek",
+1
+],
+[
+"aundare",
+1
+]
+],
+"hbo:3820": [
+[
+"heaz",
+7
+],
+[
+"heazn",
+6
+],
+[
+"kenan",
+1
+],
+[
+"kobf",
+1
+]
+],
+"hbo:3824": [
+[
+"heaz",
+11
+]
+],
+"hbo:3827": [
+[
+"flaumm",
+1
+]
+],
+"hbo:3837": [
+[
+"laban",
+4
+]
+],
+"hbo:3843": [
+[
+"ziagln",
+1
+]
+],
+"hbo:3847": [
+[
+"hod auzogn",
+3
+],
+[
+"hod zogn",
+1
+],
+[
+"gwaund",
+1
+]
+],
+"hbo:3858": [
+[
+"feia",
+1
+]
+],
+"hbo:3863": [
+[
+"waan",
+2
+],
+[
+"waun nua",
+1
+]
+],
+"hbo:3865": [
+[
+"lud",
+1
+]
+],
+"hbo:3871": [
+[
+"dofln",
+8
+]
+],
+"hbo:3876": [
+[
+"lot",
+2
+]
+],
+"hbo:3878": [
+[
+"levi",
+2
+]
+],
+"hbo:3881": [
+[
+"levit",
+1
+],
+[
+"levitn",
+1
+]
+],
+"hbo:3885": [
+[
+"hod graunzd",
+2
+],
+[
+"graunzd",
+2
+],
+[
+"haum graunzd",
+2
+],
+[
+"raunzn",
+1
+]
+],
+"hbo:3885a": [
+[
+"hod nochd",
+1
+]
+],
+"hbo:3887a": [
+[
+"de wos pflanzn",
+1
+]
+],
+"hbo:3887c": [
+[
+"dolmetsch",
+1
+]
+],
+"hbo:3897": [
+[
+"aufgschlekkd",
+1
+]
+],
+"hbo:3898": [
+[
+"kempfd",
+4
+],
+[
+"kempfm",
+3
+],
+[
+"haum kempfd",
+1
+],
+[
+"kempfz",
+1
+]
+],
+"hbo:3899": [
+[
+"brod",
+13
+],
+[
+"essn",
+3
+],
+[
+"gerschtnbrod",
+1
+],
+[
+"bissl",
+1
+]
+],
+"hbo:3905": [
+[
+"untadrukn",
+1
+],
+[
+"untadrukd",
+1
+]
+],
+"hbo:3906": [
+[
+"wia",
+1
+]
+],
+"hbo:3910": [
+[
+"myrrhn",
+2
+]
+],
+"hbo:3915": [
+[
+"nochd",
+22
+],
+[
+"nächd",
+2
+],
+[
+"midanochd",
+2
+]
+],
+"hbo:3920": [
+[
+"eignuman",
+2
+],
+[
+"haum eignuman",
+1
+]
+],
+"hbo:3923": [
+[
+"lachisch",
+2
+]
+],
+"hbo:3925": [
+[
+"beibringd",
+1
+],
+[
+"beibringan",
+1
+]
+],
+"hbo:3931": [
+[
+"pflanzd",
+1
+]
+],
+"hbo:3938": [
+[
+"loss essn",
+1
+]
+],
+"hbo:3940": [
+[
+"fakln",
+2
+]
+],
+"hbo:3947": [
+[
+"hod gnuman",
+21
+],
+[
+"haum gnuman",
+9
+],
+[
+"hod gnuma",
+4
+],
+[
+"nim",
+3
+],
+[
+"nimm",
+2
+],
+[
+"hod gheirat",
+2
+],
+[
+"nimm au",
+2
+],
+[
+"soe nema",
+2
+]
+],
+"hbo:3950": [
+[
+"zaumsammln",
+2
+],
+[
+"sammlz zaum",
+1
+],
+[
+"haum zaumgsammld",
+1
+]
+],
+"hbo:3952": [
+[
+"gschlekkd",
+1
+]
+],
+"hbo:3956": [
+[
+"zung",
+1
+]
+],
+"hbo:3963a": [
+[
+"eana",
+120
+],
+[
+"s",
+76
+],
+[
+"eanare",
+49
+],
+[
+"eanan",
+18
+],
+[
+"si",
+4
+],
+[
+"de",
+4
+],
+[
+"eanar",
+4
+],
+[
+"eanara",
+2
+]
+],
+"hbo:3966": [
+[
+"uandlich",
+8
+],
+[
+"sea",
+6
+],
+[
+"gaunz",
+5
+],
+[
+"fuachdboa",
+2
+],
+[
+"uandlich fü",
+1
+],
+[
+"laud",
+1
+],
+[
+"fü",
+1
+],
+[
+"gaunz schiach",
+1
+]
+],
+"hbo:3967": [
+[
+"hundad",
+5
+],
+[
+"fiahundad",
+3
+],
+[
+"joa",
+2
+],
+[
+"ausgsuachde",
+2
+],
+[
+"dreihundad",
+1
+],
+[
+"hundadfuchzk",
+1
+],
+[
+"sexhundad",
+1
+],
+[
+"hundadfümfasiebzk",
+1
+]
+],
+"hbo:3972": [
+[
+"nix",
+2
+]
+],
+"hbo:3974": [
+[
+"liachd",
+4
+],
+[
+"liachta",
+3
+]
+],
+"hbo:3978": [
+[
+"essn",
+3
+]
+],
+"hbo:3979": [
+[
+"messa",
+2
+]
+],
+"hbo:3985": [
+[
+"hod ned lossn",
+1
+],
+[
+"hod ned woen",
+1
+]
+],
+"hbo:3986": [
+[
+"ned wüsd",
+1
+]
+],
+"hbo:3988": [
+[
+"ooglend",
+3
+]
+],
+"hbo:3999": [
+[
+"sindfluad",
+6
+]
+],
+"hbo:4013": [
+[
+"mauan",
+1
+]
+],
+"hbo:4024": [
+[
+"migdol",
+1
+]
+],
+"hbo:4026": [
+[
+"tuam",
+2
+]
+],
+"hbo:4033": [
+[
+"fremda",
+1
+]
+],
+"hbo:4042": [
+[
+"gem hod",
+1
+]
+],
+"hbo:4043": [
+[
+"schüd",
+1
+]
+],
+"hbo:4057": [
+[
+"aaschichd",
+31
+]
+],
+"hbo:4060": [
+[
+"uandlich grosse",
+1
+]
+],
+"hbo:4069": [
+[
+"wiaso",
+1
+],
+[
+"wos",
+1
+]
+],
+"hbo:4074": [
+[
+"meda",
+1
+]
+],
+"hbo:4080": [
+[
+"midian",
+7
+],
+[
+"midianita",
+4
+]
+],
+"hbo:4084": [
+[
+"midianitische",
+1
+]
+],
+"hbo:4100": [
+[
+"wos",
+25
+],
+[
+"wia",
+5
+],
+[
+"wiaso",
+4
+],
+[
+"wozu",
+1
+],
+[
+"los",
+1
+]
+],
+"hbo:4116": [
+[
+"wiad boed",
+1
+],
+[
+"gschwind",
+1
+],
+[
+"gaunz schnö",
+1
+]
+],
+"hbo:4118": [
+[
+"glei",
+1
+],
+[
+"gaunz schnö",
+1
+]
+],
+"hbo:4120": [
+[
+"schnö",
+1
+]
+],
+"hbo:4124": [
+[
+"moab",
+4
+],
+[
+"moabita",
+1
+]
+],
+"hbo:4127": [
+[
+"zidan",
+1
+]
+],
+"hbo:4135": [
+[
+"san bschnien wuan",
+2
+],
+[
+"bschnien wean",
+1
+],
+[
+"bschnien wuan is",
+1
+],
+[
+"hod bschnien",
+1
+]
+],
+"hbo:4136": [
+[
+"gegnüwa",
+1
+]
+],
+"hbo:4138": [
+[
+"fawaundtn",
+2
+]
+],
+"hbo:4148": [
+[
+"schdrof",
+1
+]
+],
+"hbo:4150": [
+[
+"treffm",
+3
+],
+[
+"feiadäg",
+1
+],
+[
+"zeid",
+1
+],
+[
+"dera zeid",
+1
+]
+],
+"hbo:4155": [
+[
+"finsta",
+1
+]
+],
+"hbo:4159": [
+[
+"wunda",
+3
+]
+],
+"hbo:4164": [
+[
+"nod",
+1
+]
+],
+"hbo:4170": [
+[
+"schlinga",
+1
+]
+],
+"hbo:4172": [
+[
+"zan fiachdn",
+1
+]
+],
+"hbo:4174": [
+[
+"weg",
+1
+]
+],
+"hbo:4175": [
+[
+"schitzn",
+1
+]
+],
+"hbo:4176": [
+[
+"more",
+1
+]
+],
+"hbo:4179": [
+[
+"morija",
+1
+]
+],
+"hbo:4185": [
+[
+"is weggaungan",
+1
+],
+[
+"san weggaungan",
+1
+]
+],
+"hbo:4186": [
+[
+"wo gwohnd",
+1
+],
+[
+"laung",
+1
+],
+[
+"zu",
+1
+]
+],
+"hbo:4191": [
+[
+"is gschdoam",
+12
+],
+[
+"schdeam",
+9
+],
+[
+"gschdoam",
+5
+],
+[
+"schdeab",
+3
+],
+[
+"schdiab",
+2
+],
+[
+"dod",
+2
+],
+[
+"dood",
+2
+],
+[
+"miassz schdeam",
+1
+]
+],
+"hbo:4194": [
+[
+"dod",
+2
+],
+[
+"schdiabd",
+1
+],
+[
+"schdeab",
+1
+],
+[
+"gschdoam",
+1
+]
+],
+"hbo:4196": [
+[
+"opfadisch",
+19
+]
+],
+"hbo:4201": [
+[
+"diapfostn",
+1
+]
+],
+"hbo:4210": [
+[
+"psalm",
+1
+]
+],
+"hbo:4229": [
+[
+"schdreich aus",
+2
+],
+[
+"wia ausradian",
+1
+],
+[
+"radia aus",
+1
+],
+[
+"hod ausradiad",
+1
+],
+[
+"san ausradiad wuan",
+1
+]
+],
+"hbo:4236": [
+[
+"xichd",
+1
+]
+],
+"hbo:4241": [
+[
+"leem rettn",
+1
+],
+[
+"leem",
+1
+]
+],
+"hbo:4246": [
+[
+"danzn",
+3
+]
+],
+"hbo:4264": [
+[
+"loga",
+20
+],
+[
+"soedodn",
+1
+],
+[
+"kriagsfoek",
+1
+],
+[
+"leid",
+1
+]
+],
+"hbo:4266": [
+[
+"mahanajim",
+1
+]
+],
+"hbo:4279": [
+[
+"muang",
+2
+]
+],
+"hbo:4283": [
+[
+"nexdn dog",
+2
+],
+[
+"frua drauf",
+1
+]
+],
+"hbo:4284": [
+[
+"ausdenkn",
+1
+]
+],
+"hbo:4294": [
+[
+"schdekn",
+11
+],
+[
+"schdaum",
+1
+]
+],
+"hbo:4296": [
+[
+"bed",
+1
+]
+],
+"hbo:4303": [
+[
+"guads essn",
+1
+]
+],
+"hbo:4305": [
+[
+"reng lossn ghobd hod",
+1
+],
+[
+"lossd reng",
+1
+],
+[
+"hod rengan lossn",
+1
+],
+[
+"loss owafoen reng",
+1
+]
+],
+"hbo:4306": [
+[
+"reng",
+2
+]
+],
+"hbo:4307": [
+[
+"wochn",
+1
+]
+],
+"hbo:4310": [
+[
+"wea",
+8
+],
+[
+"waan",
+1
+],
+[
+"wem",
+1
+],
+[
+"wos",
+1
+]
+],
+"hbo:4315": [
+[
+"bestn",
+1
+]
+],
+"hbo:4325": [
+[
+"wossa",
+56
+],
+[
+"wossaschlauch",
+1
+],
+[
+"s wossa",
+1
+],
+[
+"bäch",
+1
+],
+[
+"wossadiar",
+1
+],
+[
+"wossagrobm",
+1
+]
+],
+"hbo:4327": [
+[
+"oat",
+10
+]
+],
+"hbo:4341": [
+[
+"midmochn",
+1
+],
+[
+"schmeazzn",
+1
+]
+],
+"hbo:4345": [
+[
+"gida",
+1
+]
+],
+"hbo:4347": [
+[
+"gschlong",
+1
+]
+],
+"hbo:4372": [
+[
+"doch",
+1
+],
+[
+"dekn",
+1
+]
+],
+"hbo:4373": [
+[
+"zoe",
+1
+]
+],
+"hbo:4376": [
+[
+"hod fakaufd",
+2
+],
+[
+"fakaufd hobz",
+2
+],
+[
+"fakauf",
+1
+],
+[
+"fakauf ma",
+1
+],
+[
+"haum fakaufd",
+1
+]
+],
+"hbo:4385": [
+[
+"aufschreim",
+1
+]
+],
+"hbo:4390": [
+[
+"mochz foe",
+3
+],
+[
+"füüz",
+2
+],
+[
+"is foe",
+1
+],
+[
+"hod gfüd",
+1
+],
+[
+"kuma is",
+1
+],
+[
+"moch featich",
+1
+],
+[
+"hod featich gmochd",
+1
+],
+[
+"foe woa",
+1
+]
+],
+"hbo:4392": [
+[
+"foen",
+1
+],
+[
+"foe",
+1
+]
+],
+"hbo:4393": [
+[
+"gaunze",
+1
+],
+[
+"foe",
+1
+]
+],
+"hbo:4397": [
+[
+"engl",
+9
+],
+[
+"botn",
+6
+],
+[
+"engln",
+1
+],
+[
+"bodn",
+1
+]
+],
+"hbo:4399": [
+[
+"oawad",
+7
+]
+],
+"hbo:4410": [
+[
+"kenigreich",
+2
+]
+],
+"hbo:4411": [
+[
+"iwanochdn",
+1
+]
+],
+"hbo:4417": [
+[
+"soezsää",
+1
+]
+],
+"hbo:4421": [
+[
+"kriagsleid",
+2
+],
+[
+"griag",
+1
+],
+[
+"kriag",
+1
+],
+[
+"kriagsgschrei",
+1
+],
+[
+"kriagsfoek",
+1
+],
+[
+"kaumpf",
+1
+]
+],
+"hbo:4422": [
+[
+"ausakuma",
+1
+]
+],
+"hbo:4427": [
+[
+"kenich",
+2
+],
+[
+"regiad",
+2
+],
+[
+"kenich wean",
+1
+],
+[
+"regian",
+1
+],
+[
+"hod regiad",
+1
+],
+[
+"kenich gmochd",
+1
+],
+[
+"kenich wuan",
+1
+],
+[
+"kenich woa",
+1
+]
+],
+"hbo:4428": [
+[
+"kenich",
+57
+],
+[
+"kenige",
+12
+],
+[
+"palast",
+1
+]
+],
+"hbo:4430": [
+[
+"kenich",
+1
+]
+],
+"hbo:4435": [
+[
+"milka",
+1
+]
+],
+"hbo:4438": [
+[
+"reich",
+1
+]
+],
+"hbo:4441a": [
+[
+"malkija",
+1
+]
+],
+"hbo:4442": [
+[
+"melchisedek",
+1
+]
+],
+"hbo:4444": [
+[
+"malkischua",
+1
+]
+],
+"hbo:4467": [
+[
+"kenigreich",
+6
+],
+[
+"kenigreiche",
+2
+],
+[
+"reich",
+1
+]
+],
+"hbo:4475": [
+[
+"iwa regiad",
+2
+]
+],
+"hbo:4478a": [
+[
+"wos",
+1
+]
+],
+"hbo:4480": [
+[
+"fo",
+100
+],
+[
+"aus",
+88
+],
+[
+"fon",
+28
+],
+[
+"fua",
+18
+],
+[
+"weng",
+9
+],
+[
+"wia",
+8
+],
+[
+"oes",
+7
+],
+[
+"dafo",
+6
+]
+],
+"hbo:4481": [
+[
+"fon",
+1
+]
+],
+"hbo:4494": [
+[
+"bladz hiisezzn",
+1
+]
+],
+"hbo:4496": [
+[
+"rasdbladz",
+1
+],
+[
+"ruichn",
+1
+]
+],
+"hbo:4501": [
+[
+"leichda",
+1
+]
+],
+"hbo:4503": [
+[
+"gschenk",
+4
+],
+[
+"omdopfa",
+2
+]
+],
+"hbo:4513": [
+[
+"kane gibd",
+1
+]
+],
+"hbo:4519": [
+[
+"manasse",
+2
+]
+],
+"hbo:4522": [
+[
+"zwaungsoawad",
+2
+]
+],
+"hbo:4539": [
+[
+"zuadekd",
+1
+],
+[
+"fuahaung",
+1
+]
+],
+"hbo:4541": [
+[
+"gossns",
+2
+]
+],
+"hbo:4543": [
+[
+"fuarät",
+1
+]
+],
+"hbo:4550": [
+[
+"logabladz logabladz",
+2
+]
+],
+"hbo:4554": [
+[
+"fuada",
+1
+]
+],
+"hbo:4557": [
+[
+"zöön",
+1
+],
+[
+"kobf",
+1
+],
+[
+"fü",
+1
+],
+[
+"zön",
+1
+]
+],
+"hbo:4564": [
+[
+"wegdraad",
+1
+]
+],
+"hbo:4570a": [
+[
+"weg",
+1
+]
+],
+"hbo:4578": [
+[
+"leib",
+2
+],
+[
+"dia",
+1
+]
+],
+"hbo:4580": [
+[
+"brod",
+1
+]
+],
+"hbo:4583": [
+[
+"wohnung",
+1
+]
+],
+"hbo:4591": [
+[
+"glan",
+1
+],
+[
+"weniga",
+1
+]
+],
+"hbo:4592": [
+[
+"bisl",
+3
+],
+[
+"laung",
+1
+],
+[
+"wenich",
+1
+]
+],
+"hbo:4601": [
+[
+"maacha",
+1
+]
+],
+"hbo:4605": [
+[
+"au",
+2
+],
+[
+"owa",
+1
+],
+[
+"hoch",
+1
+],
+[
+"auf",
+1
+],
+[
+"oom",
+1
+],
+[
+"obm",
+1
+]
+],
+"hbo:4608": [
+[
+"aufe",
+1
+]
+],
+"hbo:4609": [
+[
+"weg",
+1
+]
+],
+"hbo:4611": [
+[
+"gwohnheitn",
+1
+]
+],
+"hbo:4616": [
+[
+"damid",
+7
+],
+[
+"weng",
+4
+],
+[
+"a so",
+1
+],
+[
+"und",
+1
+]
+],
+"hbo:4634": [
+[
+"kriagsleid",
+1
+],
+[
+"d schlochtreih",
+1
+]
+],
+"hbo:4639": [
+[
+"oawad",
+1
+],
+[
+"duad",
+1
+]
+],
+"hbo:4643": [
+[
+"zehntn",
+1
+]
+],
+"hbo:4656": [
+[
+"grauslichs büd",
+1
+],
+[
+"büd",
+1
+]
+],
+"hbo:4671": [
+[
+"schbrei",
+1
+]
+],
+"hbo:4672": [
+[
+"hod gfundn",
+5
+],
+[
+"haum gfundn",
+1
+],
+[
+"gfundn hob",
+1
+],
+[
+"hom gfundn",
+1
+],
+[
+"kumad",
+1
+],
+[
+"hosd gfundn",
+1
+],
+[
+"gfundn",
+1
+],
+[
+"find",
+1
+]
+],
+"hbo:4680": [
+[
+"hod aussegwundn",
+1
+]
+],
+"hbo:4682": [
+[
+"brod germ",
+1
+]
+],
+"hbo:4687": [
+[
+"gebode",
+7
+],
+[
+"gebood",
+1
+]
+],
+"hbo:4696": [
+[
+"schdian",
+2
+]
+],
+"hbo:4700": [
+[
+"zimbln",
+1
+]
+],
+"hbo:4713": [
+[
+"ägypta",
+4
+],
+[
+"ägyptn",
+3
+],
+[
+"ägyptischn",
+1
+]
+],
+"hbo:4714": [
+[
+"ägyptn",
+95
+],
+[
+"ägypta",
+29
+]
+],
+"hbo:4719": [
+[
+"makkeda",
+1
+]
+],
+"hbo:4720": [
+[
+"häuligdum",
+1
+]
+],
+"hbo:4723a": [
+[
+"wos zaumgrunna is",
+1
+]
+],
+"hbo:4725": [
+[
+"fleck",
+8
+],
+[
+"duat",
+1
+],
+[
+"duathii",
+1
+],
+[
+"ham",
+1
+],
+[
+"oat",
+1
+]
+],
+"hbo:4731": [
+[
+"schdekn",
+1
+]
+],
+"hbo:4735": [
+[
+"fiech",
+7
+],
+[
+"oes",
+1
+]
+],
+"hbo:4736": [
+[
+"kaufd ghobd hod",
+1
+]
+],
+"hbo:4751": [
+[
+"bitta",
+1
+]
+],
+"hbo:4758": [
+[
+"aunschaun",
+1
+],
+[
+"bua",
+1
+],
+[
+"wunda",
+1
+],
+[
+"schee",
+1
+]
+],
+"hbo:4766": [
+[
+"imma grässa",
+1
+]
+],
+"hbo:4775": [
+[
+"lenz auf",
+1
+],
+[
+"aufglend",
+1
+]
+],
+"hbo:4784": [
+[
+"geng aufglend",
+1
+]
+],
+"hbo:4792": [
+[
+"merom",
+1
+]
+],
+"hbo:4808": [
+[
+"gschdridn",
+1
+]
+],
+"hbo:4809": [
+[
+"meriba",
+1
+]
+],
+"hbo:4813": [
+[
+"mirjam",
+2
+]
+],
+"hbo:4818": [
+[
+"wogn",
+3
+],
+[
+"wägn",
+2
+]
+],
+"hbo:4820": [
+[
+"lisd",
+2
+]
+],
+"hbo:4832": [
+[
+"mochn",
+1
+]
+],
+"hbo:4843": [
+[
+"haum bitta gmochd",
+1
+]
+],
+"hbo:4844": [
+[
+"bittare kreida",
+1
+]
+],
+"hbo:4853a": [
+[
+"schbruch",
+1
+]
+],
+"hbo:4863": [
+[
+"daagschissln",
+1
+]
+],
+"hbo:4871": [
+[
+"aussazogn hob",
+1
+]
+],
+"hbo:4872": [
+[
+"moses",
+111
+],
+[
+"moses moses",
+1
+],
+[
+"eam",
+1
+]
+],
+"hbo:4886": [
+[
+"gsoebd",
+2
+],
+[
+"soeb",
+1
+],
+[
+"hod gsoebd",
+1
+],
+[
+"haum gsoebd",
+1
+]
+],
+"hbo:4888": [
+[
+"saibm",
+1
+]
+],
+"hbo:4889": [
+[
+"umbringa",
+1
+]
+],
+"hbo:4900": [
+[
+"haum aussezogn",
+1
+]
+],
+"hbo:4904": [
+[
+"schlofzimma",
+1
+],
+[
+"bed",
+1
+]
+],
+"hbo:4908": [
+[
+"zöd",
+5
+]
+],
+"hbo:4910": [
+[
+"regian",
+4
+],
+[
+"wiad s sogn hom",
+1
+],
+[
+"sogn ghobd hod",
+1
+],
+[
+"sogn hom",
+1
+],
+[
+"owan",
+1
+],
+[
+"regia",
+1
+]
+],
+"hbo:4924b": [
+[
+"fettn",
+1
+]
+],
+"hbo:4929": [
+[
+"heefm",
+2
+],
+[
+"eigschberd",
+1
+]
+],
+"hbo:4931": [
+[
+"aufhebm",
+1
+],
+[
+"aufdrogn",
+1
+]
+],
+"hbo:4932": [
+[
+"zweitn",
+1
+],
+[
+"dopplde",
+1
+],
+[
+"doppet",
+1
+]
+],
+"hbo:4938a": [
+[
+"schdob",
+1
+]
+],
+"hbo:4940": [
+[
+"oatn",
+1
+],
+[
+"gschlechda",
+1
+],
+[
+"fawaundtschofd",
+1
+]
+],
+"hbo:4941": [
+[
+"rechdsschbrich",
+3
+],
+[
+"grechd",
+2
+],
+[
+"rechdsschbruch",
+1
+],
+[
+"wia",
+1
+],
+[
+"brauch",
+1
+],
+[
+"gricht",
+1
+]
+],
+"hbo:4943": [
+[
+"eabd",
+1
+]
+],
+"hbo:4945": [
+[
+"mundschenk",
+1
+]
+],
+"hbo:4947": [
+[
+"diasturz",
+1
+]
+],
+"hbo:4948": [
+[
+"gwogn",
+1
+]
+],
+"hbo:4951": [
+[
+"heaschofd",
+2
+]
+],
+"hbo:4959": [
+[
+"hod augrifm",
+1
+],
+[
+"greifm",
+1
+]
+],
+"hbo:4960": [
+[
+"fesd",
+1
+]
+],
+"hbo:4970": [
+[
+"wia",
+1
+],
+[
+"wia laung",
+1
+]
+],
+"hbo:4975": [
+[
+"hüfdn",
+1
+],
+[
+"giatl",
+1
+]
+],
+"hbo:4993b": [
+[
+"laung",
+2
+],
+[
+"schdeam weaz",
+1
+],
+[
+"kenan",
+1
+],
+[
+"leem",
+1
+],
+[
+"mea",
+1
+],
+[
+"schdü",
+1
+],
+[
+"schdreidz",
+1
+],
+[
+"schdöz",
+1
+]
+],
+"hbo:4994": [
+[
+"doch",
+9
+],
+[
+"bitschee",
+6
+],
+[
+"jezd",
+5
+],
+[
+"hoed",
+2
+],
+[
+"jo",
+1
+],
+[
+"bitte",
+1
+],
+[
+"wiaklich",
+1
+],
+[
+"do bitschee",
+1
+]
+],
+"hbo:4995": [
+[
+"roh",
+1
+]
+],
+"hbo:4997": [
+[
+"weifassln",
+1
+]
+],
+"hbo:4999": [
+[
+"wiesn",
+1
+]
+],
+"hbo:5002": [
+[
+"sogd",
+6
+]
+],
+"hbo:5003": [
+[
+"soesd owehaun",
+1
+]
+],
+"hbo:5006": [
+[
+"schaud owe",
+1
+],
+[
+"owe gschaud",
+1
+]
+],
+"hbo:5009": [
+[
+"schdeena",
+3
+]
+],
+"hbo:5012": [
+[
+"dau",
+1
+]
+],
+"hbo:5015b": [
+[
+"nebo",
+1
+]
+],
+"hbo:5018": [
+[
+"nebusaradan",
+1
+]
+],
+"hbo:5019": [
+[
+"nebukadnezzar",
+1
+]
+],
+"hbo:5027": [
+[
+"schau",
+1
+],
+[
+"auzschaun",
+1
+]
+],
+"hbo:5028": [
+[
+"nebat",
+1
+]
+],
+"hbo:5030": [
+[
+"brofätn",
+7
+],
+[
+"brofät",
+5
+]
+],
+"hbo:5031": [
+[
+"brofätin",
+1
+]
+],
+"hbo:5034": [
+[
+"wean wööch",
+1
+]
+],
+"hbo:5045": [
+[
+"negev",
+1
+]
+],
+"hbo:5046": [
+[
+"hod xogd",
+1
+],
+[
+"hod dazöd",
+1
+],
+[
+"eakläan",
+1
+],
+[
+"hod zaagd",
+1
+],
+[
+"haum dazööd",
+1
+],
+[
+"dazööd hod",
+1
+],
+[
+"sog",
+1
+],
+[
+"fadrodsd",
+1
+]
+],
+"hbo:5048": [
+[
+"gegniwa",
+2
+],
+[
+"fua",
+2
+],
+[
+"zu bassd",
+1
+],
+[
+"gengiwa",
+1
+],
+[
+"grod fiari",
+1
+],
+[
+"fua aung",
+1
+]
+],
+"hbo:5050": [
+[
+"is aufgaungan",
+1
+]
+],
+"hbo:5057": [
+[
+"fiaschdn",
+1
+],
+[
+"fiaschd",
+1
+]
+],
+"hbo:5060": [
+[
+"deafz aunrian",
+1
+]
+],
+"hbo:5061": [
+[
+"plog",
+1
+]
+],
+"hbo:5062": [
+[
+"schlog",
+1
+],
+[
+"daschloong hod",
+1
+],
+[
+"schlong",
+1
+]
+],
+"hbo:5063": [
+[
+"plog",
+1
+]
+],
+"hbo:5065": [
+[
+"antreiba",
+2
+]
+],
+"hbo:5066": [
+[
+"hiigaungan",
+2
+],
+[
+"is hiigaungan",
+1
+],
+[
+"is zuwe gaungan",
+1
+],
+[
+"kumz zuwe",
+1
+],
+[
+"san zuwegaungan",
+1
+],
+[
+"brochd",
+1
+],
+[
+"san hiikuma",
+1
+]
+],
+"hbo:5067": [
+[
+"haufm",
+1
+]
+],
+"hbo:5068": [
+[
+"sogd",
+1
+]
+],
+"hbo:5070": [
+[
+"nadab",
+1
+]
+],
+"hbo:5071": [
+[
+"freiwüliche opfa",
+1
+]
+],
+"hbo:5080": [
+[
+"wegziang lossd",
+1
+]
+],
+"hbo:5086": [
+[
+"fuatbloosd",
+1
+]
+],
+"hbo:5089a": [
+[
+"s",
+4
+],
+[
+"ia",
+3
+],
+[
+"eam",
+2
+],
+[
+"as",
+1
+]
+],
+"hbo:5090": [
+[
+"hod driem",
+1
+],
+[
+"hod gfiad",
+1
+],
+[
+"hod blosn lossn",
+1
+],
+[
+"san weidakuma",
+1
+]
+],
+"hbo:5095": [
+[
+"fiad",
+1
+]
+],
+"hbo:5104": [
+[
+"fluss",
+3
+],
+[
+"euphrat",
+2
+],
+[
+"grenzbach",
+1
+]
+],
+"hbo:5105a": [
+[
+"uns",
+59
+],
+[
+"unsare",
+13
+],
+[
+"unsan",
+6
+],
+[
+"mia",
+6
+],
+[
+"ma",
+6
+],
+[
+"unsa",
+4
+],
+[
+"unsara",
+2
+],
+[
+"unsa aagns",
+1
+]
+],
+"hbo:5105b": [
+[
+"dafo",
+7
+],
+[
+"s",
+5
+],
+[
+"eam",
+4
+],
+[
+"n",
+2
+],
+[
+"a",
+2
+],
+[
+"de",
+2
+],
+[
+"draus",
+1
+],
+[
+"sogd",
+1
+]
+],
+"hbo:5115a": [
+[
+"preisn",
+1
+]
+],
+"hbo:5117": [
+[
+"rua geem",
+2
+],
+[
+"is hänga blim",
+1
+],
+[
+"haum si hiigsezzd",
+1
+],
+[
+"untabrochd",
+1
+],
+[
+"hod rua geem",
+1
+]
+],
+"hbo:5126": [
+[
+"nun",
+3
+]
+],
+"hbo:5127": [
+[
+"dafoogrennd",
+2
+],
+[
+"is davo",
+1
+],
+[
+"is davogrennd",
+1
+],
+[
+"weg",
+1
+],
+[
+"dafoo grend",
+1
+],
+[
+"faschdekd",
+1
+],
+[
+"is dafoogrennd",
+1
+]
+],
+"hbo:5128": [
+[
+"hod umadum ziang lossn",
+1
+]
+],
+"hbo:5141": [
+[
+"ringal",
+2
+],
+[
+"ringaln",
+1
+]
+],
+"hbo:5146": [
+[
+"noach",
+21
+]
+],
+"hbo:5148": [
+[
+"hod gfiad",
+1
+],
+[
+"hod gfüad",
+1
+],
+[
+"zaagd",
+1
+],
+[
+"fiad",
+1
+]
+],
+"hbo:5152": [
+[
+"nahor",
+2
+]
+],
+"hbo:5157": [
+[
+"wiasd eabschofd aufdäun",
+1
+]
+],
+"hbo:5158": [
+[
+"boch",
+2
+],
+[
+"bäch",
+1
+],
+[
+"doe",
+1
+]
+],
+"hbo:5159": [
+[
+"eabschofd",
+2
+]
+],
+"hbo:5162": [
+[
+"dreesdn",
+3
+],
+[
+"hod greid",
+1
+],
+[
+"mi reid",
+1
+],
+[
+"is dreesd wuan",
+1
+],
+[
+"aundas iwaleeng",
+1
+],
+[
+"laad dau",
+1
+]
+],
+"hbo:5168": [
+[
+"mia",
+2
+]
+],
+"hbo:5175": [
+[
+"schlaung",
+6
+]
+],
+"hbo:5178": [
+[
+"bronz",
+2
+],
+[
+"kedn bronz",
+1
+]
+],
+"hbo:5186": [
+[
+"schdrek aus",
+6
+],
+[
+"hod ausgschdrekd",
+6
+],
+[
+"ausschdrek",
+1
+],
+[
+"hiidraad",
+1
+]
+],
+"hbo:5188": [
+[
+"aunhenga",
+1
+]
+],
+"hbo:5193": [
+[
+"hod aunglegd",
+1
+]
+],
+"hbo:5204a": [
+[
+"mi",
+30
+],
+[
+"i",
+9
+],
+[
+"ma",
+7
+],
+[
+"mia",
+1
+]
+],
+"hbo:5207": [
+[
+"guadn",
+1
+],
+[
+"guada",
+1
+]
+],
+"hbo:5216": [
+[
+"lampn",
+1
+]
+],
+"hbo:5219": [
+[
+"gwiaz",
+2
+]
+],
+"hbo:5221": [
+[
+"hod daschloong",
+4
+],
+[
+"hod ghaud",
+3
+],
+[
+"schlog",
+3
+],
+[
+"umbringa",
+2
+],
+[
+"daschloong",
+2
+],
+[
+"daschlogd",
+1
+],
+[
+"haud",
+1
+],
+[
+"hod daschlong",
+1
+]
+],
+"hbo:5227": [
+[
+"fia",
+1
+],
+[
+"genau gegniwa",
+1
+]
+],
+"hbo:5230": [
+[
+"haum plän gschmiedt",
+1
+]
+],
+"hbo:5234": [
+[
+"hod dakend",
+4
+],
+[
+"schau",
+1
+],
+[
+"haum dakend",
+1
+]
+],
+"hbo:5234a": [
+[
+"hod so dau",
+1
+]
+],
+"hbo:5236": [
+[
+"fremdn",
+1
+]
+],
+"hbo:5237": [
+[
+"fremdn",
+1
+]
+],
+"hbo:5254": [
+[
+"hod auf d prob gschdöd",
+1
+],
+[
+"schdö auf prob",
+1
+],
+[
+"schdöz auf prob",
+1
+],
+[
+"auf prob gschdöd",
+1
+],
+[
+"auf prob schdöd",
+1
+]
+],
+"hbo:5265": [
+[
+"san weidazogn",
+6
+],
+[
+"weidazogn san",
+1
+],
+[
+"san aufbrochn",
+1
+],
+[
+"nochgruckd",
+1
+],
+[
+"weidagee",
+1
+],
+[
+"is weidazogn",
+1
+],
+[
+"is gaungan",
+1
+],
+[
+"aufbrochn",
+1
+]
+],
+"hbo:5271": [
+[
+"klaa",
+1
+]
+],
+"hbo:5273": [
+[
+"schee",
+1
+]
+],
+"hbo:5275": [
+[
+"schuach",
+2
+]
+],
+"hbo:5283": [
+[
+"naaman",
+2
+]
+],
+"hbo:5287": [
+[
+"hod einegschmissn",
+1
+]
+],
+"hbo:5288": [
+[
+"buam",
+10
+],
+[
+"bua",
+4
+],
+[
+"buaschn",
+2
+],
+[
+"in buam",
+1
+],
+[
+"junga",
+1
+],
+[
+"jungan",
+1
+]
+],
+"hbo:5291": [
+[
+"fraun",
+1
+],
+[
+"ma l",
+1
+]
+],
+"hbo:5301": [
+[
+"hod einebloosn",
+1
+]
+],
+"hbo:5307": [
+[
+"is gfoen",
+5
+],
+[
+"san gfoen",
+3
+],
+[
+"hod foen lossn",
+1
+],
+[
+"umkuman",
+1
+],
+[
+"wean liang bleim",
+1
+],
+[
+"weaz umkuman",
+1
+],
+[
+"griagd",
+1
+],
+[
+"is zaumgfoen",
+1
+]
+],
+"hbo:5310": [
+[
+"zaumghaud",
+1
+]
+],
+"hbo:5310a": [
+[
+"haum ausbroadd",
+1
+]
+],
+"hbo:5315": [
+[
+"wesn",
+6
+],
+[
+"söö",
+5
+],
+[
+"leid",
+2
+],
+[
+"leem",
+2
+],
+[
+"kobf",
+1
+]
+],
+"hbo:5321": [
+[
+"naftali",
+3
+]
+],
+"hbo:5324": [
+[
+"is schdee blim",
+1
+]
+],
+"hbo:5331": [
+[
+"fia imma",
+1
+]
+],
+"hbo:5337": [
+[
+"redd",
+1
+],
+[
+"rettn",
+1
+],
+[
+"gaunz goa",
+1
+],
+[
+"hosd grettd",
+1
+],
+[
+"hod faschond",
+1
+],
+[
+"haum ausgraubd",
+1
+],
+[
+"grettd",
+1
+]
+],
+"hbo:5347": [
+[
+"weiwal",
+3
+],
+[
+"frau",
+1
+]
+],
+"hbo:5352": [
+[
+"lossd ungschdrofd",
+1
+]
+],
+"hbo:5358": [
+[
+"grechd",
+1
+]
+],
+"hbo:5362a": [
+[
+"gäz umadum",
+1
+]
+],
+"hbo:5375": [
+[
+"drong",
+5
+],
+[
+"hod aufgschaud",
+3
+],
+[
+"haum aufgschaud",
+2
+],
+[
+"hoen",
+2
+],
+[
+"woffndroga",
+2
+],
+[
+"hod aufghom",
+1
+],
+[
+"hod aufgschrian",
+1
+],
+[
+"heb auf",
+1
+]
+],
+"hbo:5377": [
+[
+"hod eineglegd",
+1
+]
+],
+"hbo:5381": [
+[
+"haum eighoed",
+1
+]
+],
+"hbo:5387": [
+[
+"fiaschdn",
+3
+],
+[
+"fiaschd",
+1
+],
+[
+"d fiaschdn",
+1
+]
+],
+"hbo:5394": [
+[
+"ziag aus",
+1
+],
+[
+"aussejaukd",
+1
+]
+],
+"hbo:5397": [
+[
+"schnaufa",
+2
+]
+],
+"hbo:5401": [
+[
+"hod bussl gem",
+2
+],
+[
+"soen richdn",
+1
+],
+[
+"hod abusslt",
+1
+]
+],
+"hbo:5406": [
+[
+"briaf",
+1
+]
+],
+"hbo:5408": [
+[
+"schdikln haun",
+1
+],
+[
+"ghaud",
+1
+]
+],
+"hbo:5414": [
+[
+"gib",
+13
+],
+[
+"geem",
+13
+],
+[
+"hod gem",
+10
+],
+[
+"hod geem",
+8
+],
+[
+"gem",
+5
+],
+[
+"gibd",
+5
+],
+[
+"moch",
+4
+],
+[
+"hod eigschberd",
+2
+]
+],
+"hbo:5416": [
+[
+"natan",
+5
+]
+],
+"hbo:5422": [
+[
+"niidagrissn",
+1
+]
+],
+"hbo:5437": [
+[
+"san umadum",
+3
+],
+[
+"haum umadum aufgschdöd",
+1
+],
+[
+"hod weggdraad",
+1
+],
+[
+"hod umweg gfüad",
+1
+],
+[
+"gäz umadum",
+1
+],
+[
+"is auskuma",
+1
+],
+[
+"draad",
+1
+]
+],
+"hbo:5439": [
+[
+"rundumadum",
+8
+],
+[
+"umadum",
+1
+],
+[
+"rund",
+1
+],
+[
+"rund umadum",
+1
+]
+],
+"hbo:5442": [
+[
+"gschdaudad",
+1
+]
+],
+"hbo:5445": [
+[
+"drong",
+1
+]
+],
+"hbo:5450": [
+[
+"zwaungsoawad",
+2
+],
+[
+"plog",
+1
+]
+],
+"hbo:5459": [
+[
+"bsundas eigndum",
+1
+]
+],
+"hbo:5462": [
+[
+"hod zuagmochd",
+1
+],
+[
+"hod zuagschbead",
+1
+],
+[
+"hod eigschbead",
+1
+],
+[
+"zuagschbead",
+1
+],
+[
+"gaunz fesd",
+1
+]
+],
+"hbo:5470": [
+[
+"heefm",
+2
+]
+],
+"hbo:5483": [
+[
+"ross",
+5
+]
+],
+"hbo:5488": [
+[
+"schüüf",
+2
+],
+[
+"rodn",
+1
+]
+],
+"hbo:5493": [
+[
+"weggraamd",
+2
+],
+[
+"hod weggnuma",
+1
+],
+[
+"hod oozogn",
+1
+],
+[
+"gee hii",
+1
+],
+[
+"hiigaungan",
+1
+],
+[
+"hod wakln lossn",
+1
+],
+[
+"san oogaungan",
+1
+],
+[
+"weg",
+1
+]
+],
+"hbo:5503": [
+[
+"händla",
+2
+]
+],
+"hbo:5512a": [
+[
+"sin",
+2
+]
+],
+"hbo:5514": [
+[
+"sinai",
+8
+]
+],
+"hbo:5518": [
+[
+"fleischdepf",
+1
+]
+],
+"hbo:5523": [
+[
+"sukkot",
+1
+]
+],
+"hbo:5545": [
+[
+"beegl",
+1
+],
+[
+"hob beegld",
+1
+],
+[
+"beegln",
+1
+]
+],
+"hbo:5553": [
+[
+"fösn",
+3
+]
+],
+"hbo:5561": [
+[
+"guad riachade",
+1
+]
+],
+"hbo:5564": [
+[
+"soe lenga",
+1
+]
+],
+"hbo:5572": [
+[
+"doanschdaun",
+5
+]
+],
+"hbo:5582": [
+[
+"hoed",
+1
+]
+],
+"hbo:5587": [
+[
+"seitn",
+1
+]
+],
+"hbo:5602": [
+[
+"schissl",
+1
+]
+],
+"hbo:5608": [
+[
+"haum dazööd",
+2
+],
+[
+"zöö",
+1
+],
+[
+"zöön kau",
+1
+],
+[
+"hod dazöd",
+1
+],
+[
+"hod dazööd",
+1
+],
+[
+"zöön",
+1
+],
+[
+"dazööd",
+1
+]
+],
+"hbo:5608a": [
+[
+"biwegneissa auskend",
+1
+],
+[
+"biwegneissa",
+1
+]
+],
+"hbo:5612": [
+[
+"buach",
+4
+],
+[
+"gsezzbuach",
+1
+]
+],
+"hbo:5617": [
+[
+"sefarwajim",
+1
+]
+],
+"hbo:5619": [
+[
+"bringan schdaana um",
+1
+]
+],
+"hbo:5631": [
+[
+"hofbeamta",
+1
+]
+],
+"hbo:5641": [
+[
+"hod zuadekd",
+1
+]
+],
+"hbo:5647": [
+[
+"dina",
+6
+],
+[
+"diand",
+5
+],
+[
+"dianz",
+3
+],
+[
+"oawadn",
+3
+],
+[
+"aunbaud",
+2
+],
+[
+"wiad diena",
+1
+],
+[
+"soen diena",
+1
+],
+[
+"oawad fia",
+1
+]
+],
+"hbo:5650": [
+[
+"diena",
+37
+],
+[
+"sklav",
+3
+],
+[
+"sklavarei",
+2
+]
+],
+"hbo:5656": [
+[
+"oawad",
+7
+],
+[
+"sklavarei",
+2
+],
+[
+"brauch",
+2
+]
+],
+"hbo:5668": [
+[
+"weng",
+2
+],
+[
+"damid",
+1
+]
+],
+"hbo:5674": [
+[
+"gee",
+2
+],
+[
+"duachgaungan",
+2
+],
+[
+"is zogn",
+1
+],
+[
+"fuabeikuma san",
+1
+],
+[
+"hoedz ned aun",
+1
+],
+[
+"eidridsd",
+1
+],
+[
+"gäz",
+1
+],
+[
+"gäsd ume",
+1
+]
+],
+"hbo:5676": [
+[
+"drübn",
+2
+],
+[
+"aundan seitn",
+1
+]
+],
+"hbo:5677": [
+[
+"eber",
+2
+]
+],
+"hbo:5680": [
+[
+"hebräa",
+5
+],
+[
+"hebräische",
+2
+]
+],
+"hbo:5682": [
+[
+"abarim",
+1
+]
+],
+"hbo:5695": [
+[
+"käuwe",
+4
+],
+[
+"käuwa",
+1
+]
+],
+"hbo:5699": [
+[
+"wägn",
+2
+]
+],
+"hbo:5700a": [
+[
+"eglon",
+2
+]
+],
+"hbo:5703": [
+[
+"äwicha",
+1
+]
+],
+"hbo:5704": [
+[
+"bis",
+39
+],
+[
+"fia",
+4
+],
+[
+"wia",
+3
+],
+[
+"und",
+2
+],
+[
+"amoe",
+2
+],
+[
+"mitsaumt",
+1
+],
+[
+"fogaln",
+1
+],
+[
+"iwa",
+1
+]
+],
+"hbo:5707": [
+[
+"aussogn",
+1
+]
+],
+"hbo:5712": [
+[
+"gmaa",
+21
+],
+[
+"zaumkuman",
+1
+]
+],
+"hbo:5715": [
+[
+"zeignis",
+3
+],
+[
+"zeignisse",
+1
+]
+],
+"hbo:5731": [
+[
+"eden",
+3
+]
+],
+"hbo:5749a": [
+[
+"ruaf zeign au",
+1
+],
+[
+"sog",
+1
+]
+],
+"hbo:5750": [
+[
+"nu",
+9
+],
+[
+"mea",
+9
+],
+[
+"nimma",
+7
+],
+[
+"nu mea",
+2
+],
+[
+"in",
+1
+],
+[
+"solaung",
+1
+],
+[
+"aundan",
+1
+],
+[
+"laung",
+1
+]
+],
+"hbo:5755a": [
+[
+"awa",
+1
+]
+],
+"hbo:5769": [
+[
+"imma",
+6
+],
+[
+"äwichn",
+4
+],
+[
+"ole zeid",
+1
+],
+[
+"kuman",
+1
+],
+[
+"zeid",
+1
+],
+[
+"leem",
+1
+],
+[
+"fia imma",
+1
+],
+[
+"äwichkeid",
+1
+]
+],
+"hbo:5771": [
+[
+"schuid",
+5
+],
+[
+"linkn",
+2
+]
+],
+"hbo:5774": [
+[
+"soen fliang",
+1
+]
+],
+"hbo:5775": [
+[
+"fogaln",
+10
+]
+],
+"hbo:5782": [
+[
+"hod aufgwekd",
+1
+]
+],
+"hbo:5785": [
+[
+"fö",
+2
+]
+],
+"hbo:5786": [
+[
+"ausgschdochn",
+1
+]
+],
+"hbo:5794": [
+[
+"schdoakn",
+1
+],
+[
+"schdoak",
+1
+]
+],
+"hbo:5795": [
+[
+"goasln",
+1
+],
+[
+"goasbog",
+1
+],
+[
+"gaas",
+1
+]
+],
+"hbo:5797": [
+[
+"kroft",
+1
+]
+],
+"hbo:5800": [
+[
+"hod lossn",
+2
+],
+[
+"falossn",
+2
+],
+[
+"wiad falossn",
+1
+],
+[
+"entzogn hod",
+1
+],
+[
+"lossd schdich",
+1
+],
+[
+"haum falossn",
+1
+],
+[
+"gschlong",
+1
+],
+[
+"lossd",
+1
+]
+],
+"hbo:5804": [
+[
+"gaza",
+1
+]
+],
+"hbo:5825": [
+[
+"aseka",
+2
+]
+],
+"hbo:5826": [
+[
+"höfz",
+1
+],
+[
+"hüf",
+1
+]
+],
+"hbo:5828": [
+[
+"hüf",
+1
+]
+],
+"hbo:5830": [
+[
+"esra",
+5
+]
+],
+"hbo:5857": [
+[
+"ai",
+1
+]
+],
+"hbo:5867a": [
+[
+"elam",
+1
+]
+],
+"hbo:5869": [
+[
+"aung",
+27
+],
+[
+"aufgschaud",
+6
+],
+[
+"fua",
+5
+],
+[
+"quön",
+3
+],
+[
+"auf",
+1
+],
+[
+"mi",
+1
+],
+[
+"in",
+1
+],
+[
+"bodn",
+1
+]
+],
+"hbo:5889": [
+[
+"ausghungad",
+1
+]
+],
+"hbo:5892": [
+[
+"schdod",
+18
+],
+[
+"oatn",
+12
+]
+],
+"hbo:5903": [
+[
+"nokad",
+3
+]
+],
+"hbo:5921": [
+[
+"iwa",
+71
+],
+[
+"auf",
+56
+],
+[
+"geng",
+24
+],
+[
+"aum",
+12
+],
+[
+"fo",
+11
+],
+[
+"bei",
+8
+],
+[
+"weng",
+7
+],
+[
+"um",
+6
+]
+],
+"hbo:5923": [
+[
+"joch",
+4
+]
+],
+"hbo:5927": [
+[
+"aussegfüad",
+7
+],
+[
+"gäz aufe",
+5
+],
+[
+"san aufekuma",
+3
+],
+[
+"san kuma",
+3
+],
+[
+"is aufegaungan",
+3
+],
+[
+"is aufekuma",
+2
+],
+[
+"hosd aussegfüad",
+2
+],
+[
+"aufe gaungan",
+2
+]
+],
+"hbo:5929": [
+[
+"feignbladln",
+1
+],
+[
+"ööbaambladl",
+1
+],
+[
+"bladln",
+1
+]
+],
+"hbo:5930": [
+[
+"brandopfa",
+12
+]
+],
+"hbo:5945a": [
+[
+"ewasdn",
+2
+],
+[
+"ewasde",
+1
+]
+],
+"hbo:5953": [
+[
+"richdn schiach zua",
+1
+]
+],
+"hbo:5959": [
+[
+"ma l",
+1
+]
+],
+"hbo:5971": [
+[
+"leid",
+70
+],
+[
+"foek",
+47
+],
+[
+"föka",
+3
+],
+[
+"fo",
+1
+],
+[
+"soedodn",
+1
+],
+[
+"s",
+1
+],
+[
+"kriagsfoek",
+1
+],
+[
+"aundan",
+1
+]
+],
+"hbo:5971a": [
+[
+"leid",
+3
+]
+],
+"hbo:5973": [
+[
+"mid",
+26
+],
+[
+"bei",
+8
+],
+[
+"geng",
+3
+],
+[
+"midn",
+2
+],
+[
+"fon",
+1
+],
+[
+"di",
+1
+],
+[
+"dazua",
+1
+]
+],
+"hbo:5975": [
+[
+"hoedn",
+4
+],
+[
+"schdee",
+2
+],
+[
+"is schdee bliim",
+2
+],
+[
+"is gschdaundn",
+1
+],
+[
+"bin gschdaundn",
+1
+],
+[
+"san gschdaundn",
+1
+],
+[
+"hoed auf",
+1
+],
+[
+"schdeesd",
+1
+]
+],
+"hbo:5978": [
+[
+"bei",
+2
+],
+[
+"zuwagschdöd",
+1
+],
+[
+"fia",
+1
+],
+[
+"mid",
+1
+]
+],
+"hbo:5982": [
+[
+"woeknsäun",
+2
+],
+[
+"feiasäun",
+2
+],
+[
+"säun",
+1
+]
+],
+"hbo:5983": [
+[
+"ammonita",
+2
+]
+],
+"hbo:5999": [
+[
+"plog",
+1
+]
+],
+"hbo:6002": [
+[
+"amalekita",
+1
+]
+],
+"hbo:6003": [
+[
+"amalekita",
+1
+]
+],
+"hbo:6010": [
+[
+"doi",
+1
+],
+[
+"doe",
+1
+]
+],
+"hbo:6016a": [
+[
+"omer",
+1
+]
+],
+"hbo:6018": [
+[
+"omri",
+1
+]
+],
+"hbo:6025": [
+[
+"weinbeal",
+1
+]
+],
+"hbo:6030": [
+[
+"hod gaundwoat",
+5
+],
+[
+"aundwoat",
+4
+],
+[
+"gaundwoat",
+3
+],
+[
+"aundwoatn",
+1
+],
+[
+"soesd aussogn",
+1
+],
+[
+"haum gaundwoat",
+1
+]
+],
+"hbo:6031": [
+[
+"hod schiach behaundld",
+1
+],
+[
+"duk di",
+1
+],
+[
+"schwea mochn",
+1
+],
+[
+"untadrukd hod",
+1
+],
+[
+"glan mochd",
+1
+]
+],
+"hbo:6031b": [
+[
+"gschrei",
+2
+],
+[
+"hod fuagsunga",
+1
+],
+[
+"singan",
+1
+],
+[
+"haum gsungan",
+1
+],
+[
+"haum obwexlnd gsunga",
+1
+]
+],
+"hbo:6040": [
+[
+"drekich gäd",
+1
+]
+],
+"hbo:6049a": [
+[
+"bring",
+1
+]
+],
+"hbo:6051": [
+[
+"woekn",
+9
+],
+[
+"woeknsäun",
+2
+]
+],
+"hbo:6060": [
+[
+"kedn",
+1
+]
+],
+"hbo:6062": [
+[
+"anak",
+1
+]
+],
+"hbo:6075": [
+[
+"haum si drauad",
+1
+]
+],
+"hbo:6083": [
+[
+"schdaub",
+8
+]
+],
+"hbo:6084a": [
+[
+"ofra",
+2
+]
+],
+"hbo:6086": [
+[
+"baam",
+20
+],
+[
+"hoez",
+11
+],
+[
+"den",
+1
+],
+[
+"zypressnhoez",
+1
+],
+[
+"s",
+1
+],
+[
+"akazienhoez",
+1
+],
+[
+"schdekaln",
+1
+]
+],
+"hbo:6087a": [
+[
+"hod wee do",
+1
+],
+[
+"mochz sorgn",
+1
+]
+],
+"hbo:6089a": [
+[
+"schmeazzn",
+1
+]
+],
+"hbo:6093": [
+[
+"schmeazzn",
+1
+],
+[
+"plog",
+1
+]
+],
+"hbo:6098": [
+[
+"rod",
+2
+],
+[
+"eiredn",
+1
+]
+],
+"hbo:6099": [
+[
+"schdärka",
+3
+]
+],
+"hbo:6105": [
+[
+"schdoak",
+1
+]
+],
+"hbo:6106": [
+[
+"baana",
+3
+],
+[
+"genau",
+3
+],
+[
+"bluad",
+1
+]
+],
+"hbo:6113": [
+[
+"lossd",
+1
+]
+],
+"hbo:6117": [
+[
+"hod ausdrikst",
+1
+]
+],
+"hbo:6118": [
+[
+"wäu",
+1
+]
+],
+"hbo:6119": [
+[
+"feasn",
+2
+]
+],
+"hbo:6123": [
+[
+"hod zaumbundn",
+1
+]
+],
+"hbo:6131": [
+[
+"duachschneidn",
+1
+]
+],
+"hbo:6135": [
+[
+"kinda griagd hod",
+1
+]
+],
+"hbo:6137": [
+[
+"skorpionen",
+1
+]
+],
+"hbo:6153": [
+[
+"omd",
+10
+]
+],
+"hbo:6157": [
+[
+"fliang",
+4
+]
+],
+"hbo:6158": [
+[
+"rom",
+2
+]
+],
+"hbo:6160": [
+[
+"ewanan",
+3
+]
+],
+"hbo:6172": [
+[
+"bloss",
+1
+]
+],
+"hbo:6174": [
+[
+"nokad",
+1
+]
+],
+"hbo:6175": [
+[
+"gfinkelda",
+1
+]
+],
+"hbo:6185": [
+[
+"one kinda",
+1
+]
+],
+"hbo:6186": [
+[
+"hod hiigschlicht",
+1
+],
+[
+"heagrichd",
+1
+],
+[
+"deksd",
+1
+]
+],
+"hbo:6189": [
+[
+"one bschneidung",
+1
+]
+],
+"hbo:6190": [
+[
+"fuahaud",
+1
+]
+],
+"hbo:6195": [
+[
+"lisd",
+1
+]
+],
+"hbo:6212": [
+[
+"kraud",
+7
+]
+],
+"hbo:6213": [
+[
+"hod gmochd",
+21
+],
+[
+"haum gmochd",
+12
+],
+[
+"gmochd",
+11
+],
+[
+"moch",
+9
+],
+[
+"mochn",
+6
+],
+[
+"soesd mochn",
+5
+],
+[
+"dua",
+5
+],
+[
+"dau",
+5
+]
+],
+"hbo:6215": [
+[
+"esau",
+20
+]
+],
+"hbo:6218": [
+[
+"zeendn",
+2
+]
+],
+"hbo:6223": [
+[
+"reichn",
+1
+]
+],
+"hbo:6224": [
+[
+"zeendn",
+1
+]
+],
+"hbo:6225": [
+[
+"hod grauchd",
+1
+]
+],
+"hbo:6227": [
+[
+"rauch",
+2
+]
+],
+"hbo:6235": [
+[
+"zeen",
+5
+],
+[
+"zea",
+1
+],
+[
+"hundadzeen",
+1
+]
+],
+"hbo:6240": [
+[
+"fuchzeendn",
+2
+],
+[
+"fuchzen",
+1
+],
+[
+"siemzentn",
+1
+],
+[
+"zwöf",
+1
+],
+[
+"dreizen",
+1
+],
+[
+"ööf",
+1
+],
+[
+"fiazeendn",
+1
+],
+[
+"öfdn",
+1
+]
+],
+"hbo:6242": [
+[
+"zwanzk",
+2
+],
+[
+"siemazwanzgsdn",
+1
+],
+[
+"zwanzgsdn",
+1
+],
+[
+"hundadzwanzk",
+1
+],
+[
+"zwaarazwanzk",
+1
+],
+[
+"fümfazwanzgsdn",
+1
+]
+],
+"hbo:6249": [
+[
+"öfdn",
+1
+]
+],
+"hbo:6253": [
+[
+"astartn",
+1
+]
+],
+"hbo:6256": [
+[
+"gegn",
+1
+],
+[
+"de zeid",
+1
+],
+[
+"omd",
+1
+],
+[
+"wia",
+1
+],
+[
+"zeid",
+1
+],
+[
+"friia",
+1
+]
+],
+"hbo:6258": [
+[
+"jezd",
+22
+],
+[
+"oesdan",
+4
+]
+],
+"hbo:6279": [
+[
+"hod bät",
+1
+],
+[
+"hod dahead",
+1
+],
+[
+"bädt",
+1
+]
+],
+"hbo:6286": [
+[
+"ei",
+1
+]
+],
+"hbo:6290": [
+[
+"paran",
+2
+]
+],
+"hbo:6293": [
+[
+"san entgegnkuma",
+1
+],
+[
+"schlogd",
+1
+],
+[
+"hod glegd",
+1
+]
+],
+"hbo:6297": [
+[
+"leichn",
+2
+]
+],
+"hbo:6307": [
+[
+"paddan aram",
+2
+],
+[
+"noch",
+1
+]
+],
+"hbo:6310": [
+[
+"mäu",
+4
+],
+[
+"obm",
+3
+],
+[
+"augschoffm",
+2
+],
+[
+"schnobl",
+1
+],
+[
+"gean hod",
+1
+],
+[
+"befee",
+1
+],
+[
+"wos",
+1
+],
+[
+"wia brauchd",
+1
+]
+],
+"hbo:6311": [
+[
+"do",
+1
+]
+],
+"hbo:6318": [
+[
+"potifar",
+1
+]
+],
+"hbo:6327": [
+[
+"hod ausanaundgschdraad",
+2
+],
+[
+"ausanaundgschdraad wean",
+1
+]
+],
+"hbo:6367": [
+[
+"pi hahirot",
+2
+]
+],
+"hbo:6368": [
+[
+"ruas",
+1
+]
+],
+"hbo:6378": [
+[
+"fläschal",
+1
+]
+],
+"hbo:6381": [
+[
+"wunda",
+1
+],
+[
+"schwea",
+1
+]
+],
+"hbo:6382": [
+[
+"wundaboara",
+1
+]
+],
+"hbo:6388": [
+[
+"wossagrobm",
+1
+]
+],
+"hbo:6389": [
+[
+"peleg",
+1
+]
+],
+"hbo:6413": [
+[
+"rettung",
+1
+],
+[
+"resd",
+1
+]
+],
+"hbo:6419": [
+[
+"bät",
+1
+]
+],
+"hbo:6430": [
+[
+"philista",
+10
+]
+],
+"hbo:6435": [
+[
+"sunsd",
+4
+],
+[
+"ned",
+3
+],
+[
+"das",
+1
+],
+[
+"kentadn",
+1
+]
+],
+"hbo:6437": [
+[
+"hod umgschaud",
+1
+],
+[
+"wuan is",
+1
+],
+[
+"wegdraad",
+1
+],
+[
+"hiigäsd",
+1
+],
+[
+"is gaunga",
+1
+]
+],
+"hbo:6438": [
+[
+"ekn",
+1
+]
+],
+"hbo:6440": [
+[
+"fua",
+48
+],
+[
+"xichd",
+7
+],
+[
+"ead",
+5
+],
+[
+"weng",
+5
+],
+[
+"gsicht",
+5
+],
+[
+"bei",
+4
+],
+[
+"d",
+3
+],
+[
+"geng",
+3
+]
+],
+"hbo:6446": [
+[
+"fü foabm",
+3
+]
+],
+"hbo:6449": [
+[
+"pisga",
+1
+]
+],
+"hbo:6452": [
+[
+"gee fuabei",
+1
+],
+[
+"fuabeigaungan is",
+1
+]
+],
+"hbo:6452a": [
+[
+"hinkz",
+1
+],
+[
+"umadumghupfd",
+1
+]
+],
+"hbo:6453": [
+[
+"osdan",
+1
+],
+[
+"osdaopfa",
+1
+]
+],
+"hbo:6458": [
+[
+"hau aus",
+1
+]
+],
+"hbo:6459": [
+[
+"gschnizzds büd",
+1
+]
+],
+"hbo:6470": [
+[
+"woa duachanaund",
+1
+]
+],
+"hbo:6471": [
+[
+"moe",
+6
+],
+[
+"zwamoe",
+3
+],
+[
+"amoe",
+2
+],
+[
+"jezd endlich",
+1
+],
+[
+"zwaamoe",
+1
+],
+[
+"jezd",
+1
+],
+[
+"desmoe",
+1
+]
+],
+"hbo:6484": [
+[
+"hod zuagredt",
+1
+]
+],
+"hbo:6485": [
+[
+"gaunz gwiss kimman",
+2
+],
+[
+"hod aufdrogn",
+2
+],
+[
+"hod kimmad",
+1
+],
+[
+"hod gsezzd",
+1
+],
+[
+"iwa gsezzd ghobd hod",
+1
+],
+[
+"zöd wuan",
+1
+]
+],
+"hbo:6491": [
+[
+"aufgengan",
+1
+],
+[
+"san aufgaungan",
+1
+],
+[
+"hod aufgmochd",
+1
+]
+],
+"hbo:6499": [
+[
+"schdia",
+4
+],
+[
+"schdian",
+1
+]
+],
+"hbo:6502": [
+[
+"piram",
+1
+]
+],
+"hbo:6504": [
+[
+"wean drenna",
+1
+]
+],
+"hbo:6509": [
+[
+"kriagz kinda",
+2
+],
+[
+"moch fruchtboa",
+2
+],
+[
+"haum kinda griagd",
+2
+],
+[
+"kriagz junge",
+1
+],
+[
+"junge kriang",
+1
+],
+[
+"kriag kinda",
+1
+]
+],
+"hbo:6510": [
+[
+"kia",
+2
+]
+],
+"hbo:6522": [
+[
+"perisita",
+2
+]
+],
+"hbo:6524": [
+[
+"aufbrochn",
+1
+]
+],
+"hbo:6529": [
+[
+"frichd",
+8
+],
+[
+"baam",
+1
+],
+[
+"kinda",
+1
+],
+[
+"fruchd",
+1
+]
+],
+"hbo:6531": [
+[
+"one gnod",
+1
+],
+[
+"gnod",
+1
+]
+],
+"hbo:6532": [
+[
+"fuahaung",
+1
+]
+],
+"hbo:6539": [
+[
+"persien",
+4
+]
+],
+"hbo:6544": [
+[
+"hoedz ob",
+1
+]
+],
+"hbo:6547": [
+[
+"farao",
+65
+],
+[
+"eam",
+1
+]
+],
+"hbo:6555": [
+[
+"haum ausbraad",
+1
+]
+],
+"hbo:6561": [
+[
+"haum oogmochd",
+1
+]
+],
+"hbo:6565": [
+[
+"brochn",
+1
+]
+],
+"hbo:6566": [
+[
+"haum ausbroadd",
+1
+]
+],
+"hbo:6571": [
+[
+"reida",
+4
+]
+],
+"hbo:6572": [
+[
+"obschrifd",
+1
+]
+],
+"hbo:6578": [
+[
+"euphrat",
+1
+]
+],
+"hbo:6584": [
+[
+"haum auszogn",
+1
+]
+],
+"hbo:6588": [
+[
+"feela",
+1
+]
+],
+"hbo:6597": [
+[
+"iwaraschend",
+1
+]
+],
+"hbo:6605": [
+[
+"hod aufgmochd",
+5
+],
+[
+"aufgmochd",
+1
+]
+],
+"hbo:6607": [
+[
+"diar",
+2
+],
+[
+"eingaung",
+2
+]
+],
+"hbo:6619": [
+[
+"pitom",
+1
+]
+],
+"hbo:6622": [
+[
+"deidn",
+3
+],
+[
+"hod deid",
+2
+],
+[
+"deid hod",
+1
+]
+],
+"hbo:6623": [
+[
+"bedeitung",
+1
+]
+],
+"hbo:6629": [
+[
+"schof",
+5
+],
+[
+"fiech",
+2
+],
+[
+"headn",
+1
+]
+],
+"hbo:6635": [
+[
+"truppm",
+4
+],
+[
+"drin",
+1
+],
+[
+"soedodn",
+1
+]
+],
+"hbo:6651": [
+[
+"hod aufghaufd",
+1
+]
+],
+"hbo:6654": [
+[
+"seitn",
+1
+],
+[
+"neem",
+1
+]
+],
+"hbo:6662": [
+[
+"aaschdendich",
+2
+],
+[
+"aaschdendichn",
+2
+],
+[
+"rechd",
+1
+],
+[
+"aaschdendicha",
+1
+]
+],
+"hbo:6663": [
+[
+"freischbrechn",
+1
+]
+],
+"hbo:6664": [
+[
+"rechdn",
+1
+]
+],
+"hbo:6666": [
+[
+"aaschdendich",
+2
+],
+[
+"rechte",
+1
+]
+],
+"hbo:6667a": [
+[
+"zidkija",
+3
+]
+],
+"hbo:6672": [
+[
+"doch",
+1
+]
+],
+"hbo:6672a": [
+[
+"midog",
+3
+]
+],
+"hbo:6677": [
+[
+"hoes",
+5
+],
+[
+"gnak",
+1
+]
+],
+"hbo:6679": [
+[
+"jog",
+1
+]
+],
+"hbo:6680": [
+[
+"augschoffm",
+14
+],
+[
+"aufdrogn hod",
+4
+],
+[
+"hod augschoffm",
+3
+],
+[
+"aufdrog",
+3
+],
+[
+"aufdrogn hob",
+2
+],
+[
+"hod aufdrogn",
+1
+],
+[
+"augschoffm hod",
+1
+],
+[
+"augschoffd",
+1
+]
+],
+"hbo:6684": [
+[
+"hod gfasd",
+1
+]
+],
+"hbo:6685": [
+[
+"gfasd",
+1
+]
+],
+"hbo:6696b": [
+[
+"hod gfoamd",
+1
+]
+],
+"hbo:6697": [
+[
+"fösn",
+2
+]
+],
+"hbo:6711": [
+[
+"luschdich mochd",
+2
+],
+[
+"luschdich gmochd hod",
+1
+],
+[
+"gaudää",
+1
+]
+],
+"hbo:6718": [
+[
+"wüdbred",
+2
+],
+[
+"jong",
+1
+]
+],
+"hbo:6718a": [
+[
+"proviant",
+1
+]
+],
+"hbo:6718b": [
+[
+"haum botn ausgeem",
+1
+]
+],
+"hbo:6721": [
+[
+"sidon",
+2
+]
+],
+"hbo:6722": [
+[
+"sidonia",
+1
+]
+],
+"hbo:6738": [
+[
+"schuz",
+1
+]
+],
+"hbo:6742": [
+[
+"laab",
+1
+]
+],
+"hbo:6743": [
+[
+"gäd guad aus",
+2
+],
+[
+"guad ausgaungan",
+1
+],
+[
+"guad ausgee lossd",
+1
+],
+[
+"guad ausgee",
+1
+]
+],
+"hbo:6743a": [
+[
+"is kuma",
+1
+]
+],
+"hbo:6748": [
+[
+"brodn",
+2
+]
+],
+"hbo:6754": [
+[
+"büd",
+3
+]
+],
+"hbo:6757": [
+[
+"finsta dod",
+1
+],
+[
+"schoddn dod",
+1
+]
+],
+"hbo:6763": [
+[
+"ripm",
+2
+]
+],
+"hbo:6770": [
+[
+"haum duaschd ghobd",
+1
+]
+],
+"hbo:6772": [
+[
+"faduaschdn",
+1
+]
+],
+"hbo:6779": [
+[
+"woa aussegwoxn",
+1
+],
+[
+"hod woxn lossn",
+1
+],
+[
+"wiad woxn lossn",
+1
+],
+[
+"san aussegwoxn",
+1
+]
+],
+"hbo:6790": [
+[
+"zin",
+2
+]
+],
+"hbo:6798": [
+[
+"fadoade",
+1
+]
+],
+"hbo:6810": [
+[
+"jingan",
+1
+]
+],
+"hbo:6817": [
+[
+"hod aufgschrian",
+1
+],
+[
+"gschrian haum",
+1
+],
+[
+"haum gschrian",
+1
+],
+[
+"schreisd",
+1
+],
+[
+"hod gschrian",
+1
+],
+[
+"san zaumgruafm",
+1
+]
+],
+"hbo:6818": [
+[
+"gschrei",
+3
+],
+[
+"aufgschrian",
+1
+]
+],
+"hbo:6823": [
+[
+"soesd iwaziang",
+1
+]
+],
+"hbo:6833": [
+[
+"wos",
+1
+]
+],
+"hbo:6835": [
+[
+"fläschal",
+3
+]
+],
+"hbo:6845": [
+[
+"hod faschdekd",
+1
+],
+[
+"faschdekn",
+1
+]
+],
+"hbo:6852": [
+[
+"obzischn",
+1
+]
+],
+"hbo:6854": [
+[
+"fresch",
+2
+]
+],
+"hbo:6855": [
+[
+"zippora",
+1
+]
+],
+"hbo:6862a": [
+[
+"feind",
+1
+]
+],
+"hbo:6865": [
+[
+"tyrus",
+1
+]
+],
+"hbo:6875": [
+[
+"balsam",
+2
+]
+],
+"hbo:6879": [
+[
+"grezzn ghobd",
+1
+]
+],
+"hbo:6883": [
+[
+"grezzn",
+1
+]
+],
+"hbo:6884": [
+[
+"suach aus",
+1
+]
+],
+"hbo:6886": [
+[
+"zarpat",
+1
+]
+],
+"hbo:6887": [
+[
+"is aung baung wuan",
+1
+],
+[
+"gflikd",
+1
+],
+[
+"aung baung",
+1
+]
+],
+"hbo:6887a": [
+[
+"feind",
+1
+]
+],
+"hbo:6888": [
+[
+"zerera",
+1
+]
+],
+"hbo:6891": [
+[
+"zaretan",
+1
+]
+],
+"hbo:6900": [
+[
+"grob",
+1
+]
+],
+"hbo:6908": [
+[
+"hod zaumgsammld",
+1
+],
+[
+"zaumdau",
+1
+],
+[
+"zaumgholt",
+1
+]
+],
+"hbo:6912": [
+[
+"haum begrom",
+1
+],
+[
+"hod begrom",
+1
+],
+[
+"begrom",
+1
+]
+],
+"hbo:6913": [
+[
+"gräwa",
+1
+],
+[
+"grob",
+1
+]
+],
+"hbo:6915": [
+[
+"is knia gaungan",
+1
+],
+[
+"haum gsenkd",
+1
+],
+[
+"san auf knia gfoen",
+1
+]
+],
+"hbo:6918": [
+[
+"häulichs",
+1
+]
+],
+"hbo:6921": [
+[
+"osdwind",
+4
+]
+],
+"hbo:6924": [
+[
+"wo d sun aufgäd",
+1
+],
+[
+"drübn wo d sun aufgäd",
+1
+],
+[
+"duat drübn wo d sun aufgäd",
+1
+],
+[
+"osdn",
+1
+]
+],
+"hbo:6925": [
+[
+"fon",
+1
+]
+],
+"hbo:6939": [
+[
+"kidron",
+1
+]
+],
+"hbo:6942": [
+[
+"hod häulich gmochd",
+1
+],
+[
+"häulich hoedsd",
+1
+],
+[
+"häuliche zaag",
+1
+],
+[
+"häuliche zaagn",
+1
+],
+[
+"gwoschn",
+1
+]
+],
+"hbo:6944": [
+[
+"häuliga",
+1
+]
+],
+"hbo:6945": [
+[
+"mauna",
+1
+]
+],
+"hbo:6946": [
+[
+"kadesch",
+2
+]
+],
+"hbo:6950": [
+[
+"san zaumgrennd",
+1
+],
+[
+"hod zaumgruafm",
+1
+],
+[
+"hol zaum",
+1
+],
+[
+"zaumgholt",
+1
+]
+],
+"hbo:6951": [
+[
+"gmaa",
+6
+],
+[
+"haufm",
+1
+]
+],
+"hbo:6960a": [
+[
+"soe si zaumrenna",
+1
+]
+],
+"hbo:6963": [
+[
+"schdimm",
+15
+],
+[
+"dunna",
+4
+],
+[
+"woat",
+2
+],
+[
+"laud",
+2
+],
+[
+"gschrei",
+2
+],
+[
+"lauda",
+2
+],
+[
+"drauf",
+1
+],
+[
+"woana",
+1
+]
+],
+"hbo:6965": [
+[
+"moch",
+5
+],
+[
+"schdee auf",
+3
+],
+[
+"is aufbrochn",
+3
+],
+[
+"is aufgschdaundn",
+3
+],
+[
+"auf",
+2
+],
+[
+"gmochd hob",
+1
+],
+[
+"hod aufgmochd",
+1
+],
+[
+"haum woen",
+1
+]
+],
+"hbo:6967": [
+[
+"hoch",
+2
+]
+],
+"hbo:6973": [
+[
+"haum gfiachd",
+1
+]
+],
+"hbo:6975": [
+[
+"doanschdaun",
+1
+]
+],
+"hbo:6996": [
+[
+"jingan",
+1
+],
+[
+"jingare",
+1
+],
+[
+"glans",
+1
+],
+[
+"glanan",
+1
+]
+],
+"hbo:6996a": [
+[
+"jingsda",
+2
+],
+[
+"jingsdn",
+2
+],
+[
+"glanare",
+1
+],
+[
+"glan",
+1
+]
+],
+"hbo:6999": [
+[
+"soen fabrena",
+1
+],
+[
+"weirauch fabrennd",
+1
+]
+],
+"hbo:7004": [
+[
+"weirauch",
+2
+]
+],
+"hbo:7019": [
+[
+"summa",
+1
+]
+],
+"hbo:7023": [
+[
+"waund",
+1
+]
+],
+"hbo:7028": [
+[
+"kischon",
+1
+]
+],
+"hbo:7043": [
+[
+"zrukgaungan",
+2
+],
+[
+"fafluachn",
+1
+],
+[
+"wea fafluachd",
+1
+],
+[
+"hod owegschaud",
+1
+],
+[
+"schaud owe",
+1
+],
+[
+"moch leichda",
+1
+],
+[
+"wenig",
+1
+],
+[
+"glan gmochd",
+1
+]
+],
+"hbo:7045": [
+[
+"fluach",
+1
+]
+],
+"hbo:7049": [
+[
+"hod gschleidad",
+1
+]
+],
+"hbo:7050": [
+[
+"schleidan",
+1
+]
+],
+"hbo:7058": [
+[
+"mö",
+3
+]
+],
+"hbo:7062": [
+[
+"haufmweis",
+1
+]
+],
+"hbo:7064": [
+[
+"kaman",
+1
+]
+],
+"hbo:7065": [
+[
+"is eifasichtich wuan",
+1
+],
+[
+"woan eifasichtich",
+1
+]
+],
+"hbo:7068": [
+[
+"eifa",
+1
+]
+],
+"hbo:7069": [
+[
+"hod obkaufd",
+1
+]
+],
+"hbo:7069a": [
+[
+"gschoffm",
+1
+]
+],
+"hbo:7070": [
+[
+"hoem",
+1
+]
+],
+"hbo:7075": [
+[
+"oes",
+1
+]
+],
+"hbo:7093": [
+[
+"end",
+2
+],
+[
+"noch",
+2
+],
+[
+"laung",
+1
+],
+[
+"um woan",
+1
+]
+],
+"hbo:7097": [
+[
+"noch",
+2
+],
+[
+"raund",
+2
+]
+],
+"hbo:7105": [
+[
+"eantn",
+3
+]
+],
+"hbo:7107": [
+[
+"hod gifd",
+1
+]
+],
+"hbo:7120": [
+[
+"köötn",
+1
+]
+],
+"hbo:7121": [
+[
+"hod gnennd",
+7
+],
+[
+"hod gem",
+6
+],
+[
+"hod gruafm",
+5
+],
+[
+"hod zuagruafm",
+4
+],
+[
+"hod geem",
+3
+],
+[
+"hoen",
+3
+],
+[
+"haassd",
+2
+],
+[
+"hod hoen lossn",
+2
+]
+],
+"hbo:7122": [
+[
+"entgegn",
+5
+],
+[
+"entgegnzkuma",
+2
+],
+[
+"entgegngrennd",
+1
+],
+[
+"ausbrichd",
+1
+],
+[
+"is begegnd",
+1
+]
+],
+"hbo:7126": [
+[
+"kuman boed",
+1
+],
+[
+"zuwekuma is",
+1
+],
+[
+"kum",
+1
+],
+[
+"nahakuma is",
+1
+],
+[
+"is kuma",
+1
+],
+[
+"zuwekuma",
+1
+],
+[
+"opfad",
+1
+],
+[
+"soe bringa",
+1
+]
+],
+"hbo:7130": [
+[
+"bei",
+2
+],
+[
+"midn",
+1
+],
+[
+"bauch",
+1
+],
+[
+"im",
+1
+],
+[
+"eigweid",
+1
+],
+[
+"midde",
+1
+],
+[
+"neem",
+1
+],
+[
+"unta",
+1
+]
+],
+"hbo:7133": [
+[
+"bringd",
+1
+],
+[
+"opfa",
+1
+]
+],
+"hbo:7136": [
+[
+"bassiad is",
+1
+]
+],
+"hbo:7138": [
+[
+"bei",
+1
+],
+[
+"kiazare",
+1
+],
+[
+"nah",
+1
+],
+[
+"nochban",
+1
+]
+],
+"hbo:7157": [
+[
+"kirjat jearim",
+1
+]
+],
+"hbo:7160": [
+[
+"gschdroed",
+1
+]
+],
+"hbo:7161": [
+[
+"hiana",
+2
+],
+[
+"horn",
+2
+]
+],
+"hbo:7165": [
+[
+"hokn",
+1
+]
+],
+"hbo:7167": [
+[
+"hod zrissn",
+1
+],
+[
+"haum zrissn",
+1
+],
+[
+"reis",
+1
+],
+[
+"reis aussa",
+1
+],
+[
+"reis weg",
+1
+]
+],
+"hbo:7175": [
+[
+"bredl",
+1
+]
+],
+"hbo:7182": [
+[
+"kimmad",
+1
+]
+],
+"hbo:7185": [
+[
+"moch hoat",
+1
+],
+[
+"schweas aufglegd",
+1
+]
+],
+"hbo:7186": [
+[
+"grandich",
+2
+],
+[
+"hoada",
+1
+],
+[
+"schduan",
+1
+],
+[
+"hoate",
+1
+],
+[
+"hoat",
+1
+]
+],
+"hbo:7197": [
+[
+"suach zaum",
+1
+]
+],
+"hbo:7198": [
+[
+"reengbong",
+3
+],
+[
+"pfeu",
+1
+],
+[
+"bong",
+1
+],
+[
+"bognschitzn",
+1
+]
+],
+"hbo:7199": [
+[
+"bong",
+1
+]
+],
+"hbo:7200": [
+[
+"hod xäng",
+18
+],
+[
+"xäng hod",
+10
+],
+[
+"schau",
+8
+],
+[
+"xäng",
+8
+],
+[
+"siagd",
+4
+],
+[
+"hod zaagd",
+4
+],
+[
+"hob xäng",
+4
+],
+[
+"haum xäng",
+3
+]
+],
+"hbo:7210": [
+[
+"bua",
+1
+]
+],
+"hbo:7218": [
+[
+"kobf",
+5
+],
+[
+"gipfe",
+4
+],
+[
+"haufm",
+2
+],
+[
+"schbizzn",
+1
+],
+[
+"aunfiara",
+1
+],
+[
+"owan",
+1
+],
+[
+"aum aunfaung",
+1
+]
+],
+"hbo:7223": [
+[
+"easchdn",
+4
+],
+[
+"easchde",
+2
+],
+[
+"friia",
+1
+]
+],
+"hbo:7225": [
+[
+"aufaung",
+1
+]
+],
+"hbo:7227": [
+[
+"fü",
+6
+],
+[
+"mea",
+3
+],
+[
+"laung",
+2
+],
+[
+"glangd",
+2
+],
+[
+"laungan",
+2
+],
+[
+"grausli",
+1
+],
+[
+"ödare",
+1
+],
+[
+"haufm",
+1
+]
+],
+"hbo:7227a": [
+[
+"owaschde",
+1
+]
+],
+"hbo:7230": [
+[
+"haufm",
+1
+],
+[
+"fü",
+1
+]
+],
+"hbo:7231": [
+[
+"imma mea wean",
+1
+]
+],
+"hbo:7233": [
+[
+"zeendausnd",
+2
+]
+],
+"hbo:7235": [
+[
+"weaz imma mea",
+3
+],
+[
+"soen imma mea wean",
+1
+],
+[
+"wia fü schlimma mochn",
+1
+],
+[
+"is imma hecha gschdiegn",
+1
+],
+[
+"imma mea wean",
+1
+],
+[
+"wia so fü mochn",
+1
+],
+[
+"moch",
+1
+],
+[
+"moch fü",
+1
+]
+],
+"hbo:7235a": [
+[
+"guada schitz",
+1
+]
+],
+"hbo:7235b": [
+[
+"gros",
+1
+],
+[
+"fü",
+1
+]
+],
+"hbo:7242": [
+[
+"kedn",
+1
+]
+],
+"hbo:7251": [
+[
+"fiaregad",
+1
+]
+],
+"hbo:7257": [
+[
+"lossd ausrasdn",
+1
+]
+],
+"hbo:7259": [
+[
+"rebekka",
+9
+]
+],
+"hbo:7270": [
+[
+"schbione",
+5
+],
+[
+"ausschbionian",
+2
+],
+[
+"saz schbione",
+1
+]
+],
+"hbo:7272": [
+[
+"fiass",
+3
+],
+[
+"hinta",
+1
+]
+],
+"hbo:7273": [
+[
+"fuas",
+1
+]
+],
+"hbo:7275": [
+[
+"umbringa",
+1
+],
+[
+"nochgschmissn",
+1
+]
+],
+"hbo:7287": [
+[
+"soen s sogn hom",
+1
+],
+[
+"hobz s sogn",
+1
+]
+],
+"hbo:7291": [
+[
+"haum fafoegd",
+3
+],
+[
+"hod fafoegd",
+1
+],
+[
+"wean nochrenna",
+1
+]
+],
+"hbo:7306a": [
+[
+"grochn hod",
+2
+]
+],
+"hbo:7307": [
+[
+"geisd",
+4
+],
+[
+"schnaufa",
+3
+],
+[
+"osdwind",
+3
+],
+[
+"omd kia",
+1
+],
+[
+"wind",
+1
+]
+],
+"hbo:7310": [
+[
+"gäd iwa",
+1
+]
+],
+"hbo:7311": [
+[
+"hod aufghobn",
+2
+],
+[
+"is hoch gschwumma",
+1
+],
+[
+"heb auf",
+1
+],
+[
+"hoch hoedn",
+1
+]
+],
+"hbo:7321": [
+[
+"hod gschrian",
+2
+],
+[
+"hod aufgschlong",
+2
+],
+[
+"schreiz",
+1
+]
+],
+"hbo:7323": [
+[
+"is entgegngrennd",
+1
+],
+[
+"haum gschwind aussegholt",
+1
+],
+[
+"zuagrennd",
+1
+]
+],
+"hbo:7330": [
+[
+"moga",
+1
+]
+],
+"hbo:7339": [
+[
+"bladz",
+1
+]
+],
+"hbo:7341": [
+[
+"broad",
+1
+],
+[
+"brad",
+1
+]
+],
+"hbo:7342": [
+[
+"braads",
+1
+]
+],
+"hbo:7343": [
+[
+"rahab",
+2
+]
+],
+"hbo:7346": [
+[
+"rehabeam",
+7
+]
+],
+"hbo:7347": [
+[
+"müü",
+1
+]
+],
+"hbo:7350": [
+[
+"weida",
+2
+],
+[
+"weid weg",
+2
+],
+[
+"schdikl weid weg",
+1
+]
+],
+"hbo:7354": [
+[
+"rahel",
+8
+]
+],
+"hbo:7356": [
+[
+"daboaman",
+1
+]
+],
+"hbo:7358": [
+[
+"leib",
+1
+]
+],
+"hbo:7363": [
+[
+"gschwebd",
+1
+]
+],
+"hbo:7364": [
+[
+"wosch",
+2
+],
+[
+"bodn",
+1
+],
+[
+"gwoschn",
+1
+]
+],
+"hbo:7368": [
+[
+"weid",
+1
+],
+[
+"gaunz",
+1
+]
+],
+"hbo:7378": [
+[
+"schdreidn",
+2
+],
+[
+"haum gschdridn",
+1
+],
+[
+"schdreidz",
+1
+],
+[
+"schdreid",
+1
+]
+],
+"hbo:7381": [
+[
+"gruch",
+3
+],
+[
+"riachd",
+1
+]
+],
+"hbo:7386": [
+[
+"laa",
+1
+],
+[
+"leare",
+1
+]
+],
+"hbo:7392": [
+[
+"reida",
+2
+],
+[
+"hod foan lossn",
+1
+]
+],
+"hbo:7393": [
+[
+"wägn",
+6
+],
+[
+"wogn",
+1
+]
+],
+"hbo:7399": [
+[
+"bsizz",
+1
+],
+[
+"ghobd",
+1
+],
+[
+"oes",
+1
+],
+[
+"sochn",
+1
+]
+],
+"hbo:7408": [
+[
+"zaumgschboad ghobd haum",
+1
+],
+[
+"zaumgschbord",
+1
+],
+[
+"zaumgschbord haum",
+1
+]
+],
+"hbo:7411": [
+[
+"hod gschmissn",
+2
+]
+],
+"hbo:7414": [
+[
+"rama",
+1
+]
+],
+"hbo:7420": [
+[
+"schbiass",
+1
+]
+],
+"hbo:7430": [
+[
+"wos kriachd",
+3
+],
+[
+"si riad",
+1
+],
+[
+"wos riad",
+1
+]
+],
+"hbo:7431": [
+[
+"kriachd",
+3
+],
+[
+"oes kriachd",
+2
+]
+],
+"hbo:7451": [
+[
+"schlechd",
+7
+],
+[
+"schlechde",
+4
+],
+[
+"wüds",
+1
+],
+[
+"schiache",
+1
+],
+[
+"unglik",
+1
+],
+[
+"ned bassd",
+1
+],
+[
+"unguads",
+1
+]
+],
+"hbo:7451b": [
+[
+"schlechd",
+2
+],
+[
+"wüds",
+1
+],
+[
+"wos",
+1
+]
+],
+"hbo:7452": [
+[
+"gschrian",
+1
+]
+],
+"hbo:7453": [
+[
+"nexdn",
+5
+],
+[
+"freind",
+2
+],
+[
+"aundan",
+1
+],
+[
+"nochban",
+1
+]
+],
+"hbo:7455": [
+[
+"schiache",
+1
+]
+],
+"hbo:7456": [
+[
+"hunga ghobd hod",
+1
+]
+],
+"hbo:7458": [
+[
+"hungasnod",
+8
+],
+[
+"fahungan",
+1
+]
+],
+"hbo:7459": [
+[
+"hunga",
+1
+]
+],
+"hbo:7462": [
+[
+"hiadn",
+3
+],
+[
+"haum grasd",
+1
+],
+[
+"ghiad",
+1
+]
+],
+"hbo:7466": [
+[
+"regu",
+1
+]
+],
+"hbo:7473": [
+[
+"schofhoeda",
+2
+]
+],
+"hbo:7486": [
+[
+"ramses",
+3
+]
+],
+"hbo:7489": [
+[
+"hod wee do",
+1
+],
+[
+"loss wee dua",
+1
+],
+[
+"hosd unglik gschdiazd",
+1
+],
+[
+"hod plogd",
+1
+],
+[
+"hod bassd",
+1
+],
+[
+"hod gfoen",
+1
+]
+],
+"hbo:7495": [
+[
+"xund wuan",
+1
+]
+],
+"hbo:7503": [
+[
+"lossd alaa",
+1
+],
+[
+"los schdich",
+1
+]
+],
+"hbo:7504": [
+[
+"schwoch",
+1
+]
+],
+"hbo:7508": [
+[
+"refidim",
+2
+]
+],
+"hbo:7521": [
+[
+"freindlich aufgnuman",
+1
+]
+],
+"hbo:7523": [
+[
+"soesd haamdraan",
+1
+]
+],
+"hbo:7533": [
+[
+"haum gschdessn",
+1
+]
+],
+"hbo:7534": [
+[
+"magare",
+1
+]
+],
+"hbo:7535": [
+[
+"nua",
+3
+],
+[
+"owa",
+1
+]
+],
+"hbo:7549": [
+[
+"gwöb",
+9
+]
+],
+"hbo:7563": [
+[
+"schlechdn",
+5
+],
+[
+"unrechd",
+1
+]
+],
+"hbo:7585": [
+[
+"untawöd",
+2
+]
+],
+"hbo:7586": [
+[
+"saul",
+12
+]
+],
+"hbo:7592": [
+[
+"hod gfrogd",
+1
+],
+[
+"haum gfrogd",
+1
+],
+[
+"haum geem",
+1
+],
+[
+"gfrogd",
+1
+],
+[
+"bitd",
+1
+]
+],
+"hbo:7604": [
+[
+"iwrich bliim",
+3
+],
+[
+"iwrich is blim",
+1
+],
+[
+"iwrich lossn hod",
+1
+],
+[
+"is iwrich bliim",
+1
+],
+[
+"iwrich lossn",
+1
+],
+[
+"bliim",
+1
+]
+],
+"hbo:7611": [
+[
+"rest",
+1
+]
+],
+"hbo:7617": [
+[
+"midgnuman",
+1
+]
+],
+"hbo:7620": [
+[
+"hochzeitswochn",
+2
+]
+],
+"hbo:7626": [
+[
+"schdaum",
+3
+],
+[
+"schdämm",
+2
+],
+[
+"schdekn",
+1
+]
+],
+"hbo:7628": [
+[
+"gfaungan",
+1
+],
+[
+"gfaungaschofd",
+1
+]
+],
+"hbo:7637": [
+[
+"siemtn",
+6
+],
+[
+"simtn",
+3
+],
+[
+"simte",
+1
+]
+],
+"hbo:7641": [
+[
+"äan",
+6
+]
+],
+"hbo:7646": [
+[
+"sod saz",
+1
+],
+[
+"und sod wean",
+1
+]
+],
+"hbo:7647": [
+[
+"iwafluss",
+4
+]
+],
+"hbo:7648": [
+[
+"sod woan",
+1
+],
+[
+"hüü füü",
+1
+]
+],
+"hbo:7649": [
+[
+"sod",
+2
+]
+],
+"hbo:7650": [
+[
+"zuagschwoan",
+10
+],
+[
+"hob gschwoan",
+1
+],
+[
+"schwean loss",
+1
+],
+[
+"schwea",
+1
+],
+[
+"hod gschwoan",
+1
+],
+[
+"zuagschwoan hod",
+1
+],
+[
+"hod schwean lossn",
+1
+],
+[
+"haum zuagschwoan",
+1
+]
+],
+"hbo:7651": [
+[
+"sim",
+24
+],
+[
+"siemzentn",
+1
+],
+[
+"siemazwanzgsdn",
+1
+],
+[
+"di sim",
+1
+],
+[
+"dausndsimhundad",
+1
+]
+],
+"hbo:7655": [
+[
+"sim",
+1
+]
+],
+"hbo:7657": [
+[
+"fümfasiebzk",
+1
+],
+[
+"hundadfümfasiebzk",
+1
+]
+],
+"hbo:7665": [
+[
+"hod zschlogn",
+1
+],
+[
+"zschlogn",
+1
+],
+[
+"haum zaumghaud",
+1
+]
+],
+"hbo:7666": [
+[
+"kaufm",
+3
+],
+[
+"droad kaufm",
+2
+],
+[
+"fakaufd hod",
+1
+]
+],
+"hbo:7668": [
+[
+"droad",
+2
+]
+],
+"hbo:7673": [
+[
+"hod si ausgrasd",
+1
+],
+[
+"si ausgrasd hod",
+1
+],
+[
+"heat auf",
+1
+]
+],
+"hbo:7676": [
+[
+"schabbes",
+2
+]
+],
+"hbo:7703": [
+[
+"zaumghaud",
+1
+]
+],
+"hbo:7704": [
+[
+"fööd",
+10
+],
+[
+"wüdn",
+2
+],
+[
+"draussn",
+1
+],
+[
+"fööda",
+1
+]
+],
+"hbo:7706": [
+[
+"oemächtiche",
+3
+]
+],
+"hbo:7710": [
+[
+"fabrende",
+1
+]
+],
+"hbo:7716": [
+[
+"lampl",
+7
+],
+[
+"schof",
+1
+]
+],
+"hbo:7720": [
+[
+"hoebmondal",
+1
+]
+],
+"hbo:7723": [
+[
+"umasunzd",
+2
+]
+],
+"hbo:7725": [
+[
+"is zrukkuma",
+5
+],
+[
+"is zrukgaungan",
+3
+],
+[
+"zrukkuma",
+3
+],
+[
+"gäz zruk",
+2
+],
+[
+"wida zruk",
+2
+],
+[
+"wida kumsd",
+1
+],
+[
+"wiasd wida wean",
+1
+],
+[
+"zrukgaungan",
+1
+]
+],
+"hbo:7752": [
+[
+"beitschn",
+1
+]
+],
+"hbo:7760": [
+[
+"moch",
+3
+],
+[
+"hod gmochd",
+3
+],
+[
+"glegd",
+2
+],
+[
+"legz eine",
+2
+],
+[
+"hod hiigsezzd",
+1
+],
+[
+"soesd hiimochn",
+1
+],
+[
+"hod aufglodn",
+1
+],
+[
+"hod glegd",
+1
+]
+],
+"hbo:7775": [
+[
+"gschrei",
+1
+]
+],
+"hbo:7779": [
+[
+"wiad zadredn",
+1
+],
+[
+"wiasd beissn",
+1
+]
+],
+"hbo:7782": [
+[
+"hiana",
+9
+],
+[
+"widdahorn",
+2
+],
+[
+"widdahiana",
+2
+]
+],
+"hbo:7793": [
+[
+"schur",
+1
+]
+],
+"hbo:7794": [
+[
+"ochsn",
+2
+]
+],
+"hbo:7812a": [
+[
+"haum nidabugn",
+5
+],
+[
+"soen nida bugn",
+2
+],
+[
+"san knia gfoen",
+2
+],
+[
+"bätn",
+1
+],
+[
+"hod bät",
+1
+],
+[
+"wean auf knia foen",
+1
+],
+[
+"haum bät",
+1
+],
+[
+"san auf knia gfoen",
+1
+]
+],
+"hbo:7819": [
+[
+"obschdechn",
+2
+],
+[
+"obgschdochn",
+2
+],
+[
+"obschdechn kau",
+1
+],
+[
+"haum gschlochd",
+1
+],
+[
+"umbrochd",
+1
+]
+],
+"hbo:7822": [
+[
+"gschwiare",
+3
+]
+],
+"hbo:7832": [
+[
+"danzd",
+1
+]
+],
+"hbo:7837": [
+[
+"liachd",
+1
+]
+],
+"hbo:7843": [
+[
+"hiimochd",
+2
+],
+[
+"moch hii",
+1
+],
+[
+"ausradia",
+1
+],
+[
+"is hii wuan",
+1
+],
+[
+"haum si fadoam",
+1
+],
+[
+"schlechda",
+1
+],
+[
+"haum hiigmochd",
+1
+],
+[
+"ausraubn",
+1
+]
+],
+"hbo:7845": [
+[
+"grob",
+1
+]
+],
+"hbo:7848": [
+[
+"akazienhoez",
+1
+]
+],
+"hbo:7851": [
+[
+"schittim",
+1
+]
+],
+"hbo:7852": [
+[
+"hod grant ghobd",
+1
+]
+],
+"hbo:7860": [
+[
+"aufseha",
+2
+]
+],
+"hbo:7872": [
+[
+"oedn oeda",
+1
+]
+],
+"hbo:7873": [
+[
+"duan",
+1
+]
+],
+"hbo:7879": [
+[
+"noch",
+1
+]
+],
+"hbo:7880": [
+[
+"schdaudn",
+2
+]
+],
+"hbo:7891": [
+[
+"singa",
+2
+],
+[
+"haum xungan",
+1
+],
+[
+"singz",
+1
+]
+],
+"hbo:7892a": [
+[
+"liad",
+1
+]
+],
+"hbo:7896": [
+[
+"moch",
+1
+]
+],
+"hbo:7901": [
+[
+"schlof",
+2
+],
+[
+"schlofn glegd",
+2
+],
+[
+"bed gaungan",
+1
+],
+[
+"schlofd",
+1
+],
+[
+"haum nochd fabrochd",
+1
+],
+[
+"schlofsd",
+1
+],
+[
+"hod gschlofm",
+1
+],
+[
+"glegn",
+1
+]
+],
+"hbo:7902": [
+[
+"schichd",
+2
+]
+],
+"hbo:7911": [
+[
+"is fagessn",
+1
+]
+],
+"hbo:7919": [
+[
+"gscheid mochd",
+1
+],
+[
+"guad ausgäd",
+1
+]
+],
+"hbo:7921": [
+[
+"faliean faliea",
+1
+]
+],
+"hbo:7925": [
+[
+"is zeidlich aufgschdaundn",
+2
+],
+[
+"san frua aufgschdauntn",
+1
+],
+[
+"san aufgschdaundn",
+1
+],
+[
+"aufgschdaundn",
+1
+],
+[
+"imma wida",
+1
+]
+],
+"hbo:7926": [
+[
+"schuitan",
+2
+],
+[
+"schuidan",
+1
+]
+],
+"hbo:7927a": [
+[
+"sichem",
+6
+]
+],
+"hbo:7931": [
+[
+"hod hiigschdöd",
+1
+],
+[
+"wohn",
+1
+],
+[
+"schdee bliim",
+1
+],
+[
+"wohnan loss",
+1
+]
+],
+"hbo:7934": [
+[
+"nexdn",
+1
+]
+],
+"hbo:7939": [
+[
+"lohn",
+2
+]
+],
+"hbo:7958": [
+[
+"wochdln",
+1
+]
+],
+"hbo:7965": [
+[
+"gäd",
+4
+],
+[
+"fridn",
+4
+],
+[
+"freindlichs",
+1
+],
+[
+"gäd guad",
+1
+]
+],
+"hbo:7969": [
+[
+"drei",
+15
+],
+[
+"dreihundad",
+1
+],
+[
+"de drei",
+1
+],
+[
+"dreizen",
+1
+]
+],
+"hbo:7970": [
+[
+"dreissk",
+2
+],
+[
+"joa",
+2
+]
+],
+"hbo:7971": [
+[
+"hod gschikd",
+9
+],
+[
+"gschikd",
+8
+],
+[
+"schik",
+5
+],
+[
+"hod aussegschikd",
+4
+],
+[
+"gee lossn",
+4
+],
+[
+"hod ausgschdrekd",
+3
+],
+[
+"hod weggschikd",
+3
+],
+[
+"hod ausgschikd",
+3
+]
+],
+"hbo:7972": [
+[
+"gschikd",
+1
+]
+],
+"hbo:7974": [
+[
+"schelach",
+2
+]
+],
+"hbo:7979": [
+[
+"disch",
+2
+]
+],
+"hbo:7989": [
+[
+"sogn",
+1
+]
+],
+"hbo:7991": [
+[
+"offizia",
+1
+]
+],
+"hbo:7991b": [
+[
+"zidan",
+1
+]
+],
+"hbo:7992": [
+[
+"dridn",
+6
+]
+],
+"hbo:7993": [
+[
+"hod gschmissn",
+4
+],
+[
+"haum gschmissn",
+2
+],
+[
+"hod higlegd",
+1
+],
+[
+"schmeiss ma",
+1
+],
+[
+"schmeissz",
+1
+],
+[
+"schmeis",
+1
+],
+[
+"weggschmissn",
+1
+]
+],
+"hbo:7998": [
+[
+"beite",
+1
+]
+],
+"hbo:7999": [
+[
+"fridn gschlossn",
+1
+],
+[
+"is featich wuan",
+1
+]
+],
+"hbo:8002": [
+[
+"fridnsopfa",
+2
+]
+],
+"hbo:8003": [
+[
+"gaunz",
+2
+]
+],
+"hbo:8004": [
+[
+"salem",
+1
+]
+],
+"hbo:8010": [
+[
+"salomo",
+5
+]
+],
+"hbo:8025": [
+[
+"ziag",
+1
+]
+],
+"hbo:8027": [
+[
+"mochz dridn moe",
+1
+],
+[
+"dridn moe gmochd",
+1
+]
+],
+"hbo:8032": [
+[
+"friia",
+1
+]
+],
+"hbo:8033": [
+[
+"duat",
+28
+],
+[
+"drin",
+1
+],
+[
+"duathii",
+1
+],
+[
+"drauf",
+1
+],
+[
+"hiigäsd",
+1
+]
+],
+"hbo:8034": [
+[
+"naum",
+29
+],
+[
+"ghaassn",
+3
+],
+[
+"gnennd",
+2
+],
+[
+"haassd",
+1
+]
+],
+"hbo:8035": [
+[
+"sem",
+3
+]
+],
+"hbo:8040": [
+[
+"linx",
+1
+],
+[
+"linkn",
+1
+]
+],
+"hbo:8050": [
+[
+"samuel",
+8
+]
+],
+"hbo:8055": [
+[
+"wiad gfrein",
+1
+]
+],
+"hbo:8057": [
+[
+"freid",
+2
+]
+],
+"hbo:8064": [
+[
+"hime",
+34
+],
+[
+"lufd",
+1
+]
+],
+"hbo:8066": [
+[
+"ochdn",
+1
+]
+],
+"hbo:8071": [
+[
+"gwanda",
+2
+],
+[
+"gwaund",
+1
+],
+[
+"mauntl",
+1
+]
+],
+"hbo:8081": [
+[
+"öö",
+9
+]
+],
+"hbo:8082": [
+[
+"fruchtboa",
+1
+]
+],
+"hbo:8083": [
+[
+"ochd",
+1
+]
+],
+"hbo:8084": [
+[
+"sexadachzk",
+1
+],
+[
+"ausgsuachde",
+1
+]
+],
+"hbo:8085": [
+[
+"ghead",
+10
+],
+[
+"hob ghead",
+6
+],
+[
+"hod ghead",
+6
+],
+[
+"ghuachd",
+5
+],
+[
+"huach",
+4
+],
+[
+"haum ghead",
+3
+],
+[
+"ghead hod",
+3
+],
+[
+"huachn",
+3
+]
+],
+"hbo:8088": [
+[
+"fü",
+1
+]
+],
+"hbo:8089": [
+[
+"gredt",
+1
+]
+],
+"hbo:8095": [
+[
+"simeon",
+1
+]
+],
+"hbo:8098": [
+[
+"schemaja",
+1
+]
+],
+"hbo:8104": [
+[
+"hoedsd",
+3
+],
+[
+"hoedn",
+2
+],
+[
+"hoed",
+2
+],
+[
+"ghoedn",
+2
+],
+[
+"bewochn",
+1
+],
+[
+"soesd hoedn",
+1
+],
+[
+"hoedn soez",
+1
+],
+[
+"hod gmeakd",
+1
+]
+],
+"hbo:8111": [
+[
+"samaria",
+6
+]
+],
+"hbo:8121": [
+[
+"sun",
+4
+]
+],
+"hbo:8130": [
+[
+"haum ned ausschdee kenan",
+1
+],
+[
+"ned ausschdee kenan",
+1
+],
+[
+"ausschdee",
+1
+],
+[
+"feind",
+1
+]
+],
+"hbo:8138a": [
+[
+"zwamoe",
+1
+],
+[
+"mochz amoe",
+1
+],
+[
+"amoe gmochd",
+1
+]
+],
+"hbo:8141": [
+[
+"joa",
+49
+],
+[
+"zwa joa",
+3
+],
+[
+"im joa",
+1
+],
+[
+"joa oed",
+1
+]
+],
+"hbo:8145": [
+[
+"zweitn",
+6
+],
+[
+"zweite",
+1
+],
+[
+"zweits moe",
+1
+]
+],
+"hbo:8147": [
+[
+"zwa",
+20
+],
+[
+"eana",
+1
+],
+[
+"zwöf",
+1
+],
+[
+"de",
+1
+],
+[
+"zwaarazwanzk",
+1
+],
+[
+"zweitn",
+1
+],
+[
+"boa",
+1
+],
+[
+"zwaraffuchzk",
+1
+]
+],
+"hbo:8152": [
+[
+"schinar",
+1
+]
+],
+"hbo:8154": [
+[
+"reiwa",
+1
+],
+[
+"ausgraubd",
+1
+]
+],
+"hbo:8155": [
+[
+"haum ausgraubd",
+1
+]
+],
+"hbo:8159": [
+[
+"huachn",
+1
+]
+],
+"hbo:8163": [
+[
+"haarich",
+1
+]
+],
+"hbo:8163a": [
+[
+"goasbog",
+1
+]
+],
+"hbo:8179": [
+[
+"diar",
+1
+],
+[
+"schdod",
+1
+],
+[
+"wossadiar",
+1
+]
+],
+"hbo:8181": [
+[
+"haarich",
+1
+]
+],
+"hbo:8184": [
+[
+"gerschtnbrod",
+1
+]
+],
+"hbo:8193": [
+[
+"schbroch",
+4
+],
+[
+"ufa",
+4
+],
+[
+"redn",
+1
+],
+[
+"grenz",
+1
+]
+],
+"hbo:8198": [
+[
+"dinsdma l",
+7
+]
+],
+"hbo:8199": [
+[
+"richta",
+7
+],
+[
+"soe richdn",
+1
+],
+[
+"regiad",
+1
+]
+],
+"hbo:8201": [
+[
+"schdrofm",
+1
+],
+[
+"gricht",
+1
+]
+],
+"hbo:8210": [
+[
+"owegrunna",
+1
+]
+],
+"hbo:8242": [
+[
+"sakgwaund",
+1
+],
+[
+"sak",
+1
+],
+[
+"seck",
+1
+]
+],
+"hbo:8247": [
+[
+"mandln",
+1
+]
+],
+"hbo:8248": [
+[
+"hod dringa lossn",
+1
+],
+[
+"hod drinkn lossn",
+1
+],
+[
+"gibsd z drinkn",
+1
+]
+],
+"hbo:8267": [
+[
+"lugnwead",
+1
+],
+[
+"foesch",
+1
+]
+],
+"hbo:8269": [
+[
+"owaschde",
+3
+],
+[
+"owaschdn",
+3
+],
+[
+"antreiba",
+1
+],
+[
+"fiaschd",
+1
+]
+],
+"hbo:8283": [
+[
+"sara",
+10
+]
+],
+"hbo:8286": [
+[
+"serug",
+1
+]
+],
+"hbo:8297": [
+[
+"sarai",
+10
+]
+],
+"hbo:8313": [
+[
+"fabrennz",
+1
+],
+[
+"hod fabrend",
+1
+],
+[
+"fabrena",
+1
+],
+[
+"fabrennd",
+1
+]
+],
+"hbo:8317": [
+[
+"wuarln",
+2
+],
+[
+"soe wuarln",
+1
+],
+[
+"san mea wuan",
+1
+]
+],
+"hbo:8318": [
+[
+"lauda",
+1
+]
+],
+"hbo:8334": [
+[
+"hod diena deafm",
+1
+]
+],
+"hbo:8336": [
+[
+"leinwaund",
+1
+]
+],
+"hbo:8337": [
+[
+"sex",
+3
+],
+[
+"sexhundad",
+1
+],
+[
+"sexadachzk",
+1
+],
+[
+"mauna",
+1
+],
+[
+"ausgsuachde",
+1
+]
+],
+"hbo:8345": [
+[
+"sexde",
+1
+],
+[
+"sexdn",
+1
+]
+],
+"hbo:8346": [
+[
+"sechzk",
+1
+]
+],
+"hbo:8354": [
+[
+"drinkn",
+4
+],
+[
+"drunkn",
+2
+],
+[
+"haum drunkn",
+1
+],
+[
+"drink",
+1
+]
+],
+"hbo:8362": [
+[
+"eigsezzd is",
+1
+]
+],
+"hbo:8378": [
+[
+"freid",
+1
+]
+],
+"hbo:8380": [
+[
+"zwülinge",
+1
+]
+],
+"hbo:8384": [
+[
+"feignbladln",
+1
+]
+],
+"hbo:8389": [
+[
+"bua fiagua",
+1
+],
+[
+"schene",
+1
+],
+[
+"schiache",
+1
+]
+],
+"hbo:8392": [
+[
+"arche",
+22
+],
+[
+"kearbal",
+2
+]
+],
+"hbo:8403": [
+[
+"musda",
+2
+]
+],
+"hbo:8414": [
+[
+"wüsd",
+1
+]
+],
+"hbo:8415": [
+[
+"diafm wossa",
+1
+],
+[
+"brunnan",
+1
+]
+],
+"hbo:8432": [
+[
+"midn",
+9
+],
+[
+"mitn",
+7
+],
+[
+"zwischn",
+1
+],
+[
+"schdod",
+1
+],
+[
+"mid",
+1
+],
+[
+"fo",
+1
+],
+[
+"duat",
+1
+],
+[
+"drin",
+1
+]
+],
+"hbo:8446": [
+[
+"ausschbionian",
+8
+],
+[
+"suachd",
+1
+]
+],
+"hbo:8451": [
+[
+"gsezz",
+7
+],
+[
+"gsezzbuach",
+1
+]
+],
+"hbo:8453": [
+[
+"tischbe",
+1
+]
+],
+"hbo:8478": [
+[
+"unta",
+6
+],
+[
+"aunschdod",
+3
+],
+[
+"untam",
+2
+],
+[
+"untn",
+2
+],
+[
+"untan",
+1
+],
+[
+"schdö",
+1
+],
+[
+"fleck",
+1
+],
+[
+"fia",
+1
+]
+],
+"hbo:8482": [
+[
+"untan",
+1
+]
+],
+"hbo:8484": [
+[
+"midlan",
+1
+]
+],
+"hbo:8492": [
+[
+"wei",
+1
+]
+],
+"hbo:8518": [
+[
+"aufghengd",
+1
+]
+],
+"hbo:8519": [
+[
+"graunzd",
+3
+]
+],
+"hbo:8535": [
+[
+"ruichiga",
+1
+]
+],
+"hbo:8543": [
+[
+"friia",
+1
+]
+],
+"hbo:8544": [
+[
+"büd",
+1
+]
+],
+"hbo:8548": [
+[
+"imma",
+1
+]
+],
+"hbo:8549": [
+[
+"gaunz aaschdendich",
+1
+],
+[
+"föla",
+1
+],
+[
+"one föla",
+1
+],
+[
+"gaunzn",
+1
+],
+[
+"aaschdendich",
+1
+]
+],
+"hbo:8552": [
+[
+"liang",
+1
+],
+[
+"weg woa",
+1
+],
+[
+"woan fuabei",
+1
+],
+[
+"gaunz",
+1
+]
+],
+"hbo:8569": [
+[
+"gegna",
+1
+]
+],
+"hbo:8574": [
+[
+"ofm",
+1
+]
+],
+"hbo:8582": [
+[
+"is umadum girrd",
+1
+],
+[
+"faloan gaunga",
+1
+]
+],
+"hbo:8585": [
+[
+"grom",
+2
+]
+],
+"hbo:8591": [
+[
+"si lusdich gmochd",
+1
+]
+],
+"hbo:8596": [
+[
+"tamburin",
+2
+],
+[
+"tamburine",
+1
+]
+],
+"hbo:8609": [
+[
+"haum zaumgnaad",
+1
+]
+],
+"hbo:8610": [
+[
+"hod bockt",
+1
+],
+[
+"packz",
+1
+],
+[
+"packd",
+1
+]
+],
+"hbo:8628": [
+[
+"bloosn",
+6
+],
+[
+"haum bloosn",
+2
+]
+],
+"hbo:8639": [
+[
+"diafm schlof",
+1
+]
+],
+"hbo:8641": [
+[
+"schbendn",
+2
+]
+],
+"hbo:8643": [
+[
+"gschrei",
+2
+]
+],
+"hbo:8646": [
+[
+"terach",
+1
+]
+],
+"hbo:8659": [
+[
+"tarschisch",
+1
+]
+],
+"hbo:8664": [
+[
+"tischbita",
+1
+]
+],
+"hbo:8668": [
+[
+"gwinna",
+1
+]
+],
+"hbo:8669": [
+[
+"falaunga",
+1
+]
+],
+"hbo:8671": [
+[
+"neindn",
+2
+]
+],
+"hbo:8672": [
+[
+"neinaneinzk",
+1
+]
+],
+"hbo:8673": [
+[
+"neinaneinzk",
+1
+]
+]
+}
+}
